@@ -2,10 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-04T07:51:10.970Z</updated>
+    <updated>2026-12-04T16:56:35.086Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ハイパーリキッド、量子コンピュータ対策を最優先に]]></title>
+        <id>https://coinpost.jp/?p=750796</id>
+        <link href="https://coinpost.jp/?p=750796"/>
+        <updated>2026-12-04T14:00:20.000Z</updated>
+        <summary type="html"><![CDATA[ハイパーリキッドが4日、量子コンピュータでも破られにくい耐量子暗号への移行を最優先課題とすると発表した。ユーザーの対応は不要で、技術提案は2027年第1四半期に公表される見通しだ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論]]></title>
+        <id>https://coinpost.jp/?p=750728</id>
+        <link href="https://coinpost.jp/?p=750728"/>
+        <updated>2026-12-04T13:30:54.000Z</updated>
+        <summary type="html"><![CDATA[NSAなど米政府3機関の暗号技術への警告を受け、ビットコインが一時5万1,000ドル付近まで急落した。CZ氏、セイラー氏、アダム・バック氏ら業界幹部は事実誤認で市場が過剰に反応していると反論した。]]></summary>
+        <author>
+            <name>幸田直子</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン保有者の実現損失、1日約6400億円で過去最大に＝グラスノード]]></title>
+        <id>https://coinpost.jp/?p=750776</id>
+        <link href="https://coinpost.jp/?p=750776"/>
+        <updated>2026-12-04T13:00:56.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン（BTC）保有者が3日に確定させた実現損失が約40億ドルに達し、1日として過去最大となった。グラスノードによると、損失のほぼすべてが過去2年間に取得されたコインから生じた。耐量子暗号への移行を促す米当局の警告を受け、相場は約2年4ヶ月ぶりの安値に沈んだ。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【12/4話題】JPYCの償還上限1回100万円に、米テック大手の耐量子暗号移行要請の懸念でBTC価格急落、主要チェーンも対応方針公表など（音声ニュース）]]></title>
+        <id>https://www.neweconomy.jp/?p=632705</id>
+        <link href="https://www.neweconomy.jp/posts/632705"/>
+        <updated>2026-12-04T13:00:29.000Z</updated>
+        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
+        <author>
+            <name>NewEconomyPodcast</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仮想通貨採掘・AIデータセンターに電力費用の全額負担、米許認可改革法が成立]]></title>
+        <id>https://coinpost.jp/?p=750656</id>
+        <link href="https://coinpost.jp/?p=750656"/>
+        <updated>2026-12-04T12:00:51.000Z</updated>
+        <summary type="html"><![CDATA[ホワイトハウスは、米国の許認可改革法が成立したと発表した。仮想通貨採掘業者やAIデータセンターに、電力サービスと専用インフラの費用の全額負担を求め、電力会社が他の顧客へ転嫁することを禁じる。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIと暗号資産の最前線でゼロイチに挑む　インターンから社員になった18歳]]></title>
+        <id>https://coinpost.jp/?p=746637</id>
+        <link href="https://coinpost.jp/?p=746637"/>
+        <updated>2026-12-04T09:39:36.000Z</updated>
+        <summary type="html"><![CDATA[CoinPost新規事業開発部でAI情報プラットフォーム「CoinPost Terminal」を担う黒木俊弥氏にインタビュー。ゼロイチの現場、AIが前提の働き方、年齢で判断しない組織、向いている人まで聞いた。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコインの暗号解読めぐり400億円の賭け提案、8社のPQC移行支持を受け]]></title>
+        <id>https://coinpost.jp/?p=750688</id>
+        <link href="https://coinpost.jp/?p=750688"/>
+        <updated>2026-12-04T08:30:27.000Z</updated>
+        <summary type="html"><![CDATA[米国のあるエンジニアが、米テック大手8社に2億5,000万ドルの賭けを提案した。現時点で仮想通貨ビットコインなどに使われている暗号を突破することはできないと主張している。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米SEC委員長、トークン化株式の取引容認は「最初の一歩」]]></title>
+        <id>https://coinpost.jp/?p=750659</id>
+        <link href="https://coinpost.jp/?p=750659"/>
+        <updated>2026-12-04T08:00:47.000Z</updated>
+        <summary type="html"><![CDATA[米証券取引委員会のアトキンス委員長は、トークン化証券に関するイノベーション免除は「最初の一歩」と説明。正式な規則制定をSEC職員が迅速に検討することに期待を示した。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[スシトップ、セブン銀行のATM募金にNFT配布システム提供]]></title>
         <id>https://www.neweconomy.jp/?p=632698</id>
@@ -1194,36 +1274,6 @@
         <summary type="html"><![CDATA[XRPLの融資機能が有効化へ 分散型パブリックブロックチェーン「XRPレジャー（XRP Ledger：XRPL）」に融資機能を追加する改訂案「レンディングプロトコル（LendingProtocol）」が、最短で12月11 […]]]></summary>
         <author>
             <name>HitomotoToshikazu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン保有企業の価値はどこにあるか　上場3社が語る次の一手]]></title>
-        <id>https://coinpost.jp/?p=749758</id>
-        <link href="https://coinpost.jp/?p=749758"/>
-        <updated>2026-11-30T04:40:17.000Z</updated>
-        <summary type="html"><![CDATA[BITCOIN JAPAN 2026のパネルにANAP・メタプラネット・リミックスポイントが登壇。mNAVや1株あたりの保有量、国内ETF解禁を見据えた存在意義など、ビットコインを保有する企業が何で評価されるべきかを語り合った。]]></summary>
-        <author>
-            <name>Ritsuki.Kumazawa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[フランクリン・テンプルトン、仮想通貨ETFにHYPE組み入れへ]]></title>
-        <id>https://coinpost.jp/?p=749984</id>
-        <link href="https://coinpost.jp/?p=749984"/>
-        <updated>2026-11-30T04:27:55.000Z</updated>
-        <summary type="html"><![CDATA[フランクリン・テンプルトンは、仮想通貨インデックスETF「EZPZ」に12月1日前後からハイパーリキッドのHYPEを組み入れる予定だ。CFベンチマークスの指数改定を受けた措置で、8銘柄となる。HYPEを組み入れる投資商品の広がりも整理する。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[トランプ一族のWLFIトークン急落、USD1も一時ペッグ外れ]]></title>
-        <id>https://coinpost.jp/?p=749934</id>
-        <link href="https://coinpost.jp/?p=749934"/>
-        <updated>2026-11-30T00:20:50.000Z</updated>
-        <summary type="html"><![CDATA[トランプ一族が関わるWLFIのトークンが7日間で約63％下落し、過去最安値を更新した。同社はドロマイトのローン維持へ約2,000万ドルのETH系資産を損失を出して売却。USD1の一時ペッグ外れと、借り入れを巡る批判の経緯を解説する。]]></summary>
-        <author>
-            <name>A.Yamada</name>
         </author>
     </entry>
     <entry>
