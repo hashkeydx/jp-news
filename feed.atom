@@ -2,10 +2,100 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-04T23:52:46.754Z</updated>
+    <updated>2026-12-05T07:37:28.397Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出]]></title>
+        <id>https://coinpost.jp/?p=750875</id>
+        <link href="https://coinpost.jp/?p=750875"/>
+        <updated>2026-12-05T07:00:27.000Z</updated>
+        <summary type="html"><![CDATA[米上場のトランプ・メディアは4日、ビットコインの下落でブロックチェーン・ドットコムから追加担保の請求を受け、2,500万ドルを移して対応したと、ロイターが報じた。ビットコインは1カ月で約45％下落し、約3年ぶりに5万ドルを割り込んだ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米民主党議員ら、OCCにトランプ一族WLFIの銀行免許承認保留を要請]]></title>
+        <id>https://coinpost.jp/?p=750835</id>
+        <link href="https://coinpost.jp/?p=750835"/>
+        <updated>2026-12-05T06:00:34.000Z</updated>
+        <summary type="html"><![CDATA[米下院民主党議員4人が、トランプ一族企業WLFIの独自トークン急落とUSD1の一時的なペッグ乖離を受け、OCCとCFTCに調査を要請。OCCには信託銀行免許の最終承認の保留を求めた。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表]]></title>
+        <id>https://coinpost.jp/?p=750849</id>
+        <link href="https://coinpost.jp/?p=750849"/>
+        <updated>2026-12-05T05:00:02.000Z</updated>
+        <summary type="html"><![CDATA[ブロックチェーン基盤企業のエスプレッソ・システムズが、ビットコインを仕様変更なしで量子攻撃から守る手法『PQSB』を発表した。保有者が自分の機器で資産を量子耐性のある保管先に移せ、試験取引は通常のネットワークで採掘された。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請]]></title>
+        <id>https://coinpost.jp/?p=750874</id>
+        <link href="https://coinpost.jp/?p=750874"/>
+        <updated>2026-12-05T04:25:25.000Z</updated>
+        <summary type="html"><![CDATA[米運用大手フィデリティが、仮想通貨のNEARとHYPEを対象とする現物ETF2本の登録届出書を米SECに提出した。保有トークンのステーキングを組み込む設計で、上場先は米ナスダックを見込む。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[採掘プール大手F2Pool、ビットコインの量子対策案を支持]]></title>
+        <id>https://coinpost.jp/?p=750850</id>
+        <link href="https://coinpost.jp/?p=750850"/>
+        <updated>2026-12-05T04:00:04.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン採掘プール大手F2Poolの共同創業者が、量子コンピュータ対策の提案が十分に検証され安全性が証明されれば支持する用意があると表明した。ビットコイン開発者9人の共同声明の1日足らず後で、量子の脅威は差し迫っていないとも指摘した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI]]></title>
+        <id>https://coinpost.jp/?p=750830</id>
+        <link href="https://coinpost.jp/?p=750830"/>
+        <updated>2026-12-05T01:15:43.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨ビットコインは5日早朝、節目の5万ドルを割り込み、午前8時過ぎには一時4万1,666ドルまで急落した。午前9時半には4万5,000ドル前後まで値を戻したものの、なお24時間前を約15％下回っている。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定]]></title>
+        <id>https://coinpost.jp/?p=750821</id>
+        <link href="https://coinpost.jp/?p=750821"/>
+        <updated>2026-12-05T00:55:33.000Z</updated>
+        <summary type="html"><![CDATA[オープンAIの科学者ダン・ロバーツ氏が5日、量子コンピュータが必要な問題を通常のコンピュータで効率的に解ける成果を同社が得たとの噂を否定した。噂でビットコインは一時4万5,000ドルを下回り、元研究者も否定した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米上場トゥエンティワンが押し目買い、ビットコイン保有量でメタプラネット抜き上場企業2位に]]></title>
+        <id>https://coinpost.jp/?p=750822</id>
+        <link href="https://coinpost.jp/?p=750822"/>
+        <updated>2026-12-05T00:30:35.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン保有のトゥエンティワン・キャピタルが4日、100.98ビットコインを500万ドルで購入した。保有量は約44,035BTCのビットコインとなり、日本のメタプラネットを抜いて上場企業で2番目の規模になった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chromeが特定の暗号証明書を2027年3月から信頼停止、バイナンスはアンドロイド版の更新促す]]></title>
+        <id>https://coinpost.jp/?p=750823</id>
+        <link href="https://coinpost.jp/?p=750823"/>
+        <updated>2026-12-04T23:55:41.000Z</updated>
+        <summary type="html"><![CDATA[グーグルは3日、クロームで2027年3月15日以降、ECDSA P-256の鍵を使う認証局を信頼しないと発表した。バイナンスは旧版アンドロイド版クロームの脆弱性に警告し、更新を呼びかけた。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[英大手銀、ビットコインの年末価格予想を10万ドルから6万ドルに引き下げ　AI・量子リスクを受け]]></title>
         <id>https://coinpost.jp/?p=750805</id>
@@ -1154,26 +1244,6 @@
         <summary type="html"><![CDATA[米ビットマインが直近1週間で7,640イーサリアムを購入し、日本時間30日時点の保有量は6,093,204ETHとなった。総供給量の4.98％に当たり、5％取得の目標に対する進捗は99％に達した。]]></summary>
         <author>
             <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[12月1日にMSCI指数除外予定のストラテジー、114億円相当のビットコインを買い増し]]></title>
-        <id>https://coinpost.jp/?p=750053</id>
-        <link href="https://coinpost.jp/?p=750053"/>
-        <updated>2026-11-30T13:10:30.000Z</updated>
-        <summary type="html"><![CDATA[米ストラテジーは30日、23日から29日の1週間に1,195BTCのビットコインを買い増したと明らかにした。購入は5週連続で、保有量は852,500BTCとなった。優先株STRCの買い戻しも2億2,710万ドル分行った。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=631197</id>
-        <link href="https://www.neweconomy.jp/posts/631197"/>
-        <updated>2026-11-30T12:59:18.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
         </author>
     </entry>
     <entry>
