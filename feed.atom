@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-05T07:37:28.397Z</updated>
+    <updated>2026-12-05T17:08:48.922Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[米CFTC、公益に反する予測市場契約を上場不可とする判断基準を明文化]]></title>
+        <id>https://coinpost.jp/?p=750876</id>
+        <link href="https://coinpost.jp/?p=750876"/>
+        <updated>2026-12-05T09:00:29.000Z</updated>
+        <summary type="html"><![CDATA[米商品先物取引委員会（CFTC）は4日、予測市場の契約が賭博やテロなどに関わる場合に公益に反するかを審査する最終規則を承認した。公益に反する契約は上場できなくなる。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出]]></title>
         <id>https://coinpost.jp/?p=750875</id>
@@ -1112,136 +1122,6 @@
         <link href="https://coinpost.jp/?p=750100"/>
         <updated>2026-12-01T06:00:58.000Z</updated>
         <summary type="html"><![CDATA[ビットコインの研究者グループが、量子コンピュータによる資金盗難に備えた電子署名の新方式NAESTを提案した。残高確認専用ウォレットの機能を維持できる一方、署名のサイズが増え手数料が上がる可能性がある。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応]]></title>
-        <id>https://coinpost.jp/?p=750156</id>
-        <link href="https://coinpost.jp/?p=750156"/>
-        <updated>2026-12-01T04:20:51.000Z</updated>
-        <summary type="html"><![CDATA[x402株式会社が30日、AIとの会話からデータを購入できる「AgentPay402 MCP」α版で円建てステーブルコイン『JPYC』決済の提供を開始した。クロードとMuseの会話からの決済でもデータの受け取りを確認したという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米民主党議員、大統領や議員らの予測市場利用を禁じる法案を提出へ]]></title>
-        <id>https://coinpost.jp/?p=750128</id>
-        <link href="https://coinpost.jp/?p=750128"/>
-        <updated>2026-12-01T03:35:11.000Z</updated>
-        <summary type="html"><![CDATA[米民主党の下院議員2名が、大統領や連邦議会議員、最高裁判事らの予測市場での賭けを禁じる法案を発表した。一部の高官や公職候補者にも制限を設ける。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[バイナンス、香港の1000種類超の株やETFの取引サービス開始へ]]></title>
-        <id>https://coinpost.jp/?p=750113</id>
-        <link href="https://coinpost.jp/?p=750113"/>
-        <updated>2026-12-01T02:45:52.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨取引所バイナンスは、香港上場の1,000超の株やETFを同社のプラットフォームからステーブルコインUSDCで取引できるサービスを発表。選別した株についてはbStocksでも取引できるようにした。]]></summary>
-        <author>
-            <name>K.Kobayashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CZ氏率いるYZiラボ、ロボティクスに390億円投資　仮想通貨分野上回る投資額]]></title>
-        <id>https://coinpost.jp/?p=750107</id>
-        <link href="https://coinpost.jp/?p=750107"/>
-        <updated>2026-12-01T02:15:46.000Z</updated>
-        <summary type="html"><![CDATA[バイナンス前CEOのCZ氏らが支援するYZiラボは、2025〜26年にロボティクス分野へ2億4,200万ドルを投じており、仮想通貨・ブロックチェーン分野を上回った。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[トランプ・メディア、ビットコイン担保で調達し1410億円の転換社債を完済]]></title>
-        <id>https://coinpost.jp/?p=750079</id>
-        <link href="https://coinpost.jp/?p=750079"/>
-        <updated>2026-12-01T00:25:37.000Z</updated>
-        <summary type="html"><![CDATA[SNS「トゥルース・ソーシャル」を運営する米トランプ・メディアは、転換社債8億8,350万ドルを全額買い戻した。ビットコインを担保とする約4億5,000万ドルの調達と手元資金で賄い、担保のないビットコインの現金化も探る。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「現実的脅威なし」アンソロピック、量子コンピュータで暗号を攻撃する新手法を公表]]></title>
-        <id>https://coinpost.jp/?p=750080</id>
-        <link href="https://coinpost.jp/?p=750080"/>
-        <updated>2026-11-30T23:45:39.000Z</updated>
-        <summary type="html"><![CDATA[AI企業アンソロピックが12月1日、量子コンピュータで暗号技術を攻撃する理論上の新手法を公表した。ビットコインの取引承認に使う暗号技術とは別方式が対象で、新手法は現実の鍵の長さでは既存の攻撃手法より大幅に遅いという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「ビットコインは底打ちした可能性高い」コインベースCEO、2030年に40万ドル超えと予想]]></title>
-        <id>https://coinpost.jp/?p=750081</id>
-        <link href="https://coinpost.jp/?p=750081"/>
-        <updated>2026-11-30T23:00:41.000Z</updated>
-        <summary type="html"><![CDATA[米仮想通貨取引所コインベースのアームストロングCEOが11月30日、ビットコインは4年サイクルの時期から見て底打ちしたとの見方を示した。2030年に40万ドル以上になる可能性にも言及した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SBIデジトラスト、Chiliz Chainのバリデータ業務を開始]]></title>
-        <id>https://coinpost.jp/?p=750082</id>
-        <link href="https://coinpost.jp/?p=750082"/>
-        <updated>2026-11-30T22:45:07.000Z</updated>
-        <summary type="html"><![CDATA[SBIデジトラストは、スポーツ・エンターテインメント向けブロックチェーンChiliz Chainのバリデータ業務を開始。これはSBIグループとチリーズグループの戦略的パートナーシップの一環である。]]></summary>
-        <author>
-            <name>K.Kobayashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ストラテジーとメタプラネットがMSCI指数から除外、ビットコインに売り圧力の可能性も]]></title>
-        <id>https://coinpost.jp/?p=750071</id>
-        <link href="https://coinpost.jp/?p=750071"/>
-        <updated>2026-11-30T22:35:29.000Z</updated>
-        <summary type="html"><![CDATA[ストラテジーとメタプラネットがMSCIの指数から12月1日早朝に除外された。ブルームバーグはビットコインに売り圧力がかかる可能性を伝え、ストラテジーCEOは影響は小さいとの見方を示した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アンソロピックの暗号解析成果、「主要仮想通貨に影響しない」＝専門家分析]]></title>
-        <id>https://coinpost.jp/?p=750070</id>
-        <link href="https://coinpost.jp/?p=750070"/>
-        <updated>2026-11-30T21:55:27.000Z</updated>
-        <summary type="html"><![CDATA[アンソロピックが公表を予定する暗号技術の研究成果について、暗号研究者のナディム・コベイシ氏が、ビットコインなど主要な仮想通貨は現在の仕組みなら影響を受けないとの見方を示した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米マイニング関連株が上昇、ビットコイン6万ドル割れでもAI需要が追い風]]></title>
-        <id>https://coinpost.jp/?p=750069</id>
-        <link href="https://coinpost.jp/?p=750069"/>
-        <updated>2026-11-30T21:35:25.000Z</updated>
-        <summary type="html"><![CDATA[30日の米株式市場で、ビットコインが6万ドルを下回る中、Bitdeerなど仮想通貨マイニング関連株が反発した。AIや高性能計算向けの基盤への関心再燃が追い風となった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米上場ストライブが48ビットコインを購入、メタプラネットとの保有量差は548BTC]]></title>
-        <id>https://coinpost.jp/?p=750068</id>
-        <link href="https://coinpost.jp/?p=750068"/>
-        <updated>2026-11-30T21:00:23.000Z</updated>
-        <summary type="html"><![CDATA[米ナスダック上場のストライブが21日から29日に48BTCのビットコインを購入した。保有量は43,452BTCとなり、ビットコイン保有企業のランキングで4位に位置し、2位メタプラネットとの差は548BTCだ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米上場ビットマイン、20億円相当のイーサリアムを追加購入]]></title>
-        <id>https://coinpost.jp/?p=750067</id>
-        <link href="https://coinpost.jp/?p=750067"/>
-        <updated>2026-11-30T20:45:28.000Z</updated>
-        <summary type="html"><![CDATA[米ビットマインが直近1週間で7,640イーサリアムを購入し、日本時間30日時点の保有量は6,093,204ETHとなった。総供給量の4.98％に当たり、5％取得の目標に対する進捗は99％に達した。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>
