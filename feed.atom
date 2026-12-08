@@ -2,10 +2,230 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-07T21:49:06.140Z</updated>
+    <updated>2026-12-08T07:39:26.173Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介]]></title>
+        <id>https://coinpost.jp/?p=751060</id>
+        <link href="https://coinpost.jp/?p=751060"/>
+        <updated>2026-12-08T07:30:36.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨取引所GateのCEOが、ビットコインを自己管理する長期保有者向けに、AI・量子攻撃対策として公開鍵の露出を抑える5つのルールを解説した。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ]]></title>
+        <id>https://www.neweconomy.jp/?p=633495</id>
+        <link href="https://www.neweconomy.jp/posts/633495"/>
+        <updated>2026-12-08T07:26:15.000Z</updated>
+        <summary type="html"><![CDATA[顧客証拠金の対象にUSDC追加、12月21日発効予定 ニューヨーク証券取引所（NYSE）親会社のインターコンチネンタル・エクスチェンジ（Intercontinental Exchange：ICE）傘下にある米先物取引所I […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アブダビのdroplinked、アバランチ上で越境貿易金融インフラ立ち上げ]]></title>
+        <id>https://www.neweconomy.jp/?p=633481</id>
+        <link href="https://www.neweconomy.jp/posts/633481"/>
+        <updated>2026-12-08T07:19:25.000Z</updated>
+        <summary type="html"><![CDATA[在庫や担保情報をオンチェーンで検証、機密データは各法域内で管理 アラブ首長国連邦（UAE）のアブダビに本社を置く商取引・貿易金融インフラ企業ドロップリンクト（droplinked）が、ブロックチェーン「アバランチ（Ava […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[英ロイズ銀行、トークン化預金・MMF対応ウォレット提供開始、FCA登録も]]></title>
+        <id>https://www.neweconomy.jp/?p=633474</id>
+        <link href="https://www.neweconomy.jp/posts/633474"/>
+        <updated>2026-12-08T07:15:02.000Z</updated>
+        <summary type="html"><![CDATA[法人・機関投資家向けに提供、2027年に対象拡大へ 英ロイズ・バンキング・グループ（Lloyds Banking Group）傘下のロイズ銀行（Lloyds Bank）が、法人・機関投資家向けデジタル資産ウォレットの提供 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SBI、欧州のトークン化証券決済基盤「Seturion」に出資]]></title>
+        <id>https://www.neweconomy.jp/?p=633466</id>
+        <link href="https://www.neweconomy.jp/posts/633466"/>
+        <updated>2026-12-08T07:06:18.000Z</updated>
+        <summary type="html"><![CDATA[欧州子会社を通じて出資、アジア初の投資家に SBIホールディングスが、欧州のデジタル証券決済基盤を構築するドイツのセトゥリオン（Seturion）に戦略的出資を行ったと12月7日に発表した。 SBIは、欧州子会社のSBI […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米DTCCとブロードリッジ、トークン化株式のオンチェーンでの議決権行使に向け協業]]></title>
+        <id>https://www.neweconomy.jp/?p=633457</id>
+        <link href="https://www.neweconomy.jp/posts/633457"/>
+        <updated>2026-12-08T06:59:51.000Z</updated>
+        <summary type="html"><![CDATA[来年上半期の機能提供を予定 米国証券保管振替機関（Depository Trust & Clearing Corporation：DTCC）と米金融テクノロジー企業のブロードリッジ（Broadridge）が、トー […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ブラックロックなど9社、ビットコイン開発者らの耐量子対応計画を支持]]></title>
+        <id>https://www.neweconomy.jp/?p=633426</id>
+        <link href="https://www.neweconomy.jp/posts/633426"/>
+        <updated>2026-12-08T06:46:15.000Z</updated>
+        <summary type="html"><![CDATA[研究開発への支援や社内システムの対応準備へ ビットコイン（Bitcoin）の長期的な安全性に関する研究開発を支援する企業連合「ビットコイン・セキュリティ・コンソーシアム（Bitcoin Security Consorti […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[金融庁、暗号資産関連の監査不備で監査法人やまぶきを処分]]></title>
+        <id>https://www.neweconomy.jp/?p=633419</id>
+        <link href="https://www.neweconomy.jp/posts/633419"/>
+        <updated>2026-12-08T06:41:36.000Z</updated>
+        <summary type="html"><![CDATA[新規契約6カ月停止、課徴金5,000万円の審判手続も開始 金融庁が、暗号資産（仮想通貨）関連の資産評価に関する監査不備などを理由に、監査法人やまぶきに対し、新規契約の締結に関する業務を6カ月停止する処分と業務改善命令を出 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ストラテジーがビットコイン追加購入、500BTCを約39億円で購入]]></title>
+        <id>https://www.neweconomy.jp/?p=633411</id>
+        <link href="https://www.neweconomy.jp/posts/633411"/>
+        <updated>2026-12-08T06:37:16.000Z</updated>
+        <summary type="html"><![CDATA[StrategyがBTC追加購入 上場企業によるビットコイン（BTC）の保有数で世界第1位のストラテジー（Strategy）が、ビットコインを追加購入したと12月7日に発表した。 発表によると同社は、11月30日から12 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ジーキャッシュ、量子攻撃に耐えるアドレスを約48時間以内にテスト公開]]></title>
+        <id>https://coinpost.jp/?p=751083</id>
+        <link href="https://coinpost.jp/?p=751083"/>
+        <updated>2026-12-08T06:00:49.000Z</updated>
+        <summary type="html"><![CDATA[ジーキャッシュの企業導入を支援するZcash Labsは7日、ジーキャッシュが取引を誰でも見られる透明プールから量子コンピュータ対策を進めていると表明した。量子コンピュータに耐える透明アドレスは、約48時間以内にテストネットへ登場する。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[バンクオブアメリカ、XRPレジャー上のNFTを本人認証に使う特許取得]]></title>
+        <id>https://www.neweconomy.jp/?p=633388</id>
+        <link href="https://www.neweconomy.jp/posts/633388"/>
+        <updated>2026-12-08T05:43:44.000Z</updated>
+        <summary type="html"><![CDATA[MR空間でAIによる資源配分と本人認証を組み合わせ 米大手銀行バンク・オブ・アメリカ（Bank of America）が、XRPレジャー（XRP Ledger：XRPL）上のNFT（非代替性トークン）を本人認証に用いる仕 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットマインがイーサリアムを8623ETH追加取得、総保有量610万ETH超に]]></title>
+        <id>https://www.neweconomy.jp/?p=633364</id>
+        <link href="https://www.neweconomy.jp/posts/633364"/>
+        <updated>2026-12-08T05:28:25.000Z</updated>
+        <summary type="html"><![CDATA[ETH保有量が総供給量の4.99％に ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、暗号資産（仮想通貨）イーサリアム（ETH）を直近1週 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[楕円曲線暗号の一部に弱点、10月に判明済み　ビットコイン下落は事前に知る者の売りか]]></title>
+        <id>https://coinpost.jp/?p=751066</id>
+        <link href="https://coinpost.jp/?p=751066"/>
+        <updated>2026-12-08T03:35:03.000Z</updated>
+        <summary type="html"><![CDATA[米紙NYタイムズは、アンソロピックが10月に楕円曲線暗号の一部方式の弱点を発見し、オープンAIが11月にほぼ再現したと報じた。ビットコインなどが使う方式かは不明で、米当局は中国による暗号化データの解読を懸念している。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リミックスポイント、1200BTC貸出　BTC取得目的のワラント調達せず]]></title>
+        <id>https://coinpost.jp/?p=751084</id>
+        <link href="https://coinpost.jp/?p=751084"/>
+        <updated>2026-12-08T02:41:56.000Z</updated>
+        <summary type="html"><![CDATA[リミックスポイントがビットコイン（BTC）の保有・運用方針を公表。約1,641BTCのうち1,200BTCを180日間のロックアップ付きで貸し出し、BTC取得目的のワラント調達は行わない。残る約441BTCは売却も選択肢とした。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン開発者10人、米政府の暗号警告を受け新署名方式への移行ロードマップを提示]]></title>
+        <id>https://coinpost.jp/?p=751042</id>
+        <link href="https://coinpost.jp/?p=751042"/>
+        <updated>2026-12-08T02:30:48.000Z</updated>
+        <summary type="html"><![CDATA[ビットコインの開発者10人が8日、最近主張された暗号解析の進展を受け、署名にSHRINCSとP-521を採用する新しい資金の受け取り形式の設計案を公表した。将来の量子コンピュータにも備える設計だ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米銀大手BNY、XRPとRLUSDをデジタル資産の保管基盤で対応　リップル社明かす]]></title>
+        <id>https://coinpost.jp/?p=751043</id>
+        <link href="https://coinpost.jp/?p=751043"/>
+        <updated>2026-12-08T02:15:50.000Z</updated>
+        <summary type="html"><![CDATA[リップルのモニカ・ロング社長は、米銀大手BNYがXRPとRLUSDをデジタル資産の保管基盤で扱っていると明らかにした。BNYはRLUSDの準備金も保管しており、RLUSDの直接発行・償還の提供も進めているという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CZ氏が過去1カ月でビットコイン買い増し、「ステーブルコインを使い切った」]]></title>
+        <id>https://coinpost.jp/?p=751067</id>
+        <link href="https://coinpost.jp/?p=751067"/>
+        <updated>2026-12-08T02:00:07.000Z</updated>
+        <summary type="html"><![CDATA[バイナンス創業者のCZ氏は8日、この1カ月ほどでビットコインを買い増したとXで明らかにした。売却やレバレッジはなく現物のみで、ステーブルコインはほぼ使い切ったという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ヴィタリック、イーサリアムの合意層の安全性低下を指摘　耐量子対策を加速]]></title>
+        <id>https://coinpost.jp/?p=751044</id>
+        <link href="https://coinpost.jp/?p=751044"/>
+        <updated>2026-12-08T00:30:02.000Z</updated>
+        <summary type="html"><![CDATA[ヴィタリック・ブテリン氏は、仮想通貨イーサリアムの合意層におけるBLS署名の安全性が低下しているとの認識を示した。十分に安全な水準ではなくなったと主張した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン週間22％安、米中間選挙後の値動きは2018年と酷似＝DWF Labsレポート]]></title>
+        <id>https://coinpost.jp/?p=751022</id>
+        <link href="https://coinpost.jp/?p=751022"/>
+        <updated>2026-12-08T00:05:53.000Z</updated>
+        <summary type="html"><![CDATA[DWF Labsは7日、ビットコインが週間で22％下落し、4万6,751ドルになったと報告した。米中間選挙後の値動きは2018年の経路をたどり、投票から1カ月時点で40％下落したとしている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米上場企業エンペリー・デジタルがビットコインを全売却、ソラナ保有企業は13週連続で保有増]]></title>
+        <id>https://coinpost.jp/?p=751023</id>
+        <link href="https://coinpost.jp/?p=751023"/>
+        <updated>2026-12-07T23:10:55.000Z</updated>
+        <summary type="html"><![CDATA[米上場のエンペリー・デジタルが4日までの週に残りのビットコインを全て売却し、データセンター投資の資金を確保した。ソラナ関連ではフォワード・インダストリーズ会長の売りも指摘された。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[XRPレジャー財団、ネットワークを止めずに耐量子署名鍵へ切り替え　テストネットで]]></title>
+        <id>https://coinpost.jp/?p=751024</id>
+        <link href="https://coinpost.jp/?p=751024"/>
+        <updated>2026-12-07T22:25:57.000Z</updated>
+        <summary type="html"><![CDATA[XRPレジャー財団は5日、テストネットのバリデータ6台と一覧公開者の署名鍵を、量子コンピュータの攻撃に耐えるとされるUOV方式へ、ネットワークを止めずに切り替えた。メインネットで採用する方式は未定で、保有者のウォレット変更は不要としている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーロン・マスク、AIによる暗号技術の脆弱化でも「ビットコインは心配無用」]]></title>
+        <id>https://coinpost.jp/?p=751025</id>
+        <link href="https://coinpost.jp/?p=751025"/>
+        <updated>2026-12-07T21:55:00.000Z</updated>
+        <summary type="html"><![CDATA[米実業家のイーロン・マスク氏は6日、AIによる暗号技術の脆弱化への懸念が広がるなか、仮想通貨ビットコインを心配する必要はないと述べた。暗号技術はビット数を増やせば対応でき、超知能AIによる解読はかなり先だと語った。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ブラックロックなど9社、ビットコイン開発者の量子コンピュータ対策計画を支持]]></title>
         <id>https://coinpost.jp/?p=751026</id>
@@ -782,16 +1002,6 @@
         <link href="https://coinpost.jp/?p=750624"/>
         <updated>2026-12-03T20:50:34.000Z</updated>
         <summary type="html"><![CDATA[4日の米株式市場でストラテジーが16％安、コインベースが11％安となった一方、量子コンピュータ企業のクアンティニュームは約30％高と量子関連株が上昇した。米政府機関が暗号技術の更新加速を求めたことが背景にある。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[トランプ・メディア、一部のビットコイン所有権を移転　320億円借り入れ]]></title>
-        <id>https://coinpost.jp/?p=750600</id>
-        <link href="https://coinpost.jp/?p=750600"/>
-        <updated>2026-12-03T13:45:42.000Z</updated>
-        <summary type="html"><![CDATA[SNS「トゥルース・ソーシャル」を運営する米トランプ・メディアが、仮想通貨企業ブロックチェーン・ドットコムから2億ドルを借り入れ、一部のビットコインの所有権を完全に移転した。年利は8.15％で、満期日の定めはない。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>
