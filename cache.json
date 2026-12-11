@@ -635,6 +635,246 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=751682",
+          "author": "菊谷ルイス",
+          "description": "イーサリアム保有企業でナスダック上場のビット・デジタルは10日、ギャラクシー・デジタルからの担保付き借入の残り5,000万ドルを返済し、1億ドルの全額返済を終えたと発表した。担保に差し入れていたトークンの一部売却で賄った。",
+          "link": "https://coinpost.jp/?p=751682",
+          "publishedOn": "2026-12-11T02:30:56.000Z",
+          "wordCount": 3187,
+          "title": "米上場ビット・デジタル、イーサリアム売却で借入1億ドルを全額返済",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Bit-Digital-Inc.-Fully-Repays-Galaxy-Loan-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Bit-Digital-Inc.-Fully-Repays-Galaxy-Loan-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751680",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン開発者のロバート・クラーク氏が、レジャーの端末でOSが2.6.0より古い場合にタップルート型の秘密鍵が漏れる恐れがあると警告した。更新と資金移動を促しており、レジャーはまだ正式に発表していない。",
+          "link": "https://coinpost.jp/?p=751680",
+          "publishedOn": "2026-12-11T01:45:52.000Z",
+          "wordCount": 3205,
+          "title": "レジャー旧ソフト、タップルート型ビットコインの秘密鍵が漏洩の恐れ＝開発者",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/04/ledger0426.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/04/ledger0426.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751681",
+          "author": "菊谷ルイス",
+          "description": "メタプラネット傘下の米ナスダック上場スーパープラネットが7日、5BTCを1BTCあたり平均約4万6,745.12ドルで追加購入した。保有量は2,160BTC、平均取得単価は約6万3,086.02ドルとなった。",
+          "link": "https://coinpost.jp/?p=751681",
+          "publishedOn": "2026-12-11T01:15:54.000Z",
+          "wordCount": 3205,
+          "title": "メタプラネット傘下スーパープラネット、9週連続でビットコイン追加購入",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/0605_metaplanet-A.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/0605_metaplanet-A.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751700",
+          "author": "Enzo",
+          "description": "金融庁EDINETの開示書類をもとにした日本株データAPI「EDINET402」のα版を、x402株式会社が公開した。1銘柄0.75JPYCか0.005USDCのステーブルコイン決済で、公開買付や大量保有、5期分の財務を取得できる。",
+          "link": "https://coinpost.jp/?p=751700",
+          "publishedOn": "2026-12-11T00:51:10.000Z",
+          "wordCount": 3215,
+          "title": "x402社、日本株開示データAPIを公開　1回0.75JPYC",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/x402.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/x402.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751687",
+          "author": "K.Kobayashi",
+          "description": "欧州連合理事会と欧州議会は、デジタルユーロの発行枠組みで基本合意。2027年に試験運用を行う計画であることや仮想通貨関連企業を含めた全ての決済サービス企業が流通させられることなどを説明した。",
+          "link": "https://coinpost.jp/?p=751687",
+          "publishedOn": "2026-12-11T00:30:23.000Z",
+          "wordCount": 3204,
+          "title": "欧州機関、デジタルユーロの発行枠組みで基本合意　27年に試験運用を計画",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/EU-ban-on-prediction.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/EU-ban-on-prediction.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751656",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン保有量で上場企業のトップ2であるストラテジーとストライブの経営陣が、AIや量子コンピュータのリスクに対する市場の反応は過剰だと述べた。ストライブは秘密鍵1つの解読に世界のAIチップで約2年かかると試算した。",
+          "link": "https://coinpost.jp/?p=751656",
+          "publishedOn": "2026-12-10T23:30:49.000Z",
+          "wordCount": 3197,
+          "title": "市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/07/Microstrategy_0711.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/07/Microstrategy_0711.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751657",
+          "author": "菊谷ルイス",
+          "description": "米下院民主党は10日、金融サービス委員会の党トップに88歳のウォーターズ議員を続投させた。来年1月に委員長に就き、仮想通貨や住宅など民主党の金融政策と、トランプ政権が任命した規制当局の監督を主導する。",
+          "link": "https://coinpost.jp/?p=751657",
+          "publishedOn": "2026-12-10T22:25:50.000Z",
+          "wordCount": 3197,
+          "title": "米下院金融サービス委員長に88歳の民主党議員、仮想通貨政策も主導へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/congress-working-night.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/congress-working-night.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751658",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨の市場分析を手がけるNoodlesResearchは、ビットコインの底打ちを判定する8モデルのうち7つが5万708ドル付近で点灯したと分析した。グラスノードも底打ちシグナルを指摘する一方、FRBは12月10日に利上げを決めた。",
+          "link": "https://coinpost.jp/?p=751658",
+          "publishedOn": "2026-12-10T22:02:52.000Z",
+          "wordCount": 3210,
+          "title": "ビットコイン、底打ちモデル8つ中7つが点灯＝NoodlesResearch",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/11/bitcoin-never-dies.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/11/bitcoin-never-dies.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751660",
+          "author": "菊谷ルイス",
+          "description": "米取引所大手ナスダックは10日、発行企業が主導するトークン化株式の取引市場「Latitude ATS」を2027年第2四半期に開設する方針を明らかにした。米金融大手BNYとクラーケン親会社ペイワードが決済相手を務め、当日決済を可能にする計画だ。",
+          "link": "https://coinpost.jp/?p=751660",
+          "publishedOn": "2026-12-10T21:30:57.000Z",
+          "wordCount": 3199,
+          "title": "ナスダック、発行企業主導のトークン化株式市場を2027年第2四半期に開設へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/nasdaq-tokenized.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/nasdaq-tokenized.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751659",
+          "author": "菊谷ルイス",
+          "description": "イーサリアムのコア開発者が、耐量子・耐AIへの移行を早めるため、次期アップグレード「ヘゴタ」から必須でない提案を外すことで合意した。ヴィタリック・ブテリン氏が11日、Xで明らかにした。",
+          "link": "https://coinpost.jp/?p=751659",
+          "publishedOn": "2026-12-10T21:05:54.000Z",
+          "wordCount": 3277,
+          "title": "「耐量子化を最優先」イーサリアム開発者、次期更新から非必須項目を除外",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751620",
+          "author": "Enzo",
+          "description": "イーサリアムの量子耐性化をフォーピラーズがレポートで整理。EFの2027年末目標はコンセンサス層まで含み、量子耐性アカウントは27年1Q末に使える見込み。署名サイズの拡大と約73万バリデータの署名集約が課題になる。",
+          "link": "https://coinpost.jp/?p=751620",
+          "publishedOn": "2026-12-10T21:00:37.000Z",
+          "wordCount": 3206,
+          "title": "イーサリアム量子耐性、アカウント実装は27年1Qに先行＝分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751661",
+          "author": "菊谷ルイス",
+          "description": "コインベースは10日、保管するビットコイン全量の量子攻撃への耐性確保を2027年1月19日までに終えると発表した。全資産の85%は2027年2月末、100%は同年末までに耐性化する目標で、顧客の対応は不要としている。",
+          "link": "https://coinpost.jp/?p=751661",
+          "publishedOn": "2026-12-10T20:47:39.000Z",
+          "wordCount": 3205,
+          "title": "コインベース、保管する全ビットコインの量子対策を来年1月19日までに完了へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751604",
+          "author": "Enzo",
+          "description": "クリプトクアントのアナリストによると、先週のビットコイン取引所への純流入は3万7500BTCと約2年ぶりの規模に達し、約17億2000万ドル相当の潜在的な売り圧力となった。同氏はAIや量子コンピューターへの懸念と価格調整が重なったと分析している。",
+          "link": "https://coinpost.jp/?p=751604",
+          "publishedOn": "2026-12-10T13:30:45.000Z",
+          "wordCount": 3276,
+          "title": "ビットコイン取引所純流入が約2年ぶり規模、売り圧力に警戒感＝アナリスト",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-market-1984524992.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-market-1984524992.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751561",
+          "author": "菊谷ルイス",
+          "description": "米FRBが日本時間10日早朝に今年2回目の利上げを決めた。アナリストは市場の反応が薄く利上げ回数が減ると予想し、ビットコインは実質金利の動きに左右される。",
+          "link": "https://coinpost.jp/?p=751561",
+          "publishedOn": "2026-12-10T13:00:45.000Z",
+          "wordCount": 3220,
+          "title": "米FRBのタカ派姿勢は今回のFOMCがピークか、アナリスト見解",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/bitcoin-us-cant-find-out.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/bitcoin-us-cant-find-out.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751647",
+          "author": "菊谷ルイス",
+          "description": "15年以上動かされていなかった568.23BTCのビットコインが、フィデリティのカストディ口座とみられるアドレスへ移ったと、Kairos Researchが10日に報告した。送金の理由は不明で、量子コンピュータ対策や売却の可能性もある。",
+          "link": "https://coinpost.jp/?p=751647",
+          "publishedOn": "2026-12-10T12:30:23.000Z",
+          "wordCount": 3212,
+          "title": "初期マイナーが15年ぶりに44億円相当のビットコインを移動、最近の大口送金事例も",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751444",
+          "author": "A.Yamada",
+          "description": "Plan C氏が仮想通貨ビットコインの過去の弱気相場と今回を比較。単純な下落率は66%で過去最小だが、当時の変動幅を加味すると2018年に次ぐ2番目の深刻さになると分析した。",
+          "link": "https://coinpost.jp/?p=751444",
+          "publishedOn": "2026-12-10T12:00:20.000Z",
+          "wordCount": 3218,
+          "title": "ビットコイン、今回の弱気相場は実質過去2番目に深刻＝Plan C",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/bitcoin-crash-dca-20260414-a-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/bitcoin-crash-dca-20260414-a-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=750042",
           "author": "Ritsuki.Kumazawa",
           "description": "BITCOIN JAPAN 2026で神田潤一議員らが登壇。神田氏は、米国のステーブルコイン法が日本の法制を参考にしたと米当局者から聞いたと明かした。円の決済圏の守り方やビットコインの役割とリスクも議論し、日本に好機があるとの見方も出た。",
@@ -1668,36 +1908,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/strc-strategy-bitcoin-bottom-this-fall.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/strc-strategy-bitcoin-bottom-this-fall.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750757",
-          "author": "CoinPost編集部",
-          "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。暗号解読懸念を受けた急落でBTC円は840万円台まで下落し、実現価格の5万2500ドルも割り込んだ。来週は25bp利上げがほぼ織り込まれたFOMCとCPI発表を控えるなか、従来のレンジ下限だった5万5000ドルを回復できるかが反発の鍵となる。",
-          "link": "https://coinpost.jp/?p=750757",
-          "publishedOn": "2026-12-06T02:30:52.000Z",
-          "wordCount": 3015,
-          "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750693",
-          "author": "CoinPost編集部",
-          "description": "今週は、仮想通貨ビットコインのスーパーサイクル分析、イーロン・マスク氏によるAI暗号解読懸念への応答、米IT大手8社による耐量子暗号への早期移行支持に関する記事が関心を集めた。",
-          "link": "https://coinpost.jp/?p=750693",
-          "publishedOn": "2026-12-06T00:25:37.000Z",
-          "wordCount": 3076,
-          "title": "週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
         }
       ]
     },
@@ -1706,6 +1916,16 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=633948",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/633948",
+          "publishedOn": "2026-12-10T14:43:40.000Z",
+          "wordCount": 518,
+          "title": "【12/10話題】デジタルユーロの法的枠組みが政治合意、しずおかFGと静岡鉄道のデジタル通貨活用の地域実証など（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/10191526/d75f97969950aa008ac552b58a39d46a.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=633936",
           "author": "OtsugaShinya",

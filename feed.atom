@@ -2,10 +2,180 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-10T09:30:21.219Z</updated>
+    <updated>2026-12-11T03:21:45.786Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[米上場ビット・デジタル、イーサリアム売却で借入1億ドルを全額返済]]></title>
+        <id>https://coinpost.jp/?p=751682</id>
+        <link href="https://coinpost.jp/?p=751682"/>
+        <updated>2026-12-11T02:30:56.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアム保有企業でナスダック上場のビット・デジタルは10日、ギャラクシー・デジタルからの担保付き借入の残り5,000万ドルを返済し、1億ドルの全額返済を終えたと発表した。担保に差し入れていたトークンの一部売却で賄った。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[レジャー旧ソフト、タップルート型ビットコインの秘密鍵が漏洩の恐れ＝開発者]]></title>
+        <id>https://coinpost.jp/?p=751680</id>
+        <link href="https://coinpost.jp/?p=751680"/>
+        <updated>2026-12-11T01:45:52.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン開発者のロバート・クラーク氏が、レジャーの端末でOSが2.6.0より古い場合にタップルート型の秘密鍵が漏れる恐れがあると警告した。更新と資金移動を促しており、レジャーはまだ正式に発表していない。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[メタプラネット傘下スーパープラネット、9週連続でビットコイン追加購入]]></title>
+        <id>https://coinpost.jp/?p=751681</id>
+        <link href="https://coinpost.jp/?p=751681"/>
+        <updated>2026-12-11T01:15:54.000Z</updated>
+        <summary type="html"><![CDATA[メタプラネット傘下の米ナスダック上場スーパープラネットが7日、5BTCを1BTCあたり平均約4万6,745.12ドルで追加購入した。保有量は2,160BTC、平均取得単価は約6万3,086.02ドルとなった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[x402社、日本株開示データAPIを公開　1回0.75JPYC]]></title>
+        <id>https://coinpost.jp/?p=751700</id>
+        <link href="https://coinpost.jp/?p=751700"/>
+        <updated>2026-12-11T00:51:10.000Z</updated>
+        <summary type="html"><![CDATA[金融庁EDINETの開示書類をもとにした日本株データAPI「EDINET402」のα版を、x402株式会社が公開した。1銘柄0.75JPYCか0.005USDCのステーブルコイン決済で、公開買付や大量保有、5期分の財務を取得できる。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[欧州機関、デジタルユーロの発行枠組みで基本合意　27年に試験運用を計画]]></title>
+        <id>https://coinpost.jp/?p=751687</id>
+        <link href="https://coinpost.jp/?p=751687"/>
+        <updated>2026-12-11T00:30:23.000Z</updated>
+        <summary type="html"><![CDATA[欧州連合理事会と欧州議会は、デジタルユーロの発行枠組みで基本合意。2027年に試験運用を行う計画であることや仮想通貨関連企業を含めた全ての決済サービス企業が流通させられることなどを説明した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘]]></title>
+        <id>https://coinpost.jp/?p=751656</id>
+        <link href="https://coinpost.jp/?p=751656"/>
+        <updated>2026-12-10T23:30:49.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン保有量で上場企業のトップ2であるストラテジーとストライブの経営陣が、AIや量子コンピュータのリスクに対する市場の反応は過剰だと述べた。ストライブは秘密鍵1つの解読に世界のAIチップで約2年かかると試算した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米下院金融サービス委員長に88歳の民主党議員、仮想通貨政策も主導へ]]></title>
+        <id>https://coinpost.jp/?p=751657</id>
+        <link href="https://coinpost.jp/?p=751657"/>
+        <updated>2026-12-10T22:25:50.000Z</updated>
+        <summary type="html"><![CDATA[米下院民主党は10日、金融サービス委員会の党トップに88歳のウォーターズ議員を続投させた。来年1月に委員長に就き、仮想通貨や住宅など民主党の金融政策と、トランプ政権が任命した規制当局の監督を主導する。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン、底打ちモデル8つ中7つが点灯＝NoodlesResearch]]></title>
+        <id>https://coinpost.jp/?p=751658</id>
+        <link href="https://coinpost.jp/?p=751658"/>
+        <updated>2026-12-10T22:02:52.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨の市場分析を手がけるNoodlesResearchは、ビットコインの底打ちを判定する8モデルのうち7つが5万708ドル付近で点灯したと分析した。グラスノードも底打ちシグナルを指摘する一方、FRBは12月10日に利上げを決めた。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ナスダック、発行企業主導のトークン化株式市場を2027年第2四半期に開設へ]]></title>
+        <id>https://coinpost.jp/?p=751660</id>
+        <link href="https://coinpost.jp/?p=751660"/>
+        <updated>2026-12-10T21:30:57.000Z</updated>
+        <summary type="html"><![CDATA[米取引所大手ナスダックは10日、発行企業が主導するトークン化株式の取引市場「Latitude ATS」を2027年第2四半期に開設する方針を明らかにした。米金融大手BNYとクラーケン親会社ペイワードが決済相手を務め、当日決済を可能にする計画だ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「耐量子化を最優先」イーサリアム開発者、次期更新から非必須項目を除外]]></title>
+        <id>https://coinpost.jp/?p=751659</id>
+        <link href="https://coinpost.jp/?p=751659"/>
+        <updated>2026-12-10T21:05:54.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムのコア開発者が、耐量子・耐AIへの移行を早めるため、次期アップグレード「ヘゴタ」から必須でない提案を外すことで合意した。ヴィタリック・ブテリン氏が11日、Xで明らかにした。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム量子耐性、アカウント実装は27年1Qに先行＝分析]]></title>
+        <id>https://coinpost.jp/?p=751620</id>
+        <link href="https://coinpost.jp/?p=751620"/>
+        <updated>2026-12-10T21:00:37.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムの量子耐性化をフォーピラーズがレポートで整理。EFの2027年末目標はコンセンサス層まで含み、量子耐性アカウントは27年1Q末に使える見込み。署名サイズの拡大と約73万バリデータの署名集約が課題になる。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コインベース、保管する全ビットコインの量子対策を来年1月19日までに完了へ]]></title>
+        <id>https://coinpost.jp/?p=751661</id>
+        <link href="https://coinpost.jp/?p=751661"/>
+        <updated>2026-12-10T20:47:39.000Z</updated>
+        <summary type="html"><![CDATA[コインベースは10日、保管するビットコイン全量の量子攻撃への耐性確保を2027年1月19日までに終えると発表した。全資産の85%は2027年2月末、100%は同年末までに耐性化する目標で、顧客の対応は不要としている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【12/10話題】デジタルユーロの法的枠組みが政治合意、しずおかFGと静岡鉄道のデジタル通貨活用の地域実証など（音声ニュース）]]></title>
+        <id>https://www.neweconomy.jp/?p=633948</id>
+        <link href="https://www.neweconomy.jp/posts/633948"/>
+        <updated>2026-12-10T14:43:40.000Z</updated>
+        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
+        <author>
+            <name>NewEconomyPodcast</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン取引所純流入が約2年ぶり規模、売り圧力に警戒感＝アナリスト]]></title>
+        <id>https://coinpost.jp/?p=751604</id>
+        <link href="https://coinpost.jp/?p=751604"/>
+        <updated>2026-12-10T13:30:45.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントのアナリストによると、先週のビットコイン取引所への純流入は3万7500BTCと約2年ぶりの規模に達し、約17億2000万ドル相当の潜在的な売り圧力となった。同氏はAIや量子コンピューターへの懸念と価格調整が重なったと分析している。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米FRBのタカ派姿勢は今回のFOMCがピークか、アナリスト見解]]></title>
+        <id>https://coinpost.jp/?p=751561</id>
+        <link href="https://coinpost.jp/?p=751561"/>
+        <updated>2026-12-10T13:00:45.000Z</updated>
+        <summary type="html"><![CDATA[米FRBが日本時間10日早朝に今年2回目の利上げを決めた。アナリストは市場の反応が薄く利上げ回数が減ると予想し、ビットコインは実質金利の動きに左右される。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[初期マイナーが15年ぶりに44億円相当のビットコインを移動、最近の大口送金事例も]]></title>
+        <id>https://coinpost.jp/?p=751647</id>
+        <link href="https://coinpost.jp/?p=751647"/>
+        <updated>2026-12-10T12:30:23.000Z</updated>
+        <summary type="html"><![CDATA[15年以上動かされていなかった568.23BTCのビットコインが、フィデリティのカストディ口座とみられるアドレスへ移ったと、Kairos Researchが10日に報告した。送金の理由は不明で、量子コンピュータ対策や売却の可能性もある。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン、今回の弱気相場は実質過去2番目に深刻＝Plan C]]></title>
+        <id>https://coinpost.jp/?p=751444</id>
+        <link href="https://coinpost.jp/?p=751444"/>
+        <updated>2026-12-10T12:00:20.000Z</updated>
+        <summary type="html"><![CDATA[Plan C氏が仮想通貨ビットコインの過去の弱気相場と今回を比較。単純な下落率は66%で過去最小だが、当時の変動幅を加味すると2018年に次ぐ2番目の深刻さになると分析した。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ルール整備で先行する日本に好機　神田議員らが議論]]></title>
         <id>https://coinpost.jp/?p=750042</id>
@@ -1174,26 +1344,6 @@
         <summary type="html"><![CDATA[ストラテジーのセイラー会長は7日、ビットコインの量子コンピュータ対策を3段階で示す論考をXで公開した。現在の署名は安全とし、耐量子署名は当面は任意の選択肢にとどめる立場。特定の提案やフォーク、コインの凍結は支持しないと明記した。]]></summary>
         <author>
             <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿]]></title>
-        <id>https://coinpost.jp/?p=750757</id>
-        <link href="https://coinpost.jp/?p=750757"/>
-        <updated>2026-12-06T02:30:52.000Z</updated>
-        <summary type="html"><![CDATA[bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。暗号解読懸念を受けた急落でBTC円は840万円台まで下落し、実現価格の5万2500ドルも割り込んだ。来週は25bp利上げがほぼ織り込まれたFOMCとCPI発表を控えるなか、従来のレンジ下限だった5万5000ドルを回復できるかが反発の鍵となる。]]></summary>
-        <author>
-            <name>CoinPost編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ]]></title>
-        <id>https://coinpost.jp/?p=750693</id>
-        <link href="https://coinpost.jp/?p=750693"/>
-        <updated>2026-12-06T00:25:37.000Z</updated>
-        <summary type="html"><![CDATA[今週は、仮想通貨ビットコインのスーパーサイクル分析、イーロン・マスク氏によるAI暗号解読懸念への応答、米IT大手8社による耐量子暗号への早期移行支持に関する記事が関心を集めた。]]></summary>
-        <author>
-            <name>CoinPost編集部</name>
         </author>
     </entry>
     <entry>
