@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-16T12:19:38.821Z</updated>
+    <updated>2026-12-16T21:41:23.008Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト]]></title>
+        <id>https://coinpost.jp/?p=752488</id>
+        <link href="https://coinpost.jp/?p=752488"/>
+        <updated>2026-12-16T13:00:30.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントのダークフォスト氏は16日、ビットコインのマイナー収益指標「プエル倍数」が0.6に低下したと指摘した。過去2回は2月と6月の目先の安値と重なった一方、相場の勢いが続くかは判断できないとしている。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[「AI、クリプト、量子が21世紀の社会構造に変革をもたらす技術に」＝フランクリン・テンプルトン]]></title>
         <id>https://coinpost.jp/?p=752417</id>
@@ -992,76 +1002,6 @@
         <link href="https://coinpost.jp/?p=751946"/>
         <updated>2026-12-12T12:00:55.000Z</updated>
         <summary type="html"><![CDATA[ギャラクシー・リサーチは、暗号技術への懸念からバイナンスなど5事業者がビットコイン供給量の3％超を新アドレスへ移したと報告した。量子コンピュータに脆弱とされる割合は36％から33％に下がった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算]]></title>
-        <id>https://coinpost.jp/?p=751916</id>
-        <link href="https://coinpost.jp/?p=751916"/>
-        <updated>2026-12-12T09:00:22.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨ビットコイン関連のアナリストが、5つの経路によるBTC炭素排出の相殺量がネットワークの年間排出量を上回る時期を2031〜2047年と試算した。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[コインベースのステーキングは「証券に該当せず」、米州の行政審理局が判断]]></title>
-        <id>https://coinpost.jp/?p=751932</id>
-        <link href="https://coinpost.jp/?p=751932"/>
-        <updated>2026-12-12T07:00:41.000Z</updated>
-        <summary type="html"><![CDATA[米ワシントン州の行政審理局は、コインベースのステーキングサービスは州法上の証券に当たらないとする初審命令を出した。州当局の訴えを棄却している。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？]]></title>
-        <id>https://coinpost.jp/?p=751926</id>
-        <link href="https://coinpost.jp/?p=751926"/>
-        <updated>2026-12-12T04:55:29.000Z</updated>
-        <summary type="html"><![CDATA[マイクロソフト共同創業者のビル・ゲイツ氏は、AIでビットコインの暗号アルゴリズムを破ることが可能になったと米CNBCで語った。NSAは暗号が破られたとは言及しておらず、米政府機関は即時かつ広範な脅威にならないと評価している。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案]]></title>
-        <id>https://coinpost.jp/?p=751927</id>
-        <link href="https://coinpost.jp/?p=751927"/>
-        <updated>2026-12-12T02:40:31.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン開発者のジェームズ・オバーン氏が12日、楕円曲線暗号（ECC）が破られた場合に備える新提案『Hashcover』を示した。P2MRとSHRINCS署名検証の2点に絞り、利用者が任意で使える設計だ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏]]></title>
-        <id>https://coinpost.jp/?p=751928</id>
-        <link href="https://coinpost.jp/?p=751928"/>
-        <updated>2026-12-12T02:25:36.000Z</updated>
-        <summary type="html"><![CDATA[米ファンド運用会社スカイブリッジ・キャピタル創業者のスカラムチ氏は、ビットコインの売りが過去の傾向を踏まえると3万ドル台前半まで深まる可能性があると語った。一方で、空売りには慎重な姿勢を示した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米投資銀行、量子懸念でビットコインの2027年末価格予想を約35％引き下げ]]></title>
-        <id>https://coinpost.jp/?p=751888</id>
-        <link href="https://coinpost.jp/?p=751888"/>
-        <updated>2026-12-12T01:45:06.000Z</updated>
-        <summary type="html"><![CDATA[投資銀行TDコーウェンは11日、ビットコインの2027年末予想を15万9,159ドルから10万4,038ドルへ34.6％引き下げた。量子コンピュータ関連の売りを受けた下方修正で、調査対象の仮想通貨保有企業5社の目標株価も下げた。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード]]></title>
-        <id>https://coinpost.jp/?p=751876</id>
-        <link href="https://coinpost.jp/?p=751876"/>
-        <updated>2026-12-12T00:50:59.000Z</updated>
-        <summary type="html"><![CDATA[グラスノードは、ビットコイン採掘の計算能力当たり収益が1日約21ドルと過去最低になったと明らかにした。2022年の弱気相場の最低より約63％低く、電気代を賄えない採掘業者による売却は価格の下押し圧力になるという。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>

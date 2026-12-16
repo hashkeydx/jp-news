@@ -635,6 +635,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752488",
+          "author": "Enzo",
+          "description": "クリプトクアントのダークフォスト氏は16日、ビットコインのマイナー収益指標「プエル倍数」が0.6に低下したと指摘した。過去2回は2月と6月の目先の安値と重なった一方、相場の勢いが続くかは判断できないとしている。",
+          "link": "https://coinpost.jp/?p=752488",
+          "publishedOn": "2026-12-16T13:00:30.000Z",
+          "wordCount": 3283,
+          "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752417",
           "author": "A.Yamada",
           "description": "フランクリン・テンプルトンのデジタル資産部門が、AI・仮想通貨含むクリプト・量子コンピュータが商取引や社会に与える影響を論じたレポートを公開した。",
@@ -1518,111 +1533,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751916",
-          "author": "A.Yamada",
-          "description": "仮想通貨ビットコイン関連のアナリストが、5つの経路によるBTC炭素排出の相殺量がネットワークの年間排出量を上回る時期を2031〜2047年と試算した。",
-          "link": "https://coinpost.jp/?p=751916",
-          "publishedOn": "2026-12-12T09:00:22.000Z",
-          "wordCount": 3300,
-          "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/04/bitcoingreen1.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/04/bitcoingreen1.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751932",
-          "author": "A.Yamada",
-          "description": "米ワシントン州の行政審理局は、コインベースのステーキングサービスは州法上の証券に当たらないとする初審命令を出した。州当局の訴えを棄却している。",
-          "link": "https://coinpost.jp/?p=751932",
-          "publishedOn": "2026-12-12T07:00:41.000Z",
-          "wordCount": 3214,
-          "title": "コインベースのステーキングは「証券に該当せず」、米州の行政審理局が判断",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/coinbase-new-pic.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/coinbase-new-pic.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751926",
-          "author": "菊谷ルイス",
-          "description": "マイクロソフト共同創業者のビル・ゲイツ氏は、AIでビットコインの暗号アルゴリズムを破ることが可能になったと米CNBCで語った。NSAは暗号が破られたとは言及しておらず、米政府機関は即時かつ広範な脅威にならないと評価している。",
-          "link": "https://coinpost.jp/?p=751926",
-          "publishedOn": "2026-12-12T04:55:29.000Z",
-          "wordCount": 3232,
-          "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/02/bill-gates-bitcoin-talk.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/02/bill-gates-bitcoin-talk.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751927",
-          "author": "菊谷ルイス",
-          "description": "ビットコイン開発者のジェームズ・オバーン氏が12日、楕円曲線暗号（ECC）が破られた場合に備える新提案『Hashcover』を示した。P2MRとSHRINCS署名検証の2点に絞り、利用者が任意で使える設計だ。",
-          "link": "https://coinpost.jp/?p=751927",
-          "publishedOn": "2026-12-12T02:40:31.000Z",
-          "wordCount": 3221,
-          "title": "第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751928",
-          "author": "菊谷ルイス",
-          "description": "米ファンド運用会社スカイブリッジ・キャピタル創業者のスカラムチ氏は、ビットコインの売りが過去の傾向を踏まえると3万ドル台前半まで深まる可能性があると語った。一方で、空売りには慎重な姿勢を示した。",
-          "link": "https://coinpost.jp/?p=751928",
-          "publishedOn": "2026-12-12T02:25:36.000Z",
-          "wordCount": 3227,
-          "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/12/skybridge.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/12/skybridge.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751888",
-          "author": "菊谷ルイス",
-          "description": "投資銀行TDコーウェンは11日、ビットコインの2027年末予想を15万9,159ドルから10万4,038ドルへ34.6％引き下げた。量子コンピュータ関連の売りを受けた下方修正で、調査対象の仮想通貨保有企業5社の目標株価も下げた。",
-          "link": "https://coinpost.jp/?p=751888",
-          "publishedOn": "2026-12-12T01:45:06.000Z",
-          "wordCount": 3294,
-          "title": "米投資銀行、量子懸念でビットコインの2027年末価格予想を約35％引き下げ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/even-more-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/even-more-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751876",
-          "author": "菊谷ルイス",
-          "description": "グラスノードは、ビットコイン採掘の計算能力当たり収益が1日約21ドルと過去最低になったと明らかにした。2022年の弱気相場の最低より約63％低く、電気代を賄えない採掘業者による売却は価格の下押し圧力になるという。",
-          "link": "https://coinpost.jp/?p=751876",
-          "publishedOn": "2026-12-12T00:50:59.000Z",
-          "wordCount": 3215,
-          "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/bitcoin-new-burn.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/bitcoin-new-burn.jpg"
         }
       ]
     },
