@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-17T16:30:09.223Z</updated>
+    <updated>2026-12-17T21:10:42.217Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定]]></title>
+        <id>https://coinpost.jp/?p=752687</id>
+        <link href="https://coinpost.jp/?p=752687"/>
+        <updated>2026-12-17T20:50:19.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアム財団の研究者7人が楕円曲線暗号への深刻な攻撃を特定した。ドレイク氏は10億ドル超を預かる機関に早めの資金移動を勧め、トルネード・キャッシュ利用者にも退出を促した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算]]></title>
         <id>https://coinpost.jp/?p=752661</id>
@@ -1194,16 +1204,6 @@
         <summary type="html"><![CDATA[ブロックストリームのアダム・バックCEOは13日、ビットコインの署名をSHRINCSとP-521で更新する構想をXで解説した。AIは魔法ではないとし、段階的な暗号の入れ替えは通常の手順だと説明。格子暗号の追加導入にも触れた。]]></summary>
         <author>
             <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『BN254』の安全性低下とは？　イーサリアム保有者は何をすべきか]]></title>
-        <id>https://coinpost.jp/?p=751954</id>
-        <link href="https://coinpost.jp/?p=751954"/>
-        <updated>2026-12-13T05:00:47.000Z</updated>
-        <summary type="html"><![CDATA[メタマスクなど通常のウォレットでイーサリアムを保有する人は、BN254の安全性低下に対応する必要はない。対応が必要なのはトルネード・キャッシュなどの利用者で、イーサリアムでは耐量子取引の実現が2027年上期の目標だ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>

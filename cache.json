@@ -635,6 +635,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752687",
+          "author": "菊谷ルイス",
+          "description": "イーサリアム財団の研究者7人が楕円曲線暗号への深刻な攻撃を特定した。ドレイク氏は10億ドル超を預かる機関に早めの資金移動を勧め、トルネード・キャッシュ利用者にも退出を促した。",
+          "link": "https://coinpost.jp/?p=752687",
+          "publishedOn": "2026-12-17T20:50:19.000Z",
+          "wordCount": 3225,
+          "title": "イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752661",
           "author": "Enzo",
           "description": "クリプトクアントのキ・ヨンジュCEOは17日、量子攻撃で失われうるビットコインは最悪でも約200万BTCとの試算を示した。攻撃が成功しても、初期の価格変動は売りより恐怖によるとみる。取引所の移管で公開鍵の露出は縮小している。",
@@ -1653,21 +1668,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751954",
-          "author": "菊谷ルイス",
-          "description": "メタマスクなど通常のウォレットでイーサリアムを保有する人は、BN254の安全性低下に対応する必要はない。対応が必要なのはトルネード・キャッシュなどの利用者で、イーサリアムでは耐量子取引の実現が2027年上期の目標だ。",
-          "link": "https://coinpost.jp/?p=751954",
-          "publishedOn": "2026-12-13T05:00:47.000Z",
-          "wordCount": 3293,
-          "title": "『BN254』の安全性低下とは？　イーサリアム保有者は何をすべきか",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
         }
       ]
     },
