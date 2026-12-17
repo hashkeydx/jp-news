@@ -635,6 +635,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752661",
+          "author": "Enzo",
+          "description": "クリプトクアントのキ・ヨンジュCEOは17日、量子攻撃で失われうるビットコインは最悪でも約200万BTCとの試算を示した。攻撃が成功しても、初期の価格変動は売りより恐怖によるとみる。取引所の移管で公開鍵の露出は縮小している。",
+          "link": "https://coinpost.jp/?p=752661",
+          "publishedOn": "2026-12-17T14:30:00.000Z",
+          "wordCount": 3293,
+          "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752655",
+          "author": "Enzo",
+          "description": "サンティメントは17日、ドル高が2026年の仮想通貨安の主因の一つとする分析を公開した。ドル指数は21カ月ぶりの高水準にある。トレーダーの間で法定通貨を評価する声が広がる現状を、過去の底とドルの転換点の関係から読み解く。",
+          "link": "https://coinpost.jp/?p=752655",
+          "publishedOn": "2026-12-17T14:00:49.000Z",
+          "wordCount": 3288,
+          "title": "仮想通貨年初来43％安、法定通貨評価は逆張りサインか＝サンティメント",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/Crypto-usa_0307.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/Crypto-usa_0307.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752608",
+          "author": "幸田直子",
+          "description": "投資家のダニエル・バッテン氏が、量子コンピューターやAIで暗号が破られた場合のリスクをビットコインと銀行で比較した。5項目中4項目でビットコインが有利とする一方、公開鍵が露出した休眠コインという弱点も指摘した。",
+          "link": "https://coinpost.jp/?p=752608",
+          "publishedOn": "2026-12-17T13:30:53.000Z",
+          "wordCount": 3253,
+          "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752670",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨ジーキャッシュのネットワークアップグレード「NU8」が17日、メインネットで稼働した。量子コンピュータに耐えるBonsai方式の透明アドレスを導入し、旧型のシールドプールSaplingへの新規入金を停止した。",
+          "link": "https://coinpost.jp/?p=752670",
+          "publishedOn": "2026-12-17T13:10:29.000Z",
+          "wordCount": 3219,
+          "title": "ジーキャッシュが先陣を切る、量子対策を備えたアップグレードをメインネットで実装",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/privacy-zcash-100000x.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/privacy-zcash-100000x.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752613",
+          "author": "Enzo",
+          "description": "ソラナ（SOL）を財務資産として保有する主な上場5社の評価額が16日時点で8億8,160万ドルとなり、2025年10月のピークから72.8％減った。保有量は21.8％増の1,663万SOL。SOL価格の下落が買い増し分を上回った。",
+          "link": "https://coinpost.jp/?p=752613",
+          "publishedOn": "2026-12-17T13:00:29.000Z",
+          "wordCount": 3222,
+          "title": "ソラナ保有の上場5社、評価額72.8％減　保有量は2割増＝分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752576",
           "author": "A.Yamada",
           "description": "仮想通貨取引所コインベースはトークン化株式サービスに、ブラックロックのiShares ETF11銘柄を参照するトークンを追加した。ビットコインや米国債、金銀などが含まれる。",
@@ -1593,51 +1668,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751853",
-          "author": "CoinPost編集部",
-          "description": "暗号解読を巡る警戒が和らぐなか、市場の関心はAI需要と投資の採算性に戻った。ビットコインは5万ドルを再び割り込み、米ハイテク株安に連れて下げた。オラクルとマイクロンの決算でAIインフラ投資の需給を確認できるか、bitbankアナリストが分析する。",
-          "link": "https://coinpost.jp/?p=751853",
-          "publishedOn": "2026-12-13T02:30:10.000Z",
-          "wordCount": 3026,
-          "title": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に｜bitbankアナリスト寄稿",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751709",
-          "author": "CoinPost編集部",
-          "description": "今週は、仮想通貨取引所CoinExの創業者ハイポ・ヤン氏によるビットコイン相場分析、グーグルの研究者による量子脅威分析、米FRBによる利上げに関する記事が関心を集めた。",
-          "link": "https://coinpost.jp/?p=751709",
-          "publishedOn": "2026-12-13T00:25:43.000Z",
-          "wordCount": 3074,
-          "title": "週刊仮想通貨ニュース（12/11）｜量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751965",
-          "author": "CoinPost編集部",
-          "description": "仮想通貨ビットコインは11日に一時4万5,600ドル台まで下落し、12日に4万8,000ドル付近へ反発した。米国株の23時間取引が日本時間7日に始まり、仮想通貨市場では流動性の低下がみられる。反発の持続には現物市場の買い需要の回復が必要だ。",
-          "link": "https://coinpost.jp/?p=751965",
-          "publishedOn": "2026-12-13T00:10:57.000Z",
-          "wordCount": 3028,
-          "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
         }
       ]
     },
@@ -1646,6 +1676,16 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=635503",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/635503",
+          "publishedOn": "2026-12-17T13:59:46.000Z",
+          "wordCount": 673,
+          "title": "【12/17話題】Zcashが耐量子対応アップグレードをメインネット有効化、米SECがオンチェーンレンディングは証券に該当せずと見解など（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/17181336/0a029032f0896af3f17975c3ffe41dc4.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=635491",
           "author": "OtsugaShinya",
