@@ -635,6 +635,66 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752569",
+          "author": "Enzo",
+          "description": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引いたカードは保管・発送・売却から選べる。",
+          "link": "https://coinpost.jp/?p=752569",
+          "publishedOn": "2026-12-17T02:06:35.000Z",
+          "wordCount": 3226,
+          "title": "コインベース、ポケモンカードの開封サービス開始　USDCで購入",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752559",
+          "author": "Enzo",
+          "description": "リミックスポイントは17日、上限5億円の購入枠に基づき、ビットコイン8.56BTCを6000万円で追加購入したと発表。平均取得単価は701万2000円で、7日の購入時を約1割下回った。下落局面に備えた指値注文の一部が約定した。",
+          "link": "https://coinpost.jp/?p=752559",
+          "publishedOn": "2026-12-17T01:21:56.000Z",
+          "wordCount": 3205,
+          "title": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752535",
+          "author": "A.Yamada",
+          "description": "クリプトクアントは、量子対策を背景に公開鍵が見えるビットコインが12月3日のピークから約92万BTC減少したと指摘。仮想通貨取引所バイナンスなどが移動させている。",
+          "link": "https://coinpost.jp/?p=752535",
+          "publishedOn": "2026-12-17T01:00:37.000Z",
+          "wordCount": 3216,
+          "title": "公開鍵が露出したビットコイン、約92万BTC減少　バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-custody-risk-and-safety-2667755225.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-custody-risk-and-safety-2667755225.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752531",
+          "author": "K.Kobayashi",
+          "description": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
+          "link": "https://coinpost.jp/?p=752531",
+          "publishedOn": "2026-12-17T00:15:16.000Z",
+          "wordCount": 3205,
+          "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/Donald-Trump.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/Donald-Trump.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752488",
           "author": "Enzo",
           "description": "クリプトクアントのダークフォスト氏は16日、ビットコインのマイナー収益指標「プエル倍数」が0.6に低下したと指摘した。過去2回は2月と6月の目先の安値と重なった一方、相場の勢いが続くかは判断できないとしている。",
@@ -1518,21 +1578,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751946",
-          "author": "菊谷ルイス",
-          "description": "ギャラクシー・リサーチは、暗号技術への懸念からバイナンスなど5事業者がビットコイン供給量の3％超を新アドレスへ移したと報告した。量子コンピュータに脆弱とされる割合は36％から33％に下がった。",
-          "link": "https://coinpost.jp/?p=751946",
-          "publishedOn": "2026-12-12T12:00:55.000Z",
-          "wordCount": 3282,
-          "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
         }
       ]
     },

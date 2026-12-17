@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-16T21:41:23.008Z</updated>
+    <updated>2026-12-17T02:20:10.148Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[コインベース、ポケモンカードの開封サービス開始　USDCで購入]]></title>
+        <id>https://coinpost.jp/?p=752569</id>
+        <link href="https://coinpost.jp/?p=752569"/>
+        <updated>2026-12-17T02:06:35.000Z</updated>
+        <summary type="html"><![CDATA[米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引いたカードは保管・発送・売却から選べる。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リミックスポイント、6000万円で8.56ビットコイン追加購入]]></title>
+        <id>https://coinpost.jp/?p=752559</id>
+        <link href="https://coinpost.jp/?p=752559"/>
+        <updated>2026-12-17T01:21:56.000Z</updated>
+        <summary type="html"><![CDATA[リミックスポイントは17日、上限5億円の購入枠に基づき、ビットコイン8.56BTCを6000万円で追加購入したと発表。平均取得単価は701万2000円で、7日の購入時を約1割下回った。下落局面に備えた指値注文の一部が約定した。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[公開鍵が露出したビットコイン、約92万BTC減少　バイナンスなどが未使用アドレスへ移動＝クリプトクアント]]></title>
+        <id>https://coinpost.jp/?p=752535</id>
+        <link href="https://coinpost.jp/?p=752535"/>
+        <updated>2026-12-17T01:00:37.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントは、量子対策を背景に公開鍵が見えるビットコインが12月3日のピークから約92万BTC減少したと指摘。仮想通貨取引所バイナンスなどが移動させている。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC]]></title>
+        <id>https://coinpost.jp/?p=752531</id>
+        <link href="https://coinpost.jp/?p=752531"/>
+        <updated>2026-12-17T00:15:16.000Z</updated>
+        <summary type="html"><![CDATA[CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト]]></title>
         <id>https://coinpost.jp/?p=752488</id>
@@ -994,16 +1034,6 @@
         <summary type="html"><![CDATA[仮想通貨ビットコインは11日に一時4万5,600ドル台まで下落し、12日に4万8,000ドル付近へ反発した。米国株の23時間取引が日本時間7日に始まり、仮想通貨市場では流動性の低下がみられる。反発の持続には現物市場の買い需要の回復が必要だ。]]></summary>
         <author>
             <name>CoinPost編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動]]></title>
-        <id>https://coinpost.jp/?p=751946</id>
-        <link href="https://coinpost.jp/?p=751946"/>
-        <updated>2026-12-12T12:00:55.000Z</updated>
-        <summary type="html"><![CDATA[ギャラクシー・リサーチは、暗号技術への懸念からバイナンスなど5事業者がビットコイン供給量の3％超を新アドレスへ移したと報告した。量子コンピュータに脆弱とされる割合は36％から33％に下がった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>
