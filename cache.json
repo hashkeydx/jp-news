@@ -635,6 +635,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752765",
+          "author": "CoinPost編集部",
+          "description": "与党が18日に決定した2027年度税制改正大綱で、信託型ステーブルコインの受益者別調書などを提出不要とする措置が示された。口座内限定のJPYSCのパブリックチェーン流通や、3メガバンクの共同発行計画への影響を整理する。",
+          "link": "https://coinpost.jp/?p=752765",
+          "publishedOn": "2026-12-18T07:22:50.000Z",
+          "wordCount": 3207,
+          "title": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/02/kokkai02062.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/02/kokkai02062.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752759",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新案の新版Waystoneを公表した。批判を受け、新たな暗号の一部を将来止める仕組みを削除し、導入のしやすさを優先する内容に改めた。",
+          "link": "https://coinpost.jp/?p=752759",
+          "publishedOn": "2026-12-18T07:00:40.000Z",
+          "wordCount": 3195,
+          "title": "ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752736",
+          "author": "菊谷ルイス",
+          "description": "USDC発行のサークルは18日、量子コンピュータでウォレットの署名が破られる事態に備え、ウォレットのアドレスと量子コンピュータに耐える鍵を紐づけて記録する「PQ Registry」を始めた。資産を移さず登録できるが、資金の保護や回復の保証はないという。",
+          "link": "https://coinpost.jp/?p=752736",
+          "publishedOn": "2026-12-18T03:35:53.000Z",
+          "wordCount": 3205,
+          "title": "サークル、量子リスクに備えウォレットの所有を事前記録できる仕組みを公開",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/circle_usdc1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/circle_usdc1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752722",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨イーサリアムの共同創設者ヴィタリック・ブテリン氏が17日、Xで、イーサリアムが近く量子コンピュータとAIに対して安全になると強い確信を示した。「イーサリアム3.0」と呼べる機能強化の加速や、プライバシーも楽観視している。",
+          "link": "https://coinpost.jp/?p=752722",
+          "publishedOn": "2026-12-18T02:30:49.000Z",
+          "wordCount": 3208,
+          "title": "『イーサリアム3.0』へ機能向上が加速、ヴィタリックが量子・AI対策を楽観視",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/vitalik-conference-ethereum-scaled.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/vitalik-conference-ethereum-scaled.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752728",
+          "author": "K.Kobayashi",
+          "description": "仮想通貨取引所クラーケンは、トークン化未上場株の取引サービスxPOを発表。最初はソラナ、イーサリアム、インク、Xレイヤーのブロックチェーン上で発行することなどを説明した。",
+          "link": "https://coinpost.jp/?p=752728",
+          "publishedOn": "2026-12-18T02:00:42.000Z",
+          "wordCount": 3217,
+          "title": "クラーケン、トークン化未上場株の取引サービス「xPO」発表　27年1月にローンチ予定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Kraken-xPO.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Kraken-xPO.png"
+        },
+        {
           "id": "https://coinpost.jp/?p=752717",
           "author": "Enzo",
           "description": "チェイナリシスの年次レポートによると、2026年の仮想通貨盗難額は100億ドルを超え過去最高を更新した。北朝鮮系が約80億ドルを奪い、バイナンス1件で64億ドルが流出。AIモデルの公開と攻撃件数の増加の重なりも指摘した。",
@@ -1796,6 +1871,106 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=635749",
+          "author": "gentosha_takahashi",
+          "description": "Baseが耐量子アカウントの導入に向け準備 米コインベース（Coinbase）が開発するイーサリアム（Ethereum）のレイヤー2ネットワーク「ベース（Base）」の開発チームが、耐量子ワーキンググループ（Base P […]",
+          "link": "https://www.neweconomy.jp/posts/635749",
+          "publishedOn": "2026-12-18T07:19:24.000Z",
+          "wordCount": 614,
+          "title": "Base、耐量子ワーキンググループ発足。33の企業・プロジェクトが参加",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18161037/b8d4d889cc99af74ef77873a7006c999.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635742",
+          "author": "gentosha_takahashi",
+          "description": "3カ月間で5億ドル超の資金損失を防止 暗号資産（仮想通貨）カストディ基盤を提供するファイアブロックス（Fireblocks）が、APIキーを狙った攻撃に関する分析を12月16日に公式ブログで公開した。あわせて、不審なAP […]",
+          "link": "https://www.neweconomy.jp/posts/635742",
+          "publishedOn": "2026-12-18T07:06:58.000Z",
+          "wordCount": 610,
+          "title": "ファイアブロックス、AIによるAPIキー攻撃の加速に警鐘。異常検知機能を標準搭載",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18160352/2e1f25bd517454402c361d0a997d65f7.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635728",
+          "author": "watanabeyousuke",
+          "description": "コンセンサスの安全性確保を約9カ月前倒し レイヤー1ブロックチェーン「ソラナ（Solana）」の開発を支援するソラナ財団（Solana Foundation）が、同ネットワークの耐量子対応ロードマップの更新を12月17日 […]",
+          "link": "https://www.neweconomy.jp/posts/635728",
+          "publishedOn": "2026-12-18T06:09:29.000Z",
+          "wordCount": 543,
+          "title": "ソラナ、耐量子対応を2027年2月に前倒し。資産保護とコンセンサスの安全性確保へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18150648/29fd51a3cba4aa004f6a9d47567cc6ca.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635715",
+          "author": "watanabeyousuke",
+          "description": "大規模資産管理機関にも早期対応を推奨 イーサリアム財団（Ethereum Foundation：EF）の研究者であるジャスティン・ドレイク（Justin Drake）氏が、同財団の研究チームによる楕円曲線暗号への新たな攻 […]",
+          "link": "https://www.neweconomy.jp/posts/635715",
+          "publishedOn": "2026-12-18T06:02:05.000Z",
+          "wordCount": 484,
+          "title": "イーサリアム財団の研究チーム、楕円曲線暗号への新たな攻撃手法を発見",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18150113/265672831b8de2949291cc3eba38aa56.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635695",
+          "author": "watanabeyousuke",
+          "description": "ビットコイン向け耐量子署名方式の仕様策定が進展 ビットコイン（Bitcoin）向けの耐量子署名方式「SHRINCS」に、ビットコイン改善提案（BIP）の番号「BIP363」が割り当てられた。同署名方式の共同開発者であるヨ […]",
+          "link": "https://www.neweconomy.jp/posts/635695",
+          "publishedOn": "2026-12-18T04:21:49.000Z",
+          "wordCount": 503,
+          "title": "ビットコイン向け耐量子署名方式「SHRINCS」にBIP363割り当て",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18131902/23eb087ff6aa1fa6ba5599538e0f4c73.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635688",
+          "author": "OtsugaShinya",
+          "description": "改訂案はネットワークの変更に限定、DeFi対応終了も予定 イーサリアム（Ethereum）のレイヤー2（L2）ネットワーク「スクロール（Scroll）」をAI向けに転換する改訂ガバナンス提案を再び投票にかけると、同ネット […]",
+          "link": "https://www.neweconomy.jp/posts/635688",
+          "publishedOn": "2026-12-18T04:07:07.000Z",
+          "wordCount": 498,
+          "title": "イーサL2のスクロール、AI特化パーミッション型ネットワークへの移行を再提案",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18130429/337c1d8bbf043027d1d5e8804e82967d.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635669",
+          "author": "OtsugaShinya",
+          "description": "既存ウォレットは資金を移さず耐量子署名に移行可能 国際送金大手マネーグラム（MoneyGram）と、ウォレットなどのデジタル資産インフラを提供するクロスミント（Crossmint）が、ブロックチェーン「ステラ（Stell […]",
+          "link": "https://www.neweconomy.jp/posts/635669",
+          "publishedOn": "2026-12-18T03:58:01.000Z",
+          "wordCount": 472,
+          "title": "マネーグラムとクロスミント、ステラ上で耐量子署名を用いた取引に成功",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18125553/389490508926edddffbf808878f7b615.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635643",
+          "author": "TanakaShuya",
+          "description": "日本郵便のデジタルスタンプラリーにNFTが活用 日本郵便とNFTマーケティング支援のスシトップマーケティング（SUSHI TOP MARKETING：以下、スシトップ）が、自治体や観光協会等向けに郵便局のデジタルスタンプ […]",
+          "link": "https://www.neweconomy.jp/posts/635643",
+          "publishedOn": "2026-12-18T03:53:03.000Z",
+          "wordCount": 484,
+          "title": "日本郵便とスシトップ、NFT活用のデジタルスタンプラリーを全国展開",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18125240/d35bf7919e1da30c2210ba439f2695d7.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635634",
+          "author": "OtsugaShinya",
+          "description": "2027年の新規制導入を見据え、現地法人とチームを整備へ 海外大手暗号資産（仮想通貨）取引所バイナンス（Binance）が、ウクライナでのライセンス取得と現地取引所の設立を計画しているようだ。同取引所の中東欧・中央アジア […]",
+          "link": "https://www.neweconomy.jp/posts/635634",
+          "publishedOn": "2026-12-18T03:50:28.000Z",
+          "wordCount": 604,
+          "title": "バイナンス、ウクライナでライセンス取得と現地取引所の設立を計画",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18124745/e12898850dee02215d075eae4ffd0257.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635615",
+          "author": "OtsugaShinya",
+          "description": "OCCが12月9日に受理、意見募集は来年1月7日まで 米投資アプリを運営するロビンフッド・マーケッツ（Robinhood Markets）が、暗号資産（仮想通貨）のカストディ（保管・管理）事業に向け、米通貨監督庁（OCC […]",
+          "link": "https://www.neweconomy.jp/posts/635615",
+          "publishedOn": "2026-12-18T02:32:17.000Z",
+          "wordCount": 605,
+          "title": "ロビンフッド、米連邦信託銀行の設立申請。暗号資産カストディ事業に向け",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18113749/acf33cbf072f0c08346da21c8e3ac040.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=635558",
           "author": "watanabeyousuke",
