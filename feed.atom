@@ -2,10 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-18T19:43:56.528Z</updated>
+    <updated>2026-12-18T23:39:38.434Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定]]></title>
+        <id>https://coinpost.jp/?p=752831</id>
+        <link href="https://coinpost.jp/?p=752831"/>
+        <updated>2026-12-18T22:35:15.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に]]></title>
+        <id>https://coinpost.jp/?p=752832</id>
+        <link href="https://coinpost.jp/?p=752832"/>
+        <updated>2026-12-18T21:55:17.000Z</updated>
+        <summary type="html"><![CDATA[米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移]]></title>
+        <id>https://coinpost.jp/?p=752833</id>
+        <link href="https://coinpost.jp/?p=752833"/>
+        <updated>2026-12-18T21:35:19.000Z</updated>
+        <summary type="html"><![CDATA[日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万5,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却]]></title>
+        <id>https://coinpost.jp/?p=752834</id>
+        <link href="https://coinpost.jp/?p=752834"/>
+        <updated>2026-12-18T21:20:21.000Z</updated>
+        <summary type="html"><![CDATA[カナダの投資会社Tony G Corpは18日、購入したビットコインの半分を、購入時の平均価格より約11％低い水準で売却したと発表した。売却代金は約2.5億円で、一部で銅探査企業の株式を取得したとみられる。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し]]></title>
+        <id>https://coinpost.jp/?p=752835</id>
+        <link href="https://coinpost.jp/?p=752835"/>
+        <updated>2026-12-18T20:55:23.000Z</updated>
+        <summary type="html"><![CDATA[マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[グラスノード、イーサリアムの34％が量子リスクに露出と集計]]></title>
         <id>https://coinpost.jp/?p=752794</id>
@@ -1254,26 +1304,6 @@
         <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
         <author>
             <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[グレースケール、ハイパーリキッドの米国展開を2027年と予測]]></title>
-        <id>https://www.neweconomy.jp/?p=634584</id>
-        <link href="https://www.neweconomy.jp/posts/634584"/>
-        <updated>2026-12-14T08:09:18.000Z</updated>
-        <summary type="html"><![CDATA[規制対象機関によるハイパーリキッドの利用開始を見込む 米暗号資産（仮想通貨）運用会社グレースケール（Grayscale）が、米国の規制対象機関によるハイパーリキッド（Hyperliquid）の無期限先物取引が2027年に […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ]]></title>
-        <id>https://www.neweconomy.jp/?p=634577</id>
-        <link href="https://www.neweconomy.jp/posts/634577"/>
-        <updated>2026-12-14T07:57:10.000Z</updated>
-        <summary type="html"><![CDATA[SBI新生銀行とKbankがテストネットで概念実証を予定 SBIホールディングスが、韓国のインターネット専業銀行ケイバンク（Kbank）と、ステーブルコインを活用した国際送金・決済分野での協業に向けた基本合意書を締結した […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
         </author>
     </entry>
     <entry>

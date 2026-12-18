@@ -635,6 +635,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752831",
+          "author": "菊谷ルイス",
+          "description": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
+          "link": "https://coinpost.jp/?p=752831",
+          "publishedOn": "2026-12-18T22:35:15.000Z",
+          "wordCount": 3214,
+          "title": "イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752832",
+          "author": "菊谷ルイス",
+          "description": "米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。",
+          "link": "https://coinpost.jp/?p=752832",
+          "publishedOn": "2026-12-18T21:55:17.000Z",
+          "wordCount": 3202,
+          "title": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/08/irs-2020-crypto.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/08/irs-2020-crypto.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752833",
+          "author": "菊谷ルイス",
+          "description": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万5,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
+          "link": "https://coinpost.jp/?p=752833",
+          "publishedOn": "2026-12-18T21:35:19.000Z",
+          "wordCount": 3280,
+          "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752834",
+          "author": "菊谷ルイス",
+          "description": "カナダの投資会社Tony G Corpは18日、購入したビットコインの半分を、購入時の平均価格より約11％低い水準で売却したと発表した。売却代金は約2.5億円で、一部で銅探査企業の株式を取得したとみられる。",
+          "link": "https://coinpost.jp/?p=752834",
+          "publishedOn": "2026-12-18T21:20:21.000Z",
+          "wordCount": 3220,
+          "title": "カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752835",
+          "author": "菊谷ルイス",
+          "description": "マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。",
+          "link": "https://coinpost.jp/?p=752835",
+          "publishedOn": "2026-12-18T20:55:23.000Z",
+          "wordCount": 3211,
+          "title": "マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/microsoft0514.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/microsoft0514.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752794",
           "author": "Enzo",
           "description": "グラスノードは、公開鍵がオンチェーンで確認できるアドレスにあるイーサリアムが4,214万ETHと供給の34.4％に上ると集計した。取引所保有は1,321万ETH。取引所の移管で露出が減るビットコインとは逆に、直近30日で34.3万ETH増えた。",
@@ -2260,26 +2335,6 @@
           "wordCount": 642,
           "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース）",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/14182601/ff1238dc9d9fa4e7ef4b90676c3b37e5.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=634584",
-          "author": "OtsugaShinya",
-          "description": "規制対象機関によるハイパーリキッドの利用開始を見込む 米暗号資産（仮想通貨）運用会社グレースケール（Grayscale）が、米国の規制対象機関によるハイパーリキッド（Hyperliquid）の無期限先物取引が2027年に […]",
-          "link": "https://www.neweconomy.jp/posts/634584",
-          "publishedOn": "2026-12-14T08:09:18.000Z",
-          "wordCount": 668,
-          "title": "グレースケール、ハイパーリキッドの米国展開を2027年と予測",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/14170818/7a753218f2527dcaf93c9fdaa13de25e.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=634577",
-          "author": "OtsugaShinya",
-          "description": "SBI新生銀行とKbankがテストネットで概念実証を予定 SBIホールディングスが、韓国のインターネット専業銀行ケイバンク（Kbank）と、ステーブルコインを活用した国際送金・決済分野での協業に向けた基本合意書を締結した […]",
-          "link": "https://www.neweconomy.jp/posts/634577",
-          "publishedOn": "2026-12-14T07:57:10.000Z",
-          "wordCount": 619,
-          "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/14172423/de209bcdd4d31294c644d841c5e7a541.jpg"
         }
       ]
     }
