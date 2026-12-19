@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-19T10:43:22.031Z</updated>
+    <updated>2026-12-19T15:52:36.316Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点]]></title>
+        <id>https://coinpost.jp/?p=752863</id>
+        <link href="https://coinpost.jp/?p=752863"/>
+        <updated>2026-12-19T11:00:49.000Z</updated>
+        <summary type="html"><![CDATA[ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因]]></title>
         <id>https://coinpost.jp/?p=752878</id>
@@ -1174,136 +1184,6 @@
         <summary type="html"><![CDATA[日本ブロックチェーン協会（JBA）は16日、「JBA Blockchain Award 2026」をYouTubeでライブ配信する。電子決済手段型ステーブルコインを発行するJPYC株式会社の岡部典孝代表がスペシャルゲストとして出演する。]]></summary>
         <author>
             <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ポリマーケット、新取引基盤「NEX」に移行。テストで新規注文の処理速度が約200倍に]]></title>
-        <id>https://www.neweconomy.jp/?p=634779</id>
-        <link href="https://www.neweconomy.jp/posts/634779"/>
-        <updated>2026-12-15T03:48:20.000Z</updated>
-        <summary type="html"><![CDATA[1秒あたりの処理能力は従来の10倍に 予測市場プラットフォーム「ポリマーケット（Polymarket）」の売買注文を処理する取引基盤が「ネックス（NEX）」に刷新された。12月14日に発表された。今回の移行対象は、ブロッ […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[リミックスポイント、2日連続でビットコイン追加購入を発表。総額は7000万円]]></title>
-        <id>https://www.neweconomy.jp/?p=634773</id>
-        <link href="https://www.neweconomy.jp/posts/634773"/>
-        <updated>2026-12-15T03:43:13.000Z</updated>
-        <summary type="html"><![CDATA[BTC保有量は計算上約1,650BTCに 東証スタンダード上場企業のリミックスポイント（Remixpoint）が、暗号資産（仮想通貨）ビットコイン（BTC）の追加購入を12月14日、15日にそれぞれ発表した。 14日の発 […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[オープンAI、Macを音声や文字で操作する「スカイダイブ」提供開始]]></title>
-        <id>https://www.neweconomy.jp/?p=634766</id>
-        <link href="https://www.neweconomy.jp/posts/634766"/>
-        <updated>2026-12-15T03:38:02.000Z</updated>
-        <summary type="html"><![CDATA[ChatGPTのProとBusinessのPremiumシート利用者向け 米オープンAI（OpenAI）が、音声やテキストの指示でMacをリアルタイムに操作できる新機能「スカイダイブ（Skydive）」の提供開始を12月 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[メタプラネット傘下スーパープラネット、8ビットコインを追加購入　10週連続買い増し]]></title>
-        <id>https://coinpost.jp/?p=752185</id>
-        <link href="https://coinpost.jp/?p=752185"/>
-        <updated>2026-12-15T02:30:31.000Z</updated>
-        <summary type="html"><![CDATA[メタプラネット傘下で米ナスダック上場のスーパープラネットが、9日から11日に8BTCの仮想通貨ビットコインを追加購入した。保有量は2,168BTCのビットコインとなり、購入の開示は10週連続となった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USDC発行企業サークル、量子対策で最も機密性の高い鍵を2027年3月末までに強化]]></title>
-        <id>https://coinpost.jp/?p=752186</id>
-        <link href="https://coinpost.jp/?p=752186"/>
-        <updated>2026-12-15T02:15:33.000Z</updated>
-        <summary type="html"><![CDATA[USDCを発行するサークルは14日、量子コンピュータ時代に備え、最も機密性の高い鍵を2027年3月31日までに強化する目標を発表した。業界にも同じ期限までの準備を促し、既存口座の所有を事前に記録する仕組みを今週中に始める予定だ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[東証上場WIZE、ソラナ活用企業向けに量子対策の助言サービスを開始]]></title>
-        <id>https://coinpost.jp/?p=752201</id>
-        <link href="https://coinpost.jp/?p=752201"/>
-        <updated>2026-12-15T02:00:31.000Z</updated>
-        <summary type="html"><![CDATA[東証グロース上場のWIZEが、ソラナを活用する企業向けに耐量子暗号への移行を見据えたサイバーセキュリティ対策の助言を開始した。ソラナ財団は資産の耐量子暗号保護を2027年3月31日までに導入する目標を掲げている。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[リミックスポイント、5.45ビットコインを4000万円で追加購入]]></title>
-        <id>https://coinpost.jp/?p=752218</id>
-        <link href="https://coinpost.jp/?p=752218"/>
-        <updated>2026-12-15T01:55:50.000Z</updated>
-        <summary type="html"><![CDATA[リミックスポイントは15日、ビットコイン5.45330607BTCを4,000万円で追加購入したと発表した。平均取得単価は733万5,000円。価格下落局面を想定した指値注文の一部が約定し、10日決議の上限5億円枠からの取得は、14日に続き2回目となる。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米OCC、ステーブルコイン発行者ライセンスの早めの申請促す　ジーニアス法の施行間近に]]></title>
-        <id>https://coinpost.jp/?p=752192</id>
-        <link href="https://coinpost.jp/?p=752192"/>
-        <updated>2026-12-15T01:42:47.000Z</updated>
-        <summary type="html"><![CDATA[米通貨監督庁は、ジーニアス法に基づく決済用ステーブルコイン発行者の認可申請と適用免除要請の受付を始めた。同法は2027年1月18日に施行される。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[国内初、バイナンスジャパンに「SAPIEN」と「USDS」上場]]></title>
-        <id>https://www.neweconomy.jp/?p=634700</id>
-        <link href="https://www.neweconomy.jp/posts/634700"/>
-        <updated>2026-12-15T01:10:06.000Z</updated>
-        <summary type="html"><![CDATA[DAI後継のUSDSは暗号資産として取り扱い 国内暗号資産（仮想通貨）取引所バイナンスジャパン（Binance Japan）が、「サピエン：Sapien（SAPIEN）」と「ユーエスディーエス（USDS）」の取り扱いを1 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SBI、韓国Kbankと日韓ステーブルコイン送金で基本合意]]></title>
-        <id>https://coinpost.jp/?p=752204</id>
-        <link href="https://coinpost.jp/?p=752204"/>
-        <updated>2026-12-15T00:55:43.000Z</updated>
-        <summary type="html"><![CDATA[SBIホールディングスは14日、韓国のKbankとステーブルコインを活用した日韓間の送金・決済で協業する基本合意書を締結した。SBI新生銀行とKbankが円建てステーブルコインJPYSCなどを使い、テストネットで概念実証を行う予定。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム、量子対策を取引と合意形成の両方で試験運用]]></title>
-        <id>https://coinpost.jp/?p=752187</id>
-        <link href="https://coinpost.jp/?p=752187"/>
-        <updated>2026-12-15T00:33:35.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムのコア開発者テレンス氏は14日、ヘゴタ向けテストネット「hegota-devnet-0」の稼働を明らかにした。取引処理とブロック承認の両方で量子コンピュータへの備えを検証し、メインネット導入は2027年1～3月期が目標だ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[仮想通貨ウォレット『トレザー』、配送委託先の顧客情報流出で新たに11.4万人に被害]]></title>
-        <id>https://coinpost.jp/?p=752169</id>
-        <link href="https://coinpost.jp/?p=752169"/>
-        <updated>2026-12-15T00:05:52.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨ハードウェアウォレット大手のトレザーは、配送パートナーSkladonから他にも注文データが流出し、被害が計11万4,133人にのぼると明らかにした。氏名や住所などが含まれ、詐欺への注意を呼びかけている。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[マイクロソフト製ソフトの脆弱性で約3300台のサーバーがハッキング被害、イーサスキャンも]]></title>
-        <id>https://coinpost.jp/?p=752168</id>
-        <link href="https://coinpost.jp/?p=752168"/>
-        <updated>2026-12-14T23:10:35.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムのブロックチェーン検索サービス大手Etherscanは14日、マイクロソフト製ソフトの脆弱性を突いたハッキングを一部サーバーで確認したと公表した。修正の適用や鍵の入れ替えを進めており、影響範囲の調査は続いている。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>
