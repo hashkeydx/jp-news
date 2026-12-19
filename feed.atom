@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-19T05:01:50.352Z</updated>
+    <updated>2026-12-19T10:43:22.031Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因]]></title>
+        <id>https://coinpost.jp/?p=752878</id>
+        <link href="https://coinpost.jp/?p=752878"/>
+        <updated>2026-12-19T07:00:32.000Z</updated>
+        <summary type="html"><![CDATA[ソラナ財務企業フォワード・インダストリーズが2026年度の暫定決算を発表。通期は純損失5億4,800万ドル、第4四半期は黒字だった。証拠金ローンは借り換えた。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先]]></title>
         <id>https://coinpost.jp/?p=752886</id>
@@ -1292,56 +1302,6 @@
         <link href="https://coinpost.jp/?p=752168"/>
         <updated>2026-12-14T23:10:35.000Z</updated>
         <summary type="html"><![CDATA[イーサリアムのブロックチェーン検索サービス大手Etherscanは14日、マイクロソフト製ソフトの脆弱性を突いたハッキングを一部サーバーで確認したと公表した。修正の適用や鍵の入れ替えを進めており、影響範囲の調査は続いている。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[自民党、量子コンピュータにも耐える暗号技術への早急な移行を要請]]></title>
-        <id>https://coinpost.jp/?p=752167</id>
-        <link href="https://coinpost.jp/?p=752167"/>
-        <updated>2026-12-14T22:25:47.000Z</updated>
-        <summary type="html"><![CDATA[自民党の国家サイバーセキュリティ戦略本部は11日、政府から暗号技術の動向の説明を受け、量子コンピュータにも耐えられる耐量子計算機暗号への早急な移行を求めた。AIによる解読の進展への不安が背景にある。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米株安のなかビットコインは週足で2.5％高、9週連続安に歯止め＝レポート]]></title>
-        <id>https://coinpost.jp/?p=752166</id>
-        <link href="https://coinpost.jp/?p=752166"/>
-        <updated>2026-12-14T21:55:45.000Z</updated>
-        <summary type="html"><![CDATA[ビットコインの週足終値が前週比2.5％高の4万7,600ドルとなり、9週連続の下落に歯止めがかかった。ウィンターミュートは、米国で来年も追加利上げが見込まれるなか、反発が続くかの確認にはETFの資金流入が続くことが必要だと分析した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーキャッシュ考案者、ルール変更不要のビットコイン量子対策ツールを公開]]></title>
-        <id>https://coinpost.jp/?p=752165</id>
-        <link href="https://coinpost.jp/?p=752165"/>
-        <updated>2026-12-14T21:25:43.000Z</updated>
-        <summary type="html"><![CDATA[ecash考案者のデビッド・チャウム氏が、ビットコインを量子コンピュータに強い署名の鍵に結びつけるツール「Q-Proof」を公開した。ルール変更は不要だが盗難は防げず、効果は対応ウォレットや買い手の確認に左右される。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットマインのトム・リー会長「リスク資産の売りは大方終了」、17億円相当のイーサリアムを追加購入]]></title>
-        <id>https://coinpost.jp/?p=752164</id>
-        <link href="https://coinpost.jp/?p=752164"/>
-        <updated>2026-12-14T20:50:42.000Z</updated>
-        <summary type="html"><![CDATA[米上場のビットマインは14日、過去1週間に7,578ETHのイーサリアムを買い増し、保有量が6,109,405ETHになったと発表した。供給量の4.99％にあたり、目標の5％に迫っている。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ストラテジーが500ビットコインを買い増し、ストライブも追加購入を実施]]></title>
-        <id>https://coinpost.jp/?p=752163</id>
-        <link href="https://coinpost.jp/?p=752163"/>
-        <updated>2026-12-14T20:46:27.000Z</updated>
-        <summary type="html"><![CDATA[世界最大のビットコイン保有上場企業である米ストラテジーは14日、7日から13日の1週間に500BTCのビットコインを買い増したと報告。2位の米ストライブも99BTCを買い増し、保有量は44,310BTCとなった。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>
