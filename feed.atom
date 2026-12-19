@@ -2,10 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-18T23:39:38.434Z</updated>
+    <updated>2026-12-19T05:01:50.352Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先]]></title>
+        <id>https://coinpost.jp/?p=752886</id>
+        <link href="https://coinpost.jp/?p=752886"/>
+        <updated>2026-12-19T04:35:33.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[英大手銀、売り局面でもアービトラムに強気　収益重視の流れを予想]]></title>
+        <id>https://coinpost.jp/?p=752858</id>
+        <link href="https://coinpost.jp/?p=752858"/>
+        <updated>2026-12-19T03:15:54.000Z</updated>
+        <summary type="html"><![CDATA[英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証]]></title>
+        <id>https://coinpost.jp/?p=752857</id>
+        <link href="https://coinpost.jp/?p=752857"/>
+        <updated>2026-12-19T01:30:32.000Z</updated>
+        <summary type="html"><![CDATA[米仮想通貨保管企業アンカレッジ・デジタルが、量子コンピュータ対策のビットコイン保管庫への預け入れと送金を実証した。秘密情報はすべて専用機器内で処理し、研究段階の取り組みという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す]]></title>
+        <id>https://coinpost.jp/?p=752829</id>
+        <link href="https://coinpost.jp/?p=752829"/>
+        <updated>2026-12-19T01:00:11.000Z</updated>
+        <summary type="html"><![CDATA[セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計]]></title>
+        <id>https://coinpost.jp/?p=752830</id>
+        <link href="https://coinpost.jp/?p=752830"/>
+        <updated>2026-12-18T23:45:13.000Z</updated>
+        <summary type="html"><![CDATA[米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定]]></title>
         <id>https://coinpost.jp/?p=752831</id>
@@ -1294,16 +1344,6 @@
         <summary type="html"><![CDATA[世界最大のビットコイン保有上場企業である米ストラテジーは14日、7日から13日の1週間に500BTCのビットコインを買い増したと報告。2位の米ストライブも99BTCを買い増し、保有量は44,310BTCとなった。]]></summary>
         <author>
             <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=634608</id>
-        <link href="https://www.neweconomy.jp/posts/634608"/>
-        <updated>2026-12-14T16:08:18.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
         </author>
     </entry>
     <entry>

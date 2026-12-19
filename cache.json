@@ -635,6 +635,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752886",
+          "author": "菊谷ルイス",
+          "description": "イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。",
+          "link": "https://coinpost.jp/?p=752886",
+          "publishedOn": "2026-12-19T04:35:33.000Z",
+          "wordCount": 3213,
+          "title": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752858",
+          "author": "菊谷ルイス",
+          "description": "英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。",
+          "link": "https://coinpost.jp/?p=752858",
+          "publishedOn": "2026-12-19T03:15:54.000Z",
+          "wordCount": 3207,
+          "title": "英大手銀、売り局面でもアービトラムに強気　収益重視の流れを予想",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/trader-joe-arbitrum.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/trader-joe-arbitrum.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752857",
+          "author": "菊谷ルイス",
+          "description": "米仮想通貨保管企業アンカレッジ・デジタルが、量子コンピュータ対策のビットコイン保管庫への預け入れと送金を実証した。秘密情報はすべて専用機器内で処理し、研究段階の取り組みという。",
+          "link": "https://coinpost.jp/?p=752857",
+          "publishedOn": "2026-12-19T01:30:32.000Z",
+          "wordCount": 3208,
+          "title": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anchorage-bitcoin-PQC.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anchorage-bitcoin-PQC.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752829",
+          "author": "菊谷ルイス",
+          "description": "セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。",
+          "link": "https://coinpost.jp/?p=752829",
+          "publishedOn": "2026-12-19T01:00:11.000Z",
+          "wordCount": 3197,
+          "title": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/google-chrome-prediction-market-ban.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/google-chrome-prediction-market-ban.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752830",
+          "author": "菊谷ルイス",
+          "description": "米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。",
+          "link": "https://coinpost.jp/?p=752830",
+          "publishedOn": "2026-12-18T23:45:13.000Z",
+          "wordCount": 3208,
+          "title": "11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/new-sec-with-american-flag.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/new-sec-with-american-flag.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752831",
           "author": "菊谷ルイス",
           "description": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
@@ -2325,16 +2400,6 @@
           "wordCount": 654,
           "title": "国内初、バイナンスジャパンに「SAPIEN」と「USDS」上場",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/15110839/8fe8625479634b0b59285d59f017685d.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=634608",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/634608",
-          "publishedOn": "2026-12-14T16:08:18.000Z",
-          "wordCount": 642,
-          "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/14182601/ff1238dc9d9fa4e7ef4b90676c3b37e5.jpg"
         }
       ]
     }
