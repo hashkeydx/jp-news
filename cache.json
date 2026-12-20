@@ -635,6 +635,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752710",
+          "author": "CoinPost編集部",
+          "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。米ハイテク株安とFRB高官のタカ派発言を背景にBTC円は一時690万円まで下落し、現物ETFからも5営業日連続で資金が純流出。23日発表のPCEデフレーターや米中関係の行方を見極めながら、二番底形成と760万円台回復を目指す展開となるか注目される。",
+          "link": "https://coinpost.jp/?p=752710",
+          "publishedOn": "2026-12-20T02:30:57.000Z",
+          "wordCount": 3024,
+          "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752743",
           "author": "CoinPost編集部",
           "description": "今週は、仮想通貨ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。",
@@ -1563,21 +1578,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/chainlink-nyse.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/chainlink-nyse.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752324",
-          "author": "菊谷ルイス",
-          "description": "イーサリアム共同創設者のヴィタリック・ブテリン氏が、ネットワークの暗号強度を長期的に160ビットとする目標を提案した。128ビットは将来にわたり十分とは限らず、AIによる暗号解析が想定以上に進むリスクがあるという。",
-          "link": "https://coinpost.jp/?p=752324",
-          "publishedOn": "2026-12-15T19:45:46.000Z",
-          "wordCount": 3225,
-          "title": "ヴィタリックが提案、イーサリアムの暗号強度を『160ビット』に引き上げ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/09/vitalik_20220926_011.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/09/vitalik_20220926_011.jpg"
         }
       ]
     },
@@ -1915,16 +1915,6 @@
           "wordCount": 742,
           "title": "チェーンリンク、プラットフォーム全体で耐量子暗号の実装を推進、2027年導入へ",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/16144752/9e01ba2f505ac5c609d470e1939c77b8.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=634958",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/634958",
-          "publishedOn": "2026-12-15T11:00:38.000Z",
-          "wordCount": 657,
-          "title": "【12/15話題】自民党PTがオンチェーン金融の第2次提言、スクエニとエネチェンジがOasys活用「Pocket Tree」提供へなど（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/15191441/abf6d5d7d92a690a2f566a618baf65dc.jpg"
         }
       ]
     }
