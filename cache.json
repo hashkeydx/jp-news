@@ -635,6 +635,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752743",
+          "author": "CoinPost編集部",
+          "description": "今週は、仮想通貨ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。",
+          "link": "https://coinpost.jp/?p=752743",
+          "publishedOn": "2026-12-20T00:25:23.000Z",
+          "wordCount": 3065,
+          "title": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752863",
           "author": "A.Yamada",
           "description": "ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。",
@@ -1563,66 +1578,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/09/vitalik_20220926_011.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/09/vitalik_20220926_011.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752304",
-          "author": "Enzo",
-          "description": "ビットコイン開発者のオルロフスキー氏が、署名方式を強化するソフトフォーク案「Golditree」を提案した。鍵を隠す新出力形式とDecaf448署名を導入し、約6ヶ月後に耐量子のハッシュベース署名を加える2段階案で、移行は任意とする。",
-          "link": "https://coinpost.jp/?p=752304",
-          "publishedOn": "2026-12-15T13:30:56.000Z",
-          "wordCount": 3226,
-          "title": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752300",
-          "author": "Enzo",
-          "description": "米24州が14日、スポーツのイベント契約を認めるCFTCの予測市場規則は違法だとして提訴した。マサチューセッツ州最高裁はカルシへの差し止めを支持し、NY市議会はポリマーケットやコインベースなど5社に広告手法を問いただした。",
-          "link": "https://coinpost.jp/?p=752300",
-          "publishedOn": "2026-12-15T13:00:36.000Z",
-          "wordCount": 3233,
-          "title": "米24州、予測市場めぐりCFTCを提訴　スポーツ契約容認の新規則に反発",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/cftc-new-leader.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/cftc-new-leader.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752323",
-          "author": "菊谷ルイス",
-          "description": "ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。",
-          "link": "https://coinpost.jp/?p=752323",
-          "publishedOn": "2026-12-15T12:55:22.000Z",
-          "wordCount": 3223,
-          "title": "ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/10/gold-tether-up-up-up.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/10/gold-tether-up-up-up.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752202",
-          "author": "菊谷ルイス",
-          "description": "オンチェーン分析企業のグラスノードは14日、ビットコイン価格が実現価格を下回る動きが過去4回の半減期前と同様に再び現れたと指摘した。過去4回はいずれもその後に実現価格を上回っており、次回の半減期は2028年4月中旬ごろの見通しだ。",
-          "link": "https://coinpost.jp/?p=752202",
-          "publishedOn": "2026-12-15T12:30:36.000Z",
-          "wordCount": 3222,
-          "title": "ビットコイン、半減期前の価格パターンが再び出現＝グラスノード",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/04/bitcoin-halving-buy-from-miners.jpeg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/04/bitcoin-halving-buy-from-miners.jpeg"
         }
       ]
     },

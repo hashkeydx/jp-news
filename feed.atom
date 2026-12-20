@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-19T22:58:58.439Z</updated>
+    <updated>2026-12-20T01:52:34.808Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ]]></title>
+        <id>https://coinpost.jp/?p=752743</id>
+        <link href="https://coinpost.jp/?p=752743"/>
+        <updated>2026-12-20T00:25:23.000Z</updated>
+        <summary type="html"><![CDATA[今週は、仮想通貨ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点]]></title>
         <id>https://coinpost.jp/?p=752863</id>
@@ -952,46 +962,6 @@
         <link href="https://coinpost.jp/?p=752324"/>
         <updated>2026-12-15T19:45:46.000Z</updated>
         <summary type="html"><![CDATA[イーサリアム共同創設者のヴィタリック・ブテリン氏が、ネットワークの暗号強度を長期的に160ビットとする目標を提案した。128ビットは将来にわたり十分とは限らず、AIによる暗号解析が想定以上に進むリスクがあるという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク]]></title>
-        <id>https://coinpost.jp/?p=752304</id>
-        <link href="https://coinpost.jp/?p=752304"/>
-        <updated>2026-12-15T13:30:56.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン開発者のオルロフスキー氏が、署名方式を強化するソフトフォーク案「Golditree」を提案した。鍵を隠す新出力形式とDecaf448署名を導入し、約6ヶ月後に耐量子のハッシュベース署名を加える2段階案で、移行は任意とする。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米24州、予測市場めぐりCFTCを提訴　スポーツ契約容認の新規則に反発]]></title>
-        <id>https://coinpost.jp/?p=752300</id>
-        <link href="https://coinpost.jp/?p=752300"/>
-        <updated>2026-12-15T13:00:36.000Z</updated>
-        <summary type="html"><![CDATA[米24州が14日、スポーツのイベント契約を認めるCFTCの予測市場規則は違法だとして提訴した。マサチューセッツ州最高裁はカルシへの差し止めを支持し、NY市議会はポリマーケットやコインベースなど5社に広告手法を問いただした。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か]]></title>
-        <id>https://coinpost.jp/?p=752323</id>
-        <link href="https://coinpost.jp/?p=752323"/>
-        <updated>2026-12-15T12:55:22.000Z</updated>
-        <summary type="html"><![CDATA[ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン、半減期前の価格パターンが再び出現＝グラスノード]]></title>
-        <id>https://coinpost.jp/?p=752202</id>
-        <link href="https://coinpost.jp/?p=752202"/>
-        <updated>2026-12-15T12:30:36.000Z</updated>
-        <summary type="html"><![CDATA[オンチェーン分析企業のグラスノードは14日、ビットコイン価格が実現価格を下回る動きが過去4回の半減期前と同様に再び現れたと指摘した。過去4回はいずれもその後に実現価格を上回っており、次回の半減期は2028年4月中旬ごろの見通しだ。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>
