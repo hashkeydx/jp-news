@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-20T14:28:01.262Z</updated>
+    <updated>2026-12-20T19:17:04.793Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
@@ -744,126 +744,6 @@
         <summary type="html"><![CDATA[英中銀がステーブルコインの最終規則を公表 イングランド銀行（BoE：英中央銀行）が、システム上重要なポンド建てステーブルコインの発行体に関する最終政策文書および行動規範（Code of Practice）を12月15日に […]]]></summary>
         <author>
             <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米SECスタッフ、ウィズダムツリーにノーアクションレター。ETFのトークン化に道筋]]></title>
-        <id>https://www.neweconomy.jp/?p=635296</id>
-        <link href="https://www.neweconomy.jp/posts/635296"/>
-        <updated>2026-12-16T07:13:46.000Z</updated>
-        <summary type="html"><![CDATA[ウィズダムツリーがETFのオンチェーン化へ 米証券取引委員会（SEC）の投資管理局スタッフが、米資産運用会社ウィズダムツリー（WisdomTree）のETF（上場投資信託）のトークン化計画に関するノーアクションレター（不 […]]]></summary>
-        <author>
-            <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DEAの「DEPプロトコル」に韓国DSRV参画、アジア市場で協業へ]]></title>
-        <id>https://www.neweconomy.jp/?p=635297</id>
-        <link href="https://www.neweconomy.jp/posts/635297"/>
-        <updated>2026-12-16T07:04:38.000Z</updated>
-        <summary type="html"><![CDATA[DEPプロトコルの初期バリデータにDSRVが参画 Digital Entertainment Asset（DEA）が、同社開発の人間証明インフラ「DEPプロトコル」のジェネシスバリデータに韓国のブロックチェーンインフラ企 […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英中銀、ポンド建てステーブルコイン規則を最終化　発行上限約8.3兆円]]></title>
-        <id>https://coinpost.jp/?p=752462</id>
-        <link href="https://coinpost.jp/?p=752462"/>
-        <updated>2026-12-16T07:00:43.000Z</updated>
-        <summary type="html"><![CDATA[英中銀は15日、ポンド建てシステミック・ステーブルコインの最終規則を公表した。1銘柄あたり400億ポンドの発行上限を維持し、裏付け資産の30％以上を無利息の中銀預金で保有、償還は24時間以内と定めた。規範の正式制定は立法後となる。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SwissquoteとTaurus、アークのメインネット上で耐量子取引を実行]]></title>
-        <id>https://coinpost.jp/?p=752418</id>
-        <link href="https://coinpost.jp/?p=752418"/>
-        <updated>2026-12-16T06:30:12.000Z</updated>
-        <summary type="html"><![CDATA[Taurusは、サークルのL1ブロックチェーンArc上でSwissquoteと耐量子取引を実行したと発表。仮想通貨イーサリアムのテストネットでも実験を行った。]]></summary>
-        <author>
-            <name>K.Kobayashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[チェーンリンク、NYSEの米国株・ETFデータをオンチェーン提供。30兆ドル超が対象]]></title>
-        <id>https://www.neweconomy.jp/?p=635284</id>
-        <link href="https://www.neweconomy.jp/posts/635284"/>
-        <updated>2026-12-16T06:20:12.000Z</updated>
-        <summary type="html"><![CDATA[70超のブロックチェーンで価格算出や担保評価に活用可能 ブロックチェーン関連インフラを提供するチェーンリンク（Chainlink）が、ニューヨーク証券取引所（NYSE）のリアルタイムの気配値や取引データのオンチェーン提供 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム次期アップグレード「グラムステルダム」、テストネットHoodiで稼働]]></title>
-        <id>https://www.neweconomy.jp/?p=635278</id>
-        <link href="https://www.neweconomy.jp/posts/635278"/>
-        <updated>2026-12-16T06:10:58.000Z</updated>
-        <summary type="html"><![CDATA[L1の処理能力向上へ、メインネットは2027年1月26日を暫定目標 イーサリアム（Ethereum）の次期大型アップグレード「グラムステルダム（Glamsterdam）」が、テストネット「フーディ（Hoodi）」で12月 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[レジャー、秘密鍵漏洩につながる脆弱性の技術報告書を公開。8つのアプリに影響]]></title>
-        <id>https://www.neweconomy.jp/?p=635268</id>
-        <link href="https://www.neweconomy.jp/posts/635268"/>
-        <updated>2026-12-16T06:03:16.000Z</updated>
-        <summary type="html"><![CDATA[レジャーOSの乱数生成関数に問題 暗号資産（仮想通貨）のハードウェアウォレットを提供するレジャー（Ledger）が、同社製品の秘密鍵漏洩につながる脆弱性に関する技術報告書を12月15日に公開した。 レジャーは12月10日 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず]]></title>
-        <id>https://coinpost.jp/?p=752450</id>
-        <link href="https://coinpost.jp/?p=752450"/>
-        <updated>2026-12-16T06:00:10.000Z</updated>
-        <summary type="html"><![CDATA[中国清華大学のポスドク研究者が、楕円曲線の離散対数問題を準指数時間で解くとする論文を公開した。原稿の大半はオープンAIのCodexが生成し、人間による検証は済んでいない。ビットコインの鍵への実用的な影響は論文自身も主張していない。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ストラテジー幹部、優先株「STRC」の過剰発行を認める、資金管理の課題にも言及]]></title>
-        <id>https://www.neweconomy.jp/?p=635255</id>
-        <link href="https://www.neweconomy.jp/posts/635255"/>
-        <updated>2026-12-16T05:54:51.000Z</updated>
-        <summary type="html"><![CDATA[STRCの発行戦略や調達資金の管理について振り返る ビットコイン（BTC）トレジャリー企業の米ストラテジー（Strategy）のIR（投資家向け広報）責任者であるチャイタニヤ・ジェイン（Chaitanya Jain）氏が […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[チェーンリンク、プラットフォーム全体で耐量子暗号の実装を推進、2027年導入へ]]></title>
-        <id>https://www.neweconomy.jp/?p=635244</id>
-        <link href="https://www.neweconomy.jp/posts/635244"/>
-        <updated>2026-12-16T05:48:09.000Z</updated>
-        <summary type="html"><![CDATA[ハイブリッド暗号とクリプトアジリティを採用へ 分散型オラクルネットワーク「チェーンリンク（Chainlink）」の開発を担うチェーンリンクラボ（Chainlink Labs）が、プラットフォーム全体で耐量子暗号（PQC） […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論]]></title>
-        <id>https://coinpost.jp/?p=752338</id>
-        <link href="https://coinpost.jp/?p=752338"/>
-        <updated>2026-12-16T04:35:24.000Z</updated>
-        <summary type="html"><![CDATA[ビットゴーのマイク・ベルシェCEOが14日、ビットコインへの導入案が議論されている署名方式SHRINCSを批判した。数キロバイトの節約と引き換えに署名の安全性が損なわれる恐れがあると主張し、ブロックストリームのバックCEOとXで議論した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[民主党上院議員ら、トランプ一族WLFの銀行免許めぐりOCCに批判的質問]]></title>
-        <id>https://coinpost.jp/?p=752370</id>
-        <link href="https://coinpost.jp/?p=752370"/>
-        <updated>2026-12-16T02:30:40.000Z</updated>
-        <summary type="html"><![CDATA[米民主党ウォーレン議員らは、米通貨監督庁長官にトランプ一族WLFに関する信託銀行免許の条件付き承認について質問した。複数の懸念点を追及している。]]></summary>
-        <author>
-            <name>A.Yamada</name>
         </author>
     </entry>
     <entry>
