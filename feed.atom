@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-22T11:28:49.557Z</updated>
+    <updated>2026-12-22T19:14:55.557Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[【12/22話題】大和証券が来年度半ばに暗号資産交換業の登録か、バイナンスJP元代表が「JDAP」設立、ビットマインがETH総供給量5％保有達成など（音声ニュース）]]></title>
+        <id>https://www.neweconomy.jp/?p=636372</id>
+        <link href="https://www.neweconomy.jp/posts/636372"/>
+        <updated>2026-12-22T16:50:14.000Z</updated>
+        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
+        <author>
+            <name>NewEconomyPodcast</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコインの資金流出、2020年以降で最大ペース＝グラスノード]]></title>
+        <id>https://coinpost.jp/?p=753180</id>
+        <link href="https://coinpost.jp/?p=753180"/>
+        <updated>2026-12-22T13:30:12.000Z</updated>
+        <summary type="html"><![CDATA[グラスノードは21日、ビットコインの実現時価総額が月間6.2％減り、2020年初からの統計で最も速い縮小になったと報告した。価格が下げる中でもオプション建玉は約65万6,700BTCに拡大。現物ETFの流出や手数料の低下もあわせて伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ステーブルコイン時価総額、5月比で約4.8兆円減　流出続く＝アナリスト]]></title>
+        <id>https://coinpost.jp/?p=753167</id>
+        <link href="https://coinpost.jp/?p=753167"/>
+        <updated>2026-12-22T13:00:13.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントのアナリスト、ダークフォスト氏は22日、ステーブルコインの時価総額が約2,800億ドルから約2,500億ドルに縮小したと指摘した。5月以降の推移と、ディファイラマの集計で見たUSDT・USDCの増減を伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[アプトス、メインネットで耐量子署名に対応]]></title>
         <id>https://www.neweconomy.jp/?p=636375</id>
@@ -784,186 +814,6 @@
         <summary type="html"><![CDATA[Baseが耐量子アカウントの導入に向け準備 米コインベース（Coinbase）が開発するイーサリアム（Ethereum）のレイヤー2ネットワーク「ベース（Base）」の開発チームが、耐量子ワーキンググループ（Base P […]]]></summary>
         <author>
             <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ファイアブロックス、AIによるAPIキー攻撃の加速に警鐘。異常検知機能を標準搭載]]></title>
-        <id>https://www.neweconomy.jp/?p=635742</id>
-        <link href="https://www.neweconomy.jp/posts/635742"/>
-        <updated>2026-12-18T07:06:58.000Z</updated>
-        <summary type="html"><![CDATA[3カ月間で5億ドル超の資金損失を防止 暗号資産（仮想通貨）カストディ基盤を提供するファイアブロックス（Fireblocks）が、APIキーを狙った攻撃に関する分析を12月16日に公式ブログで公開した。あわせて、不審なAP […]]]></summary>
-        <author>
-            <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視]]></title>
-        <id>https://coinpost.jp/?p=752759</id>
-        <link href="https://coinpost.jp/?p=752759"/>
-        <updated>2026-12-18T07:00:40.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新案の新版Waystoneを公表した。批判を受け、新たな暗号の一部を将来止める仕組みを削除し、導入のしやすさを優先する内容に改めた。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ソラナ、耐量子対応を2027年2月に前倒し。資産保護とコンセンサスの安全性確保へ]]></title>
-        <id>https://www.neweconomy.jp/?p=635728</id>
-        <link href="https://www.neweconomy.jp/posts/635728"/>
-        <updated>2026-12-18T06:09:29.000Z</updated>
-        <summary type="html"><![CDATA[コンセンサスの安全性確保を約9カ月前倒し レイヤー1ブロックチェーン「ソラナ（Solana）」の開発を支援するソラナ財団（Solana Foundation）が、同ネットワークの耐量子対応ロードマップの更新を12月17日 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム財団の研究チーム、楕円曲線暗号への新たな攻撃手法を発見]]></title>
-        <id>https://www.neweconomy.jp/?p=635715</id>
-        <link href="https://www.neweconomy.jp/posts/635715"/>
-        <updated>2026-12-18T06:02:05.000Z</updated>
-        <summary type="html"><![CDATA[大規模資産管理機関にも早期対応を推奨 イーサリアム財団（Ethereum Foundation：EF）の研究者であるジャスティン・ドレイク（Justin Drake）氏が、同財団の研究チームによる楕円曲線暗号への新たな攻 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン向け耐量子署名方式「SHRINCS」にBIP363割り当て]]></title>
-        <id>https://www.neweconomy.jp/?p=635695</id>
-        <link href="https://www.neweconomy.jp/posts/635695"/>
-        <updated>2026-12-18T04:21:49.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン向け耐量子署名方式の仕様策定が進展 ビットコイン（Bitcoin）向けの耐量子署名方式「SHRINCS」に、ビットコイン改善提案（BIP）の番号「BIP363」が割り当てられた。同署名方式の共同開発者であるヨ […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサL2のスクロール、AI特化パーミッション型ネットワークへの移行を再提案]]></title>
-        <id>https://www.neweconomy.jp/?p=635688</id>
-        <link href="https://www.neweconomy.jp/posts/635688"/>
-        <updated>2026-12-18T04:07:07.000Z</updated>
-        <summary type="html"><![CDATA[改訂案はネットワークの変更に限定、DeFi対応終了も予定 イーサリアム（Ethereum）のレイヤー2（L2）ネットワーク「スクロール（Scroll）」をAI向けに転換する改訂ガバナンス提案を再び投票にかけると、同ネット […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[マネーグラムとクロスミント、ステラ上で耐量子署名を用いた取引に成功]]></title>
-        <id>https://www.neweconomy.jp/?p=635669</id>
-        <link href="https://www.neweconomy.jp/posts/635669"/>
-        <updated>2026-12-18T03:58:01.000Z</updated>
-        <summary type="html"><![CDATA[既存ウォレットは資金を移さず耐量子署名に移行可能 国際送金大手マネーグラム（MoneyGram）と、ウォレットなどのデジタル資産インフラを提供するクロスミント（Crossmint）が、ブロックチェーン「ステラ（Stell […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[日本郵便とスシトップ、NFT活用のデジタルスタンプラリーを全国展開]]></title>
-        <id>https://www.neweconomy.jp/?p=635643</id>
-        <link href="https://www.neweconomy.jp/posts/635643"/>
-        <updated>2026-12-18T03:53:03.000Z</updated>
-        <summary type="html"><![CDATA[日本郵便のデジタルスタンプラリーにNFTが活用 日本郵便とNFTマーケティング支援のスシトップマーケティング（SUSHI TOP MARKETING：以下、スシトップ）が、自治体や観光協会等向けに郵便局のデジタルスタンプ […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[バイナンス、ウクライナでライセンス取得と現地取引所の設立を計画]]></title>
-        <id>https://www.neweconomy.jp/?p=635634</id>
-        <link href="https://www.neweconomy.jp/posts/635634"/>
-        <updated>2026-12-18T03:50:28.000Z</updated>
-        <summary type="html"><![CDATA[2027年の新規制導入を見据え、現地法人とチームを整備へ 海外大手暗号資産（仮想通貨）取引所バイナンス（Binance）が、ウクライナでのライセンス取得と現地取引所の設立を計画しているようだ。同取引所の中東欧・中央アジア […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[サークル、量子リスクに備えウォレットの所有を事前記録できる仕組みを公開]]></title>
-        <id>https://coinpost.jp/?p=752736</id>
-        <link href="https://coinpost.jp/?p=752736"/>
-        <updated>2026-12-18T03:35:53.000Z</updated>
-        <summary type="html"><![CDATA[USDC発行のサークルは18日、量子コンピュータでウォレットの署名が破られる事態に備え、ウォレットのアドレスと量子コンピュータに耐える鍵を紐づけて記録する「PQ Registry」を始めた。資産を移さず登録できるが、資金の保護や回復の保証はないという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ロビンフッド、米連邦信託銀行の設立申請。暗号資産カストディ事業に向け]]></title>
-        <id>https://www.neweconomy.jp/?p=635615</id>
-        <link href="https://www.neweconomy.jp/posts/635615"/>
-        <updated>2026-12-18T02:32:17.000Z</updated>
-        <summary type="html"><![CDATA[OCCが12月9日に受理、意見募集は来年1月7日まで 米投資アプリを運営するロビンフッド・マーケッツ（Robinhood Markets）が、暗号資産（仮想通貨）のカストディ（保管・管理）事業に向け、米通貨監督庁（OCC […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『イーサリアム3.0』へ機能向上が加速、ヴィタリックが量子・AI対策を楽観視]]></title>
-        <id>https://coinpost.jp/?p=752722</id>
-        <link href="https://coinpost.jp/?p=752722"/>
-        <updated>2026-12-18T02:30:49.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨イーサリアムの共同創設者ヴィタリック・ブテリン氏が17日、Xで、イーサリアムが近く量子コンピュータとAIに対して安全になると強い確信を示した。「イーサリアム3.0」と呼べる機能強化の加速や、プライバシーも楽観視している。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[クラーケン、トークン化未上場株の取引サービス「xPO」発表　27年1月にローンチ予定]]></title>
-        <id>https://coinpost.jp/?p=752728</id>
-        <link href="https://coinpost.jp/?p=752728"/>
-        <updated>2026-12-18T02:00:42.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨取引所クラーケンは、トークン化未上場株の取引サービスxPOを発表。最初はソラナ、イーサリアム、インク、Xレイヤーのブロックチェーン上で発行することなどを説明した。]]></summary>
-        <author>
-            <name>K.Kobayashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ジーケーシンク、プロトコルのアップグレードにトークン保有者の承認を不要とする新ガバナンス導入]]></title>
-        <id>https://www.neweconomy.jp/?p=635558</id>
-        <link href="https://www.neweconomy.jp/posts/635558"/>
-        <updated>2026-12-18T01:22:22.000Z</updated>
-        <summary type="html"><![CDATA[承認方式から拒否権行使方式へ移行 イーサリアム（Ethereum）のレイヤー2（L2）ネットワーク「ジーケーシンク（ZKsync）」のガバナンス方式を変更する改善提案「ZIP-21」が12月16日に可決・実行された。同提 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年の仮想通貨盗難、過去最高の1.6兆円超　北朝鮮系が約8割＝分析]]></title>
-        <id>https://coinpost.jp/?p=752717</id>
-        <link href="https://coinpost.jp/?p=752717"/>
-        <updated>2026-12-18T01:00:38.000Z</updated>
-        <summary type="html"><![CDATA[チェイナリシスの年次レポートによると、2026年の仮想通貨盗難額は100億ドルを超え過去最高を更新した。北朝鮮系が約80億ドルを奪い、バイナンス1件で64億ドルが流出。AIモデルの公開と攻撃件数の増加の重なりも指摘した。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[バイナンス、量子コンピュータ対策の工程表を公表]]></title>
-        <id>https://coinpost.jp/?p=752681</id>
-        <link href="https://coinpost.jp/?p=752681"/>
-        <updated>2026-12-18T00:20:50.000Z</updated>
-        <summary type="html"><![CDATA[バイナンスは18日、量子コンピュータ対策の工程表を公表した。Binance.comは2027年1月末までに一部の通信と鍵管理システムを更新し、3月末までにコールドウォレットを使い捨てアドレスへ移す目標で、利用者に資産移動は求めない。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[iPhone向けマルウェア、MetamaskやPhantomなど150超の仮想通貨ウォレットが標的]]></title>
-        <id>https://coinpost.jp/?p=752682</id>
-        <link href="https://coinpost.jp/?p=752682"/>
-        <updated>2026-12-18T00:05:09.000Z</updated>
-        <summary type="html"><![CDATA[セキュリティ大手ESETは17日、iPhone向けの新型マルウェアがメタマスクなど150超の仮想通貨ウォレットアプリを標的にしていると公表した。Android向けは特定のウォレットを挙げていないが、遠隔操作で不正な取引ができるという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却]]></title>
-        <id>https://coinpost.jp/?p=752700</id>
-        <link href="https://coinpost.jp/?p=752700"/>
-        <updated>2026-12-17T23:55:04.000Z</updated>
-        <summary type="html"><![CDATA[米マイニング大手クリーンスパークは、9月30日以降に仮想通貨ビットコインを約7,442BTC売却し、約600億円の売却代金を得たと発表。12月15日時点では約7,543BTCを保有している。]]></summary>
-        <author>
-            <name>K.Kobayashi</name>
         </author>
     </entry>
     <entry>
