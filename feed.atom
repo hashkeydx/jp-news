@@ -2,10 +2,150 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-22T03:53:06.295Z</updated>
+    <updated>2026-12-22T11:28:49.557Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[アプトス、メインネットで耐量子署名に対応]]></title>
+        <id>https://www.neweconomy.jp/?p=636375</id>
+        <link href="https://www.neweconomy.jp/posts/636375"/>
+        <updated>2026-12-22T10:43:10.000Z</updated>
+        <summary type="html"><![CDATA[既存アカウントの署名方式を変更可能に レイヤー1ブロックチェーン「アプトス（Aptos）」のメインネットで、アカウント向けの耐量子署名方式が12月21日に有効化された。同チェーンのガバナンス提案第208号が可決され、実行 […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコインの暗号技術強化に向け2つの改良案「Waystone」と「Hashstone」公開]]></title>
+        <id>https://www.neweconomy.jp/?p=636365</id>
+        <link href="https://www.neweconomy.jp/posts/636365"/>
+        <updated>2026-12-22T08:53:15.000Z</updated>
+        <summary type="html"><![CDATA[コミュニティからの意見を受け提案内容を変更 ビットコイン（Bitcoin）の暗号技術のアップグレードを巡り、開発者らが2つの改良案「ウェイストーン（Waystone）」と「ハッシュストーン（Hashstone）」を公開し […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TISIとJDA、地域企業の社債ST活用拡大へ提携。2027年12月の発行目指す]]></title>
+        <id>https://www.neweconomy.jp/?p=636351</id>
+        <link href="https://www.neweconomy.jp/posts/636351"/>
+        <updated>2026-12-22T08:01:25.000Z</updated>
+        <summary type="html"><![CDATA[年間12件・100億円規模のST発行を目標に TISインテックグループのTISIとジャパンデジタルアセット（JDA）が、地域企業の資金調達を支援するため、業務提携契約を締結したと12月21日に発表した。両社は、セキュリテ […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リミックスポイント、8000万円分のビットコイン追加購入。総保有量は約1686BTCに]]></title>
+        <id>https://www.neweconomy.jp/?p=636341</id>
+        <link href="https://www.neweconomy.jp/posts/636341"/>
+        <updated>2026-12-22T07:52:31.000Z</updated>
+        <summary type="html"><![CDATA[リミックスポイントがBTC追加購入 東証スタンダード上場企業のリミックスポイント（Remixpoint）が、暗号資産（仮想通貨）ビットコイン（BTC）を追加購入したと12月22日に発表した。 同社は10.73537310 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットバンクとコインポスト、取扱銘柄の継続モニタリングで実証実験へ]]></title>
+        <id>https://www.neweconomy.jp/?p=636333</id>
+        <link href="https://www.neweconomy.jp/posts/636333"/>
+        <updated>2026-12-22T07:43:53.000Z</updated>
+        <summary type="html"><![CDATA[「CoinPost Terminal」で情報収集やリスク検知の実務利用を検証 国内暗号資産（仮想通貨）取引所を運営するビットバンクと、暗号資産・Web3メディア「コインポスト（CoinPost）」を運営するコインポストが […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[オープンAI、セキュリティ特化「GPT-6.2 Cyber」を一部顧客に提供開始]]></title>
+        <id>https://www.neweconomy.jp/?p=636327</id>
+        <link href="https://www.neweconomy.jp/posts/636327"/>
+        <updated>2026-12-22T07:36:37.000Z</updated>
+        <summary type="html"><![CDATA[ソースコードなしでも脆弱性の発見や修正に対応 米オープンAI（OpenAI）が、サイバーセキュリティに特化したAIモデル「GPT-6.2 Cyber」の一部顧客への提供開始を12月21日に発表した。 同モデルは、同社の汎 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[メタプラ傘下の米スーパープラネット、ビットコイン追加購入。総保有数2176BTCに]]></title>
+        <id>https://www.neweconomy.jp/?p=636306</id>
+        <link href="https://www.neweconomy.jp/posts/636306"/>
+        <updated>2026-12-22T07:24:05.000Z</updated>
+        <summary type="html"><![CDATA[Superplanetが11週連続でBTC購入を開示 米ナスダック上場のスーパープラネット（Superplanet）が、暗号資産（仮想通貨）ビットコイン（BTC）を8BTC追加購入した。12月21日付で米証券取引委員会（ […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アンソロピック、AIで発見した暗号技術の弱点を段階開示する枠組み策定中]]></title>
+        <id>https://www.neweconomy.jp/?p=636298</id>
+        <link href="https://www.neweconomy.jp/posts/636298"/>
+        <updated>2026-12-22T07:17:07.000Z</updated>
+        <summary type="html"><![CDATA[安全確保と暗号研究者への情報公開の両立を目指す 米AI開発企業のアンソロピック（Anthropic）が、暗号技術に関する研究成果を段階的に開示する枠組みを策定中であることを12月21日に明らかにした。 同社は、新たなAI […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[オープンAI、新プログラム「Voyager」発表。「GPT-Ada」を企業などに限定提供]]></title>
+        <id>https://www.neweconomy.jp/?p=636290</id>
+        <link href="https://www.neweconomy.jp/posts/636290"/>
+        <updated>2026-12-22T07:04:12.000Z</updated>
+        <summary type="html"><![CDATA[先端AIの活用と共同開発を支援 米AI開発企業オープンAI（OpenAI）が、企業や研究機関向けの新プログラム「オープンAIボイジャー（OpenAI Voyager）」を12月21日に発表した。同プログラムでは、最初のモ […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[パンテラ、仮想通貨は「恐怖のピーク」に近いと分析　一段安の可能性も]]></title>
+        <id>https://coinpost.jp/?p=753159</id>
+        <link href="https://coinpost.jp/?p=753159"/>
+        <updated>2026-12-22T07:00:36.000Z</updated>
+        <summary type="html"><![CDATA[パンテラ・キャピタルは12月の投資家向けレターで、AIが暗号技術を破るとの懸念について仮想通貨市場は「恐怖のピーク」に近いとの見方を示した。価格がさらに悪化する可能性にも言及。3つの脅威と耐量子暗号への移行を巡る同社の主張を整理する。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米司法省、仮想通貨投資詐欺に関連する48のウェブドメインを閉鎖]]></title>
+        <id>https://coinpost.jp/?p=753093</id>
+        <link href="https://coinpost.jp/?p=753093"/>
+        <updated>2026-12-22T06:30:39.000Z</updated>
+        <summary type="html"><![CDATA[米司法省は、仮想通貨のポンジ・スキームに使われたとされる48ドメインを閉鎖した。勧誘の仕組みや約20％の出金手数料など、手口と危険信号を解説する。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米議会、予測市場の戦争や死に関する契約を禁止する法案を可決。大統領署名へ]]></title>
+        <id>https://www.neweconomy.jp/?p=636267</id>
+        <link href="https://www.neweconomy.jp/posts/636267"/>
+        <updated>2026-12-22T06:07:24.000Z</updated>
+        <summary type="html"><![CDATA[米議会がDEATH BETS法案を可決 米下院が、戦争やテロ、個人の死などを対象とする予測市場の契約を禁止する法案「DEATH BETS Act（S.4035）」を12月21日に発声投票で可決した。同法案は11月19日に […]]]></summary>
+        <author>
+            <name>gentosha_takahashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[韓国ビットマックス、保有ビットコイン全量売却へ　USDTに転換]]></title>
+        <id>https://coinpost.jp/?p=753142</id>
+        <link href="https://coinpost.jp/?p=753142"/>
+        <updated>2026-12-22T06:00:11.000Z</updated>
+        <summary type="html"><![CDATA[韓国上場のビットマックスが、保有する551.5BTCを全量売却し、USDTに転換すると公示した。売却予定額は約42.4億円で、取得原価の約半分にとどまる。3月の売却観測否定からの経緯と、同時に発表した増資や買収の内容を伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[野村の仮想通貨子会社レーザー・デジタル、取引の大半を停止＝ブルームバーグ]]></title>
+        <id>https://coinpost.jp/?p=753096</id>
+        <link href="https://coinpost.jp/?p=753096"/>
+        <updated>2026-12-22T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[野村ホールディングス傘下の仮想通貨企業レーザー・デジタルで、取引の大半が止まっているとブルームバーグが報じた。決算資料で確認できる欧州部門の4四半期連続赤字と、日米で得た登録・条件付き承認の状況を整理する。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ハイパーリキッド、クーコイン関連ウォレットの公式ウェブアプリ利用を制限。EU制裁受け]]></title>
         <id>https://www.neweconomy.jp/?p=636171</id>
@@ -824,56 +964,6 @@
         <summary type="html"><![CDATA[米マイニング大手クリーンスパークは、9月30日以降に仮想通貨ビットコインを約7,442BTC売却し、約600億円の売却代金を得たと発表。12月15日時点では約7,543BTCを保有している。]]></summary>
         <author>
             <name>K.Kobayashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ソラナ、量子対策の資産保護と巻き戻し防止の導入目標を2027年2月に前倒し]]></title>
-        <id>https://coinpost.jp/?p=752683</id>
-        <link href="https://coinpost.jp/?p=752683"/>
-        <updated>2026-12-17T22:55:11.000Z</updated>
-        <summary type="html"><![CDATA[仮想通貨ソラナのコア開発者が、量子コンピュータに備える資産保護と、確定済みブロックを巻き戻せなくする仕組みの導入目標を2027年2月に前倒しした。従来より資産保護は1カ月、ブロック確定の安全性は約9カ月早まる。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XRPレジャー、4つの量子対策技術をテストネットで稼働]]></title>
-        <id>https://coinpost.jp/?p=752684</id>
-        <link href="https://coinpost.jp/?p=752684"/>
-        <updated>2026-12-17T22:02:13.000Z</updated>
-        <summary type="html"><![CDATA[XRPレジャーの開発者デニス・エンジェル氏は17日、量子リスクに備えた4種類の暗号技術がテストネットで稼働したと明らかにした。恒久的な方式は選ばれていない。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「イーサリアムが最低リスク」、米S&Pがブロックチェーン4種のリスクを評価]]></title>
-        <id>https://coinpost.jp/?p=752685</id>
-        <link href="https://coinpost.jp/?p=752685"/>
-        <updated>2026-12-17T21:45:15.000Z</updated>
-        <summary type="html"><![CDATA[米S&Pグローバル・レーティングが、貸付ボールトのリスク評価の要素として、イーサリアム、ソラナ、アービトラム、ベースのインフラ面のリスクを6段階で評価した。イーサリアムが最低の1、ソラナとアービトラムが2、ベースが3だった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析]]></title>
-        <id>https://coinpost.jp/?p=752686</id>
-        <link href="https://coinpost.jp/?p=752686"/>
-        <updated>2026-12-17T21:15:17.000Z</updated>
-        <summary type="html"><![CDATA[JPモルガンのアナリストは、量子コンピュータへの懸念からビットコインの売りが強まり、ETFの空売り残高など複数の指標が極端な弱気水準に入ったと指摘した。開発者は量子耐性署名の草案の早期提出を目指している。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定]]></title>
-        <id>https://coinpost.jp/?p=752687</id>
-        <link href="https://coinpost.jp/?p=752687"/>
-        <updated>2026-12-17T20:50:19.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアム財団の研究者7人が楕円曲線暗号への深刻な攻撃を特定した。ドレイク氏は10億ドル超を預かる機関に早めの資金移動を勧め、トルネード・キャッシュ利用者にも退出を促した。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>
