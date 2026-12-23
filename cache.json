@@ -635,6 +635,51 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753348",
+          "author": "Enzo",
+          "description": "バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。",
+          "link": "https://coinpost.jp/?p=753348",
+          "publishedOn": "2026-12-23T13:30:52.000Z",
+          "wordCount": 3260,
+          "title": "ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753332",
+          "author": "Enzo",
+          "description": "大和総研は12月21日、AIと量子コンピューターが暗号技術に与える影響をまとめた。ビットコインへの実用的な攻撃は確認されていないと整理。開発者9人が進める耐量子署名の提案や、移行しないBTCの扱いなどの課題を伝える。",
+          "link": "https://coinpost.jp/?p=753332",
+          "publishedOn": "2026-12-23T13:00:20.000Z",
+          "wordCount": 3258,
+          "title": "ビットコイン暗号への実用的な攻撃は未確認、大和総研が量子リスクを整理",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753369",
+          "author": "Enzo",
+          "description": "アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。",
+          "link": "https://coinpost.jp/?p=753369",
+          "publishedOn": "2026-12-23T08:13:35.000Z",
+          "wordCount": 3188,
+          "title": "アセマネOne、日本のETFトークン化を検討　米オンドと覚書",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
+        },
+        {
           "id": "https://coinpost.jp/?p=753339",
           "author": "Enzo",
           "description": "ジーキャッシュ財団など10組織が、旧式シールドプール「Sapling」の全取引を2027年1月12日から一時停止する案を公表した。対象は仮想通貨ZECの流通量の1.5％未満。停止の理由と保有者に求められる対応、投票の日程を伝える。",
@@ -1428,141 +1473,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752858",
-          "author": "菊谷ルイス",
-          "description": "英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。",
-          "link": "https://coinpost.jp/?p=752858",
-          "publishedOn": "2026-12-19T03:15:54.000Z",
-          "wordCount": 3207,
-          "title": "英大手銀、売り局面でもアービトラムに強気　収益重視の流れを予想",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/trader-joe-arbitrum.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/12/trader-joe-arbitrum.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752857",
-          "author": "菊谷ルイス",
-          "description": "米仮想通貨保管企業アンカレッジ・デジタルが、量子コンピュータ対策のビットコイン保管庫への預け入れと送金を実証した。秘密情報はすべて専用機器内で処理し、研究段階の取り組みという。",
-          "link": "https://coinpost.jp/?p=752857",
-          "publishedOn": "2026-12-19T01:30:32.000Z",
-          "wordCount": 3208,
-          "title": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anchorage-bitcoin-PQC.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anchorage-bitcoin-PQC.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752829",
-          "author": "菊谷ルイス",
-          "description": "セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。",
-          "link": "https://coinpost.jp/?p=752829",
-          "publishedOn": "2026-12-19T01:00:11.000Z",
-          "wordCount": 3197,
-          "title": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/google-chrome-prediction-market-ban.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/google-chrome-prediction-market-ban.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752830",
-          "author": "菊谷ルイス",
-          "description": "米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。",
-          "link": "https://coinpost.jp/?p=752830",
-          "publishedOn": "2026-12-18T23:45:13.000Z",
-          "wordCount": 3208,
-          "title": "11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/new-sec-with-american-flag.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/new-sec-with-american-flag.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752831",
-          "author": "菊谷ルイス",
-          "description": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
-          "link": "https://coinpost.jp/?p=752831",
-          "publishedOn": "2026-12-18T22:35:15.000Z",
-          "wordCount": 3214,
-          "title": "イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752832",
-          "author": "菊谷ルイス",
-          "description": "米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。",
-          "link": "https://coinpost.jp/?p=752832",
-          "publishedOn": "2026-12-18T21:55:17.000Z",
-          "wordCount": 3202,
-          "title": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/08/irs-2020-crypto.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/08/irs-2020-crypto.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752833",
-          "author": "菊谷ルイス",
-          "description": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万5,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
-          "link": "https://coinpost.jp/?p=752833",
-          "publishedOn": "2026-12-18T21:35:19.000Z",
-          "wordCount": 3280,
-          "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752834",
-          "author": "菊谷ルイス",
-          "description": "カナダの投資会社Tony G Corpは18日、購入したビットコインの半分を、購入時の平均価格より約11％低い水準で売却したと発表した。売却代金は約2.5億円で、一部で銅探査企業の株式を取得したとみられる。",
-          "link": "https://coinpost.jp/?p=752834",
-          "publishedOn": "2026-12-18T21:20:21.000Z",
-          "wordCount": 3220,
-          "title": "カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752835",
-          "author": "菊谷ルイス",
-          "description": "マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。",
-          "link": "https://coinpost.jp/?p=752835",
-          "publishedOn": "2026-12-18T20:55:23.000Z",
-          "wordCount": 3211,
-          "title": "マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/microsoft0514.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/microsoft0514.jpg"
         }
       ]
     },
@@ -1571,6 +1481,46 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=636655",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/636655",
+          "publishedOn": "2026-12-23T11:14:23.000Z",
+          "wordCount": 648,
+          "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23182012/322d110f871b1eae0de6afd766ede0a1.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636638",
+          "author": "OtsugaShinya",
+          "description": "個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー […]",
+          "link": "https://www.neweconomy.jp/posts/636638",
+          "publishedOn": "2026-12-23T08:03:47.000Z",
+          "wordCount": 821,
+          "title": "米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23170344/419d85f5843139dee8376738bbc8a893.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636633",
+          "author": "OtsugaShinya",
+          "description": "機関投資家向けカストディ基盤の移行準備を支援 米ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、イーサリアム（Ethereum）の耐量子対 […]",
+          "link": "https://www.neweconomy.jp/posts/636633",
+          "publishedOn": "2026-12-23T07:57:02.000Z",
+          "wordCount": 751,
+          "title": "ビットマイン、コインベースやBNYらとイーサリアムの耐量子対応へ連携組織を結成",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23165550/677403b3638f719e2b90a4004ac709bd.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636622",
+          "author": "OtsugaShinya",
+          "description": "公式ブリッジのETH出金開始期限は2月15日 エクリプス財団（Eclipse Foundation）が、ブロックチェーン「エクリプス（Eclipse）」のメインネット運営を2027年3月31日に終了すると12月22日に発 […]",
+          "link": "https://www.neweconomy.jp/posts/636622",
+          "publishedOn": "2026-12-23T07:32:54.000Z",
+          "wordCount": 855,
+          "title": "エクリプス、2027年3月末にメインネット終了へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23163122/d93438c12d74a5a83c30a7a4e85b3a5c.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=636615",
           "author": "OtsugaShinya",

@@ -2,10 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-23T07:11:27.082Z</updated>
+    <updated>2026-12-23T15:45:44.544Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ]]></title>
+        <id>https://coinpost.jp/?p=753348</id>
+        <link href="https://coinpost.jp/?p=753348"/>
+        <updated>2026-12-23T13:30:52.000Z</updated>
+        <summary type="html"><![CDATA[バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン暗号への実用的な攻撃は未確認、大和総研が量子リスクを整理]]></title>
+        <id>https://coinpost.jp/?p=753332</id>
+        <link href="https://coinpost.jp/?p=753332"/>
+        <updated>2026-12-23T13:00:20.000Z</updated>
+        <summary type="html"><![CDATA[大和総研は12月21日、AIと量子コンピューターが暗号技術に与える影響をまとめた。ビットコインへの実用的な攻撃は確認されていないと整理。開発者9人が進める耐量子署名の提案や、移行しないBTCの扱いなどの課題を伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）]]></title>
+        <id>https://www.neweconomy.jp/?p=636655</id>
+        <link href="https://www.neweconomy.jp/posts/636655"/>
+        <updated>2026-12-23T11:14:23.000Z</updated>
+        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
+        <author>
+            <name>NewEconomyPodcast</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アセマネOne、日本のETFトークン化を検討　米オンドと覚書]]></title>
+        <id>https://coinpost.jp/?p=753369</id>
+        <link href="https://coinpost.jp/?p=753369"/>
+        <updated>2026-12-23T08:13:35.000Z</updated>
+        <summary type="html"><![CDATA[アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行]]></title>
+        <id>https://www.neweconomy.jp/?p=636638</id>
+        <link href="https://www.neweconomy.jp/posts/636638"/>
+        <updated>2026-12-23T08:03:47.000Z</updated>
+        <summary type="html"><![CDATA[個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットマイン、コインベースやBNYらとイーサリアムの耐量子対応へ連携組織を結成]]></title>
+        <id>https://www.neweconomy.jp/?p=636633</id>
+        <link href="https://www.neweconomy.jp/posts/636633"/>
+        <updated>2026-12-23T07:57:02.000Z</updated>
+        <summary type="html"><![CDATA[機関投資家向けカストディ基盤の移行準備を支援 米ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、イーサリアム（Ethereum）の耐量子対 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エクリプス、2027年3月末にメインネット終了へ]]></title>
+        <id>https://www.neweconomy.jp/?p=636622</id>
+        <link href="https://www.neweconomy.jp/posts/636622"/>
+        <updated>2026-12-23T07:32:54.000Z</updated>
+        <summary type="html"><![CDATA[公式ブリッジのETH出金開始期限は2月15日 エクリプス財団（Eclipse Foundation）が、ブロックチェーン「エクリプス（Eclipse）」のメインネット運営を2027年3月31日に終了すると12月22日に発 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ストライプ傘下ブリッジ、米OCCから連邦信託銀行の最終承認取得]]></title>
         <id>https://www.neweconomy.jp/?p=636615</id>
@@ -912,96 +982,6 @@
         <link href="https://coinpost.jp/?p=752886"/>
         <updated>2026-12-19T04:35:33.000Z</updated>
         <summary type="html"><![CDATA[イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英大手銀、売り局面でもアービトラムに強気　収益重視の流れを予想]]></title>
-        <id>https://coinpost.jp/?p=752858</id>
-        <link href="https://coinpost.jp/?p=752858"/>
-        <updated>2026-12-19T03:15:54.000Z</updated>
-        <summary type="html"><![CDATA[英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証]]></title>
-        <id>https://coinpost.jp/?p=752857</id>
-        <link href="https://coinpost.jp/?p=752857"/>
-        <updated>2026-12-19T01:30:32.000Z</updated>
-        <summary type="html"><![CDATA[米仮想通貨保管企業アンカレッジ・デジタルが、量子コンピュータ対策のビットコイン保管庫への預け入れと送金を実証した。秘密情報はすべて専用機器内で処理し、研究段階の取り組みという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す]]></title>
-        <id>https://coinpost.jp/?p=752829</id>
-        <link href="https://coinpost.jp/?p=752829"/>
-        <updated>2026-12-19T01:00:11.000Z</updated>
-        <summary type="html"><![CDATA[セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計]]></title>
-        <id>https://coinpost.jp/?p=752830</id>
-        <link href="https://coinpost.jp/?p=752830"/>
-        <updated>2026-12-18T23:45:13.000Z</updated>
-        <summary type="html"><![CDATA[米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定]]></title>
-        <id>https://coinpost.jp/?p=752831</id>
-        <link href="https://coinpost.jp/?p=752831"/>
-        <updated>2026-12-18T22:35:15.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に]]></title>
-        <id>https://coinpost.jp/?p=752832</id>
-        <link href="https://coinpost.jp/?p=752832"/>
-        <updated>2026-12-18T21:55:17.000Z</updated>
-        <summary type="html"><![CDATA[米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移]]></title>
-        <id>https://coinpost.jp/?p=752833</id>
-        <link href="https://coinpost.jp/?p=752833"/>
-        <updated>2026-12-18T21:35:19.000Z</updated>
-        <summary type="html"><![CDATA[日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万5,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却]]></title>
-        <id>https://coinpost.jp/?p=752834</id>
-        <link href="https://coinpost.jp/?p=752834"/>
-        <updated>2026-12-18T21:20:21.000Z</updated>
-        <summary type="html"><![CDATA[カナダの投資会社Tony G Corpは18日、購入したビットコインの半分を、購入時の平均価格より約11％低い水準で売却したと発表した。売却代金は約2.5億円で、一部で銅探査企業の株式を取得したとみられる。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し]]></title>
-        <id>https://coinpost.jp/?p=752835</id>
-        <link href="https://coinpost.jp/?p=752835"/>
-        <updated>2026-12-18T20:55:23.000Z</updated>
-        <summary type="html"><![CDATA[マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。]]></summary>
         <author>
             <name>菊谷ルイス</name>
         </author>
