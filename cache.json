@@ -635,6 +635,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753427",
+          "author": "菊谷ルイス",
+          "description": "アンソロピックのAI「クロード」がビットコインの量子コンピュータ対策の旧案を分析し、予備の署名が形だけになりうる抜け道と、ブロックの検証時間が延びうる点を課題に挙げた。抜け道は18日公表の改訂版で解消している。",
+          "link": "https://coinpost.jp/?p=753427",
+          "publishedOn": "2026-12-23T20:50:42.000Z",
+          "wordCount": 3192,
+          "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753417",
+          "author": "菊谷ルイス",
+          "description": "UAE王族側が、トランプ大統領の共同所有する仮想通貨企業ワールド・リバティの株式49％を米慈善信託に寄付したことが報じられた。米民主党は、年明けから議会でこの投資を調査する意向だ。",
+          "link": "https://coinpost.jp/?p=753417",
+          "publishedOn": "2026-12-23T20:00:48.000Z",
+          "wordCount": 3191,
+          "title": "UAE王族側、米民主党の調査を前にトランプ系仮想通貨企業の持ち株を全て寄付",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753348",
           "author": "Enzo",
           "description": "バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。",
@@ -1443,36 +1473,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752878",
-          "author": "A.Yamada",
-          "description": "ソラナ財務企業フォワード・インダストリーズが2026年度の暫定決算を発表。通期は純損失5億4,800万ドル、第4四半期は黒字だった。証拠金ローンは借り換えた。",
-          "link": "https://coinpost.jp/?p=752878",
-          "publishedOn": "2026-12-19T07:00:32.000Z",
-          "wordCount": 3216,
-          "title": "米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752886",
-          "author": "菊谷ルイス",
-          "description": "イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。",
-          "link": "https://coinpost.jp/?p=752886",
-          "publishedOn": "2026-12-19T04:35:33.000Z",
-          "wordCount": 3213,
-          "title": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/ethereum254.jpg"
         }
       ]
     },

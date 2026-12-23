@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-23T15:45:44.544Z</updated>
+    <updated>2026-12-23T21:17:40.478Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消]]></title>
+        <id>https://coinpost.jp/?p=753427</id>
+        <link href="https://coinpost.jp/?p=753427"/>
+        <updated>2026-12-23T20:50:42.000Z</updated>
+        <summary type="html"><![CDATA[アンソロピックのAI「クロード」がビットコインの量子コンピュータ対策の旧案を分析し、予備の署名が形だけになりうる抜け道と、ブロックの検証時間が延びうる点を課題に挙げた。抜け道は18日公表の改訂版で解消している。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UAE王族側、米民主党の調査を前にトランプ系仮想通貨企業の持ち株を全て寄付]]></title>
+        <id>https://coinpost.jp/?p=753417</id>
+        <link href="https://coinpost.jp/?p=753417"/>
+        <updated>2026-12-23T20:00:48.000Z</updated>
+        <summary type="html"><![CDATA[UAE王族側が、トランプ大統領の共同所有する仮想通貨企業ワールド・リバティの株式49％を米慈善信託に寄付したことが報じられた。米民主党は、年明けから議会でこの投資を調査する意向だ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ]]></title>
         <id>https://coinpost.jp/?p=753348</id>
@@ -964,26 +984,6 @@
         <summary type="html"><![CDATA[ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。]]></summary>
         <author>
             <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字　ソラナ下落相場が要因]]></title>
-        <id>https://coinpost.jp/?p=752878</id>
-        <link href="https://coinpost.jp/?p=752878"/>
-        <updated>2026-12-19T07:00:32.000Z</updated>
-        <summary type="html"><![CDATA[ソラナ財務企業フォワード・インダストリーズが2026年度の暫定決算を発表。通期は純損失5億4,800万ドル、第4四半期は黒字だった。証拠金ローンは借り換えた。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先]]></title>
-        <id>https://coinpost.jp/?p=752886</id>
-        <link href="https://coinpost.jp/?p=752886"/>
-        <updated>2026-12-19T04:35:33.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>
