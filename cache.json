@@ -635,6 +635,126 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753571",
+          "author": "Enzo",
+          "description": "日本銀行は、中央銀行マネーをブロックチェーン上の取引決済に使うための論点整理を公表した。3メガバンクや野村證券などと接続実験を行い、トークン化と既存システム連携の2方式を整理。個人向けデジタル円の実験状況と米欧の動向も伝える。",
+          "link": "https://coinpost.jp/?p=753571",
+          "publishedOn": "2026-12-24T08:14:35.000Z",
+          "wordCount": 3179,
+          "title": "日銀、中銀マネーのオンチェーン決済を検証　3メガ銀らと接続実験",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/edit-slyellow-bankofjapan_0508.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/edit-slyellow-bankofjapan_0508.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753535",
+          "author": "Enzo",
+          "description": "証券監督者国際機構（IOSCO）は23日、耐量子暗号への移行を急ぐよう市場参加者に求めた。一部のブロックチェーン資産は移行で追加の課題に直面し得ると指摘。ビットコインとイーサリアムの量子対策の進み具合もあわせて伝える。",
+          "link": "https://coinpost.jp/?p=753535",
+          "publishedOn": "2026-12-24T07:00:24.000Z",
+          "wordCount": 3183,
+          "title": "証券規制の国際機関IOSCO、量子対策の加速を市場に要請",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/quantum-bitcoin-mine.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/quantum-bitcoin-mine.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753532",
+          "author": "Enzo",
+          "description": "XRPレジャー関連の分散型インフラ「エバーノード」が、秘密鍵の窃取と不正な払い出しを受けて現行ネットワークの終了を発表した。攻撃前の残高をもとに新トークンで再始動する方針で、仮想通貨EVRを購入しないよう呼びかけている。",
+          "link": "https://coinpost.jp/?p=753532",
+          "publishedOn": "2026-12-24T06:30:14.000Z",
+          "wordCount": 3174,
+          "title": "XRPL系エバーノード、不正流出で現行網終了へ　新トークンで再始動",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753509",
+          "author": "Enzo",
+          "description": "ジョージタウン大学の松尾真一郎研究教授が金融庁の研究会で、ブロックチェーンの耐量子暗号（PQC）移行には6領域の対応が要ると説明した。マルチシグなど仮想通貨の保管手法との両立や休眠資産の扱い、2035年の移行目標を整理する。",
+          "link": "https://coinpost.jp/?p=753509",
+          "publishedOn": "2026-12-24T06:00:48.000Z",
+          "wordCount": 3179,
+          "title": "ブロックチェーンの量子対策、署名移行だけでは終わらず　金融庁研究会で有識者",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/04/quantum-bitcoin-fight.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/04/quantum-bitcoin-fight.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751595",
+          "author": "Ritsuki.Kumazawa",
+          "description": "BITCOIN JAPAN 2026で、三倉大司氏と加藤規新氏がビットコインの量子対策を議論。公開鍵をさらさないアドレスの使い方や、耐量子署名SHRINCSの現在地、保有者が今できる備えを語った。",
+          "link": "https://coinpost.jp/?p=751595",
+          "publishedOn": "2026-12-24T05:25:59.000Z",
+          "wordCount": 3610,
+          "title": "ビットコインの量子対策の現在地と、保有者が今できること",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum_btc_jpn_2026_thumbnail-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum_btc_jpn_2026_thumbnail-1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=751612",
+          "author": "Ritsuki.Kumazawa",
+          "description": "BITCOIN JAPAN 2026で、Mt.Gox元CEOのマルク・カルプレス氏が登壇。一部の販売店で売られたハードウェアウォレットに仕込まれた「隠し部品」の仕組みと安全な入手方法、暗号資産取引所で流出が続く背景を語った。",
+          "link": "https://coinpost.jp/?p=751612",
+          "publishedOn": "2026-12-24T05:25:30.000Z",
+          "wordCount": 3620,
+          "title": "Mt.Gox元CEOが語る、暗号資産を盗む「隠し部品」とは",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/btc_jpn_2026_karpeles_thumbnail-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/btc_jpn_2026_karpeles_thumbnail-1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753447",
+          "author": "菊谷ルイス",
+          "description": "米シティグループの子会社が、ブラックロックのビットコイン現物ETFに連動する仕組み債を12月29日に発行する予定だ。米国のビットコイン現物ETFでは、11月に過去最大の純流出を記録し、12月も資金流出が続いている。",
+          "link": "https://coinpost.jp/?p=753447",
+          "publishedOn": "2026-12-24T04:10:46.000Z",
+          "wordCount": 3178,
+          "title": "米シティ、ブラックロックのビットコイン現物ETFに連動する仕組み債を発行へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/citi-bank-bitcoin-future.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/citi-bank-bitcoin-future.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753512",
+          "author": "A.Yamada",
+          "description": "ウクライナのゼレンスキー大統領が仮想通貨の規制・課税法に署名した。主な規定は2027年7月に施行予定で、個人の仮想通貨利益には原則23％が課税される。",
+          "link": "https://coinpost.jp/?p=753512",
+          "publishedOn": "2026-12-24T03:30:48.000Z",
+          "wordCount": 3177,
+          "title": "ウクライナ大統領、仮想通貨の規制・課税法に署名　利益に原則23％",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/ukraine-crypto-new-pic-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/ukraine-crypto-new-pic-1.png"
+        },
+        {
           "id": "https://coinpost.jp/?p=753438",
           "author": "菊谷ルイス",
           "description": "米資産運用会社ビットワイズのマット・ホーガンCIOは、マクロ環境が改善すれば仮想通貨の強気相場が予想より早く再開する可能性があると述べた。過去の弱気相場との違いや暗号技術の更新計画、2027年のリスクも挙げた。",
@@ -1631,6 +1751,106 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=636871",
+          "author": "watanabeyousuke",
+          "description": "2027年第1四半期末までに耐量子署名の導入を提案へ 米フィンテック企業のリップル（Ripple）とXRPレジャー財団（XRPL Foundation）が、暗号資産（仮想通貨）XRPの基盤となるブロックチェーン「XRPレ […]",
+          "link": "https://www.neweconomy.jp/posts/636871",
+          "publishedOn": "2026-12-24T07:35:37.000Z",
+          "wordCount": 722,
+          "title": "XRPレジャー、耐量子対応計画を前倒し。2027年中の全面移行目指す",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24163501/bd49d9fc2940aa03200034ba36efde2d.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636865",
+          "author": "watanabeyousuke",
+          "description": "17種類のAIモデルを対象に評価 イーサリアム（Ethereum）の開発を支援するイーサリアム財団（Ethereum Foundation）が、AIシステムのイーサリアムに関する能力を評価する研究用ベンチマーク（性能評価 […]",
+          "link": "https://www.neweconomy.jp/posts/636865",
+          "publishedOn": "2026-12-24T07:34:01.000Z",
+          "wordCount": 1993,
+          "title": "イーサリアム財団、AIのプロトコル実装能力を評価する「EthBench」公開",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24163005/4a40eecf1dcafbb285768146d9bafcb5.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636854",
+          "author": "gentosha_takahashi",
+          "description": "ウクライナで暗号資産法が成立 ウクライナのウォロディミル・ゼレンスキー（Volodymyr Zelenskyy）大統領が、暗号資産（仮想通貨）市場の規制に関する法律（第5085-IX号）および2027年国家予算法（第51 […]",
+          "link": "https://www.neweconomy.jp/posts/636854",
+          "publishedOn": "2026-12-24T07:22:03.000Z",
+          "wordCount": 615,
+          "title": "ウクライナで暗号資産法と2027年予算法が成立。暗号資産の利益に23％課税へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24162144/f28e3a7a4a7282d778b540e6794941f3.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636846",
+          "author": "gentosha_takahashi",
+          "description": "専用の届出書が不要に 国税庁が、暗号資産（仮想通貨）などの税務上の取り扱いに関するFAQを12月23日に改訂した。 今回の改訂では、2026年分以降の所得税について、青色申告決算書や収支内訳書を提出する個人は、これらの書 […]",
+          "link": "https://www.neweconomy.jp/posts/636846",
+          "publishedOn": "2026-12-24T06:01:47.000Z",
+          "wordCount": 610,
+          "title": "暗号資産の評価方法、確定申告書類で届出可能に。国税庁がFAQ改訂",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24150122/15e373aaec21b8474999a7911556e7f7.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636840",
+          "author": "gentosha_takahashi",
+          "description": "全5レッスンで暗号資産の基礎から取引手順まで学習 国内暗号資産（仮想通貨）取引所バイナンスジャパン（Binance Japan）が、暗号資産の学習プラットフォーム「Binance Crypto教室」の提供開始を12月18 […]",
+          "link": "https://www.neweconomy.jp/posts/636840",
+          "publishedOn": "2026-12-24T05:40:49.000Z",
+          "wordCount": 616,
+          "title": "バイナンスジャパン、暗号資産の無料学習コンテンツ「Binance Crypto教室」公開",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24153711/a9ab6cc8e817f6337bbcb9cd1d55fd5f.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636831",
+          "author": "OtsugaShinya",
+          "description": "画像生成アプリやAIチャットボットへの過去の出資を検証 非営利の調査団体テック・トランスペアレンシー・プロジェクト（Tech Transparency Project：TTP）が、米ベンチャーキャピタルのアンドリーセン・ […]",
+          "link": "https://www.neweconomy.jp/posts/636831",
+          "publishedOn": "2026-12-24T05:06:08.000Z",
+          "wordCount": 667,
+          "title": "a16zのAI投資先で性的コンテンツ問題、TTPが調査報告",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24140551/419d85f5843139dee8376738bbc8a893-1.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636824",
+          "author": "OtsugaShinya",
+          "description": "5〜10年で事業化が見込める企業に投資 東証スタンダード上場のANAPホールディングスが、保有する暗号資産（仮想通貨）ビットコイン（BTC）を活用したディープテック投資を本格化する方針を12月22日に発表した。 同社の完 […]",
+          "link": "https://www.neweconomy.jp/posts/636824",
+          "publishedOn": "2026-12-24T04:44:45.000Z",
+          "wordCount": 495,
+          "title": "ANAP、BTC活用のディープテック投資を本格化へ。子会社を「SNAP Technologies」に",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24134428/61c6c6d78f2048276a9326e819a5b9eb.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636811",
+          "author": "TanakaShuya",
+          "description": "東京金融取引所が暗号資産デリバティブの商品化を共同検討へ 東京金融取引所が、暗号資産メディア「NADA NEWS」を運営するNアベニュー（N.Avenue）と、日本製鉄グループのIT企業である日鉄ソリューションズとの間で […]",
+          "link": "https://www.neweconomy.jp/posts/636811",
+          "publishedOn": "2026-12-24T04:27:19.000Z",
+          "wordCount": 629,
+          "title": "東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24132704/0e3e317b21d9bce8551af5ab45221b90.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636805",
+          "author": "OtsugaShinya",
+          "description": "速度とコスト効率を重視した小型モデル 中国のAI開発企業ムーンショットAI（Moonshot AI）が、AIモデル「キミ（Kimi）」シリーズの小型モデル「Kimi K3.2 Flash」の提供開始を12月22日に発表し […]",
+          "link": "https://www.neweconomy.jp/posts/636805",
+          "publishedOn": "2026-12-24T04:22:44.000Z",
+          "wordCount": 689,
+          "title": "ムーンショットAI、低料金モデル「Kimi K3.2 Flash」公開。中国製チップにも対応",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24132226/629b4810540ba7e4b627a513ecef8fcd.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=636793",
+          "author": "TanakaShuya",
+          "description": "3日連続で追加購入を発表 東証スタンダード上場企業のリミックスポイント（Remixpoint）が、暗号資産（仮想通貨）ビットコイン（BTC）の追加購入を12月24日に発表した。 今回、同社は5.22411451BTCを総 […]",
+          "link": "https://www.neweconomy.jp/posts/636793",
+          "publishedOn": "2026-12-24T03:25:17.000Z",
+          "wordCount": 638,
+          "title": "リミックスポイント、今月8回目のビットコイン追加購入。総保有量は約1699BTCに",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24122459/345f3bcba42ca1dc4b6c7e10a66148f1.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=636655",
           "author": "NewEconomyPodcast",

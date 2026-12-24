@@ -2,10 +2,190 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-24T02:33:11.071Z</updated>
+    <updated>2026-12-24T10:12:46.959Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[日銀、中銀マネーのオンチェーン決済を検証　3メガ銀らと接続実験]]></title>
+        <id>https://coinpost.jp/?p=753571</id>
+        <link href="https://coinpost.jp/?p=753571"/>
+        <updated>2026-12-24T08:14:35.000Z</updated>
+        <summary type="html"><![CDATA[日本銀行は、中央銀行マネーをブロックチェーン上の取引決済に使うための論点整理を公表した。3メガバンクや野村證券などと接続実験を行い、トークン化と既存システム連携の2方式を整理。個人向けデジタル円の実験状況と米欧の動向も伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[XRPレジャー、耐量子対応計画を前倒し。2027年中の全面移行目指す]]></title>
+        <id>https://www.neweconomy.jp/?p=636871</id>
+        <link href="https://www.neweconomy.jp/posts/636871"/>
+        <updated>2026-12-24T07:35:37.000Z</updated>
+        <summary type="html"><![CDATA[2027年第1四半期末までに耐量子署名の導入を提案へ 米フィンテック企業のリップル（Ripple）とXRPレジャー財団（XRPL Foundation）が、暗号資産（仮想通貨）XRPの基盤となるブロックチェーン「XRPレ […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム財団、AIのプロトコル実装能力を評価する「EthBench」公開]]></title>
+        <id>https://www.neweconomy.jp/?p=636865</id>
+        <link href="https://www.neweconomy.jp/posts/636865"/>
+        <updated>2026-12-24T07:34:01.000Z</updated>
+        <summary type="html"><![CDATA[17種類のAIモデルを対象に評価 イーサリアム（Ethereum）の開発を支援するイーサリアム財団（Ethereum Foundation）が、AIシステムのイーサリアムに関する能力を評価する研究用ベンチマーク（性能評価 […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ウクライナで暗号資産法と2027年予算法が成立。暗号資産の利益に23％課税へ]]></title>
+        <id>https://www.neweconomy.jp/?p=636854</id>
+        <link href="https://www.neweconomy.jp/posts/636854"/>
+        <updated>2026-12-24T07:22:03.000Z</updated>
+        <summary type="html"><![CDATA[ウクライナで暗号資産法が成立 ウクライナのウォロディミル・ゼレンスキー（Volodymyr Zelenskyy）大統領が、暗号資産（仮想通貨）市場の規制に関する法律（第5085-IX号）および2027年国家予算法（第51 […]]]></summary>
+        <author>
+            <name>gentosha_takahashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[証券規制の国際機関IOSCO、量子対策の加速を市場に要請]]></title>
+        <id>https://coinpost.jp/?p=753535</id>
+        <link href="https://coinpost.jp/?p=753535"/>
+        <updated>2026-12-24T07:00:24.000Z</updated>
+        <summary type="html"><![CDATA[証券監督者国際機構（IOSCO）は23日、耐量子暗号への移行を急ぐよう市場参加者に求めた。一部のブロックチェーン資産は移行で追加の課題に直面し得ると指摘。ビットコインとイーサリアムの量子対策の進み具合もあわせて伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[XRPL系エバーノード、不正流出で現行網終了へ　新トークンで再始動]]></title>
+        <id>https://coinpost.jp/?p=753532</id>
+        <link href="https://coinpost.jp/?p=753532"/>
+        <updated>2026-12-24T06:30:14.000Z</updated>
+        <summary type="html"><![CDATA[XRPレジャー関連の分散型インフラ「エバーノード」が、秘密鍵の窃取と不正な払い出しを受けて現行ネットワークの終了を発表した。攻撃前の残高をもとに新トークンで再始動する方針で、仮想通貨EVRを購入しないよう呼びかけている。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[暗号資産の評価方法、確定申告書類で届出可能に。国税庁がFAQ改訂]]></title>
+        <id>https://www.neweconomy.jp/?p=636846</id>
+        <link href="https://www.neweconomy.jp/posts/636846"/>
+        <updated>2026-12-24T06:01:47.000Z</updated>
+        <summary type="html"><![CDATA[専用の届出書が不要に 国税庁が、暗号資産（仮想通貨）などの税務上の取り扱いに関するFAQを12月23日に改訂した。 今回の改訂では、2026年分以降の所得税について、青色申告決算書や収支内訳書を提出する個人は、これらの書 […]]]></summary>
+        <author>
+            <name>gentosha_takahashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ブロックチェーンの量子対策、署名移行だけでは終わらず　金融庁研究会で有識者]]></title>
+        <id>https://coinpost.jp/?p=753509</id>
+        <link href="https://coinpost.jp/?p=753509"/>
+        <updated>2026-12-24T06:00:48.000Z</updated>
+        <summary type="html"><![CDATA[ジョージタウン大学の松尾真一郎研究教授が金融庁の研究会で、ブロックチェーンの耐量子暗号（PQC）移行には6領域の対応が要ると説明した。マルチシグなど仮想通貨の保管手法との両立や休眠資産の扱い、2035年の移行目標を整理する。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[バイナンスジャパン、暗号資産の無料学習コンテンツ「Binance Crypto教室」公開]]></title>
+        <id>https://www.neweconomy.jp/?p=636840</id>
+        <link href="https://www.neweconomy.jp/posts/636840"/>
+        <updated>2026-12-24T05:40:49.000Z</updated>
+        <summary type="html"><![CDATA[全5レッスンで暗号資産の基礎から取引手順まで学習 国内暗号資産（仮想通貨）取引所バイナンスジャパン（Binance Japan）が、暗号資産の学習プラットフォーム「Binance Crypto教室」の提供開始を12月18 […]]]></summary>
+        <author>
+            <name>gentosha_takahashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコインの量子対策の現在地と、保有者が今できること]]></title>
+        <id>https://coinpost.jp/?p=751595</id>
+        <link href="https://coinpost.jp/?p=751595"/>
+        <updated>2026-12-24T05:25:59.000Z</updated>
+        <summary type="html"><![CDATA[BITCOIN JAPAN 2026で、三倉大司氏と加藤規新氏がビットコインの量子対策を議論。公開鍵をさらさないアドレスの使い方や、耐量子署名SHRINCSの現在地、保有者が今できる備えを語った。]]></summary>
+        <author>
+            <name>Ritsuki.Kumazawa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mt.Gox元CEOが語る、暗号資産を盗む「隠し部品」とは]]></title>
+        <id>https://coinpost.jp/?p=751612</id>
+        <link href="https://coinpost.jp/?p=751612"/>
+        <updated>2026-12-24T05:25:30.000Z</updated>
+        <summary type="html"><![CDATA[BITCOIN JAPAN 2026で、Mt.Gox元CEOのマルク・カルプレス氏が登壇。一部の販売店で売られたハードウェアウォレットに仕込まれた「隠し部品」の仕組みと安全な入手方法、暗号資産取引所で流出が続く背景を語った。]]></summary>
+        <author>
+            <name>Ritsuki.Kumazawa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[a16zのAI投資先で性的コンテンツ問題、TTPが調査報告]]></title>
+        <id>https://www.neweconomy.jp/?p=636831</id>
+        <link href="https://www.neweconomy.jp/posts/636831"/>
+        <updated>2026-12-24T05:06:08.000Z</updated>
+        <summary type="html"><![CDATA[画像生成アプリやAIチャットボットへの過去の出資を検証 非営利の調査団体テック・トランスペアレンシー・プロジェクト（Tech Transparency Project：TTP）が、米ベンチャーキャピタルのアンドリーセン・ […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ANAP、BTC活用のディープテック投資を本格化へ。子会社を「SNAP Technologies」に]]></title>
+        <id>https://www.neweconomy.jp/?p=636824</id>
+        <link href="https://www.neweconomy.jp/posts/636824"/>
+        <updated>2026-12-24T04:44:45.000Z</updated>
+        <summary type="html"><![CDATA[5〜10年で事業化が見込める企業に投資 東証スタンダード上場のANAPホールディングスが、保有する暗号資産（仮想通貨）ビットコイン（BTC）を活用したディープテック投資を本格化する方針を12月22日に発表した。 同社の完 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[東京金融取引所ら3社、暗号資産デリバティブの共同検討でMOU締結]]></title>
+        <id>https://www.neweconomy.jp/?p=636811</id>
+        <link href="https://www.neweconomy.jp/posts/636811"/>
+        <updated>2026-12-24T04:27:19.000Z</updated>
+        <summary type="html"><![CDATA[東京金融取引所が暗号資産デリバティブの商品化を共同検討へ 東京金融取引所が、暗号資産メディア「NADA NEWS」を運営するNアベニュー（N.Avenue）と、日本製鉄グループのIT企業である日鉄ソリューションズとの間で […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ムーンショットAI、低料金モデル「Kimi K3.2 Flash」公開。中国製チップにも対応]]></title>
+        <id>https://www.neweconomy.jp/?p=636805</id>
+        <link href="https://www.neweconomy.jp/posts/636805"/>
+        <updated>2026-12-24T04:22:44.000Z</updated>
+        <summary type="html"><![CDATA[速度とコスト効率を重視した小型モデル 中国のAI開発企業ムーンショットAI（Moonshot AI）が、AIモデル「キミ（Kimi）」シリーズの小型モデル「Kimi K3.2 Flash」の提供開始を12月22日に発表し […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米シティ、ブラックロックのビットコイン現物ETFに連動する仕組み債を発行へ]]></title>
+        <id>https://coinpost.jp/?p=753447</id>
+        <link href="https://coinpost.jp/?p=753447"/>
+        <updated>2026-12-24T04:10:46.000Z</updated>
+        <summary type="html"><![CDATA[米シティグループの子会社が、ブラックロックのビットコイン現物ETFに連動する仕組み債を12月29日に発行する予定だ。米国のビットコイン現物ETFでは、11月に過去最大の純流出を記録し、12月も資金流出が続いている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ウクライナ大統領、仮想通貨の規制・課税法に署名　利益に原則23％]]></title>
+        <id>https://coinpost.jp/?p=753512</id>
+        <link href="https://coinpost.jp/?p=753512"/>
+        <updated>2026-12-24T03:30:48.000Z</updated>
+        <summary type="html"><![CDATA[ウクライナのゼレンスキー大統領が仮想通貨の規制・課税法に署名した。主な規定は2027年7月に施行予定で、個人の仮想通貨利益には原則23％が課税される。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リミックスポイント、今月8回目のビットコイン追加購入。総保有量は約1699BTCに]]></title>
+        <id>https://www.neweconomy.jp/?p=636793</id>
+        <link href="https://www.neweconomy.jp/posts/636793"/>
+        <updated>2026-12-24T03:25:17.000Z</updated>
+        <summary type="html"><![CDATA[3日連続で追加購入を発表 東証スタンダード上場企業のリミックスポイント（Remixpoint）が、暗号資産（仮想通貨）ビットコイン（BTC）の追加購入を12月24日に発表した。 今回、同社は5.22411451BTCを総 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[仮想通貨の強気相場、暗号技術の更新とマクロ改善で早期再開も＝ビットワイズCIO]]></title>
         <id>https://coinpost.jp/?p=753438</id>
