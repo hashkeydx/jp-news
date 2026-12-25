@@ -635,6 +635,96 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753741",
+          "author": "Enzo",
+          "description": "バーチャルオフィス運営のワンストップビジネスセンターがJPYC社と業務提携。2027年2月頃から全国51拠点の月額利用料を円建てステーブルコインJPYCで支払えるようにする。会員向け割引の予定や、社内の経費精算での活用もまとめた。",
+          "link": "https://coinpost.jp/?p=753741",
+          "publishedOn": "2026-12-25T03:00:11.000Z",
+          "wordCount": 3179,
+          "title": "バーチャルオフィス料金、JPYC払いに対応へ　51拠点で27年2月頃",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/virtual-JPYC.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/virtual-JPYC.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753657",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。",
+          "link": "https://coinpost.jp/?p=753657",
+          "publishedOn": "2026-12-25T02:30:55.000Z",
+          "wordCount": 3166,
+          "title": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/wormhole-algorand-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/wormhole-algorand-1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753678",
+          "author": "A.Yamada",
+          "description": "仮想通貨交換サービスのButter Networkでコントラクト承認を悪用した攻撃が発生。推計約320万ドル超が流出し、利用者に承認の取り消しが呼びかけられている。",
+          "link": "https://coinpost.jp/?p=753678",
+          "publishedOn": "2026-12-25T01:00:08.000Z",
+          "wordCount": 3181,
+          "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/10/hacking_exploit2.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/10/hacking_exploit2.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753658",
+          "author": "菊谷ルイス",
+          "description": "米財務省は23日、ジーニアス法に基づく最終規則を公表した。流通額100億ドル以下のステーブルコイン発行企業が州の監督を選ぶための基準を定め、州認可の既存企業には2027年1月から最長12カ月の猶予を設けた。",
+          "link": "https://coinpost.jp/?p=753658",
+          "publishedOn": "2026-12-25T00:35:57.000Z",
+          "wordCount": 3164,
+          "title": "米財務省、2027年1月18日施行の「ジーニアス法」でステーブルコイン州規制の最終規則を決定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/japan-treasury-depart.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/japan-treasury-depart.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753671",
+          "author": "CoinPost編集部",
+          "description": "仮想通貨ビットコインは25日未明に心理的節目の5万ドル近くまで上昇し、執筆時点では4万8,800ドル付近で推移している。今回の反発局面では、現物市場の取引高の増加に加え、先物市場におけるショートポジションの強制決済に伴う買い戻しが上昇に寄与したとみられる。",
+          "link": "https://coinpost.jp/?p=753671",
+          "publishedOn": "2026-12-25T00:00:32.000Z",
+          "wordCount": 2989,
+          "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753659",
+          "author": "菊谷ルイス",
+          "description": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
+          "link": "https://coinpost.jp/?p=753659",
+          "publishedOn": "2026-12-24T23:05:59.000Z",
+          "wordCount": 3193,
+          "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753638",
           "author": "菊谷ルイス",
           "description": "仮想通貨取引所大手バイナンスが、量子コンピュータの脅威に備え、6日から12日にかけて50万6,000BTCを新しいアドレスへ移した。公開鍵が露出した使い回しのアドレスに置かれた割合は、3週間足らずで保有分の81％から21％に下がった。",

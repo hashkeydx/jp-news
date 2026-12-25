@@ -2,10 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-24T22:48:14.894Z</updated>
+    <updated>2026-12-25T03:02:16.457Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[バーチャルオフィス料金、JPYC払いに対応へ　51拠点で27年2月頃]]></title>
+        <id>https://coinpost.jp/?p=753741</id>
+        <link href="https://coinpost.jp/?p=753741"/>
+        <updated>2026-12-25T03:00:11.000Z</updated>
+        <summary type="html"><![CDATA[バーチャルオフィス運営のワンストップビジネスセンターがJPYC社と業務提携。2027年2月頃から全国51拠点の月額利用料を円建てステーブルコインJPYCで支払えるようにする。会員向け割引の予定や、社内の経費精算での活用もまとめた。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アルゴランド、耐量子署名方式を1種類から5種類に拡充へ]]></title>
+        <id>https://coinpost.jp/?p=753657</id>
+        <link href="https://coinpost.jp/?p=753657"/>
+        <updated>2026-12-25T02:30:55.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出]]></title>
+        <id>https://coinpost.jp/?p=753678</id>
+        <link href="https://coinpost.jp/?p=753678"/>
+        <updated>2026-12-25T01:00:08.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨交換サービスのButter Networkでコントラクト承認を悪用した攻撃が発生。推計約320万ドル超が流出し、利用者に承認の取り消しが呼びかけられている。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米財務省、2027年1月18日施行の「ジーニアス法」でステーブルコイン州規制の最終規則を決定]]></title>
+        <id>https://coinpost.jp/?p=753658</id>
+        <link href="https://coinpost.jp/?p=753658"/>
+        <updated>2026-12-25T00:35:57.000Z</updated>
+        <summary type="html"><![CDATA[米財務省は23日、ジーニアス法に基づく最終規則を公表した。流通額100億ドル以下のステーブルコイン発行企業が州の監督を選ぶための基準を定め、州認可の既存企業には2027年1月から最長12カ月の猶予を設けた。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI]]></title>
+        <id>https://coinpost.jp/?p=753671</id>
+        <link href="https://coinpost.jp/?p=753671"/>
+        <updated>2026-12-25T00:00:32.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨ビットコインは25日未明に心理的節目の5万ドル近くまで上昇し、執筆時点では4万8,800ドル付近で推移している。今回の反発局面では、現物市場の取引高の増加に加え、先物市場におけるショートポジションの強制決済に伴う買い戻しが上昇に寄与したとみられる。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし]]></title>
+        <id>https://coinpost.jp/?p=753659</id>
+        <link href="https://coinpost.jp/?p=753659"/>
+        <updated>2026-12-24T23:05:59.000Z</updated>
+        <summary type="html"><![CDATA[ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少]]></title>
         <id>https://coinpost.jp/?p=753638</id>
