@@ -635,6 +635,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753914",
+          "author": "A.Yamada",
+          "description": "Four Pillarsが2026年の仮想通貨市場を振り返り、投機的取引と金融インフラへの成長集中や収益重視の傾向を指摘した。ビットコインの量子耐性の課題も解説する。",
+          "link": "https://coinpost.jp/?p=753914",
+          "publishedOn": "2026-12-26T02:25:35.000Z",
+          "wordCount": 3192,
+          "title": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ　淘汰進む＝レポート",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/shutterstock_2254667365-2-setalite-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/shutterstock_2254667365-2-setalite-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753898",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン採掘企業などが商業稼働させたAI向け設備が約1.5ギガワットに達した。貸し手6社の開示分では73％を米コアウィーブが借りており、米ライオットは契約容量の約2％でしか賃料収入を確認できていない。",
+          "link": "https://coinpost.jp/?p=753898",
+          "publishedOn": "2026-12-26T00:00:28.000Z",
+          "wordCount": 3179,
+          "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753900",
           "author": "菊谷ルイス",
           "description": "米銀大手JPモルガンが開示したストラテジー株は9月末に約85万株と、昨年末から約7割増えた。顧客の運用資産を含むためJPモルガン自体が強気とは限らず、その後の株価下落で評価額は6割近く減った計算だ。",
@@ -2028,21 +2058,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/strategy-bitcoin-new-image.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/strategy-bitcoin-new-image.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752980",
-          "author": "A.Yamada",
-          "description": "米上場の仮想通貨関連株上位20社の2026年初来下落率は12月18日時点で中央値約45%だ。ブルームバーグが指摘した。AI・量子への懸念やハッキング、政治リスクが背景に挙がる。",
-          "link": "https://coinpost.jp/?p=752980",
-          "publishedOn": "2026-12-21T13:00:00.000Z",
-          "wordCount": 3207,
-          "title": "米上場の仮想通貨関連株20社、年初来下落率は中央値で約45%＝報道",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/06/market-down-60.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/06/market-down-60.jpg"
         }
       ]
     },
@@ -2530,16 +2545,6 @@
           "wordCount": 607,
           "title": "ハイパーリキッド、クーコイン関連ウォレットの公式ウェブアプリ利用を制限。EU制裁受け",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22123535/747bdad10b5ddf0092ec829336f0c96b-1.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636062",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/636062",
-          "publishedOn": "2026-12-21T13:21:49.000Z",
-          "wordCount": 645,
-          "title": "【12/21話題】ハイパーリキッドが耐量子署名方式をテストネットに導入、米SECが株式の注文保護規則を撤廃へなど（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/21174732/424d390ea84e17198448e681b188790c.jpg"
         }
       ]
     }
