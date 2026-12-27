@@ -635,6 +635,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753931",
+          "author": "Enzo",
+          "description": "ビットコインの弱気相場が過去最長となった。アナリストのDarkfost氏によると、2025年10月の最高値から12月5日の安値まで425日で、従来の406日を上回る。過去サイクルの日数や下落率との違いをグラスノードの分析も交えて整理する。",
+          "link": "https://coinpost.jp/?p=753931",
+          "publishedOn": "2026-12-27T23:03:53.000Z",
+          "wordCount": 3183,
+          "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753927",
+          "author": "Enzo",
+          "description": "米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。",
+          "link": "https://coinpost.jp/?p=753927",
+          "publishedOn": "2026-12-27T22:31:39.000Z",
+          "wordCount": 3176,
+          "title": "コインベース流出、8月から少額出金　事前準備の可能性＝分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753858",
           "author": "CoinPost編集部",
           "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
@@ -1533,21 +1563,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753369",
-          "author": "Enzo",
-          "description": "アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。",
-          "link": "https://coinpost.jp/?p=753369",
-          "publishedOn": "2026-12-23T08:13:35.000Z",
-          "wordCount": 3188,
-          "title": "アセマネOne、日本のETFトークン化を検討　米オンドと覚書",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
         }
       ]
     },
@@ -1775,36 +1790,6 @@
           "wordCount": 638,
           "title": "リミックスポイント、今月8回目のビットコイン追加購入。総保有量は約1699BTCに",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24122459/345f3bcba42ca1dc4b6c7e10a66148f1.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636655",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/636655",
-          "publishedOn": "2026-12-23T11:14:23.000Z",
-          "wordCount": 648,
-          "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23182012/322d110f871b1eae0de6afd766ede0a1.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636638",
-          "author": "OtsugaShinya",
-          "description": "個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー […]",
-          "link": "https://www.neweconomy.jp/posts/636638",
-          "publishedOn": "2026-12-23T08:03:47.000Z",
-          "wordCount": 821,
-          "title": "米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23170344/419d85f5843139dee8376738bbc8a893.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636633",
-          "author": "OtsugaShinya",
-          "description": "機関投資家向けカストディ基盤の移行準備を支援 米ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、イーサリアム（Ethereum）の耐量子対 […]",
-          "link": "https://www.neweconomy.jp/posts/636633",
-          "publishedOn": "2026-12-23T07:57:02.000Z",
-          "wordCount": 751,
-          "title": "ビットマイン、コインベースやBNYらとイーサリアムの耐量子対応へ連携組織を結成",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23165550/677403b3638f719e2b90a4004ac709bd.jpg"
         }
       ]
     }

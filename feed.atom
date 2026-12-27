@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-27T19:41:27.153Z</updated>
+    <updated>2026-12-27T23:47:10.088Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト]]></title>
+        <id>https://coinpost.jp/?p=753931</id>
+        <link href="https://coinpost.jp/?p=753931"/>
+        <updated>2026-12-27T23:03:53.000Z</updated>
+        <summary type="html"><![CDATA[ビットコインの弱気相場が過去最長となった。アナリストのDarkfost氏によると、2025年10月の最高値から12月5日の安値まで425日で、従来の406日を上回る。過去サイクルの日数や下落率との違いをグラスノードの分析も交えて整理する。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コインベース流出、8月から少額出金　事前準備の可能性＝分析]]></title>
+        <id>https://coinpost.jp/?p=753927</id>
+        <link href="https://coinpost.jp/?p=753927"/>
+        <updated>2026-12-27T22:31:39.000Z</updated>
+        <summary type="html"><![CDATA[米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点｜bitbankアナリスト寄稿]]></title>
         <id>https://coinpost.jp/?p=753858</id>
@@ -824,46 +844,6 @@
         <summary type="html"><![CDATA[大和総研は12月21日、AIと量子コンピューターが暗号技術に与える影響をまとめた。ビットコインへの実用的な攻撃は確認されていないと整理。開発者9人が進める耐量子署名の提案や、移行しないBTCの扱いなどの課題を伝える。]]></summary>
         <author>
             <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=636655</id>
-        <link href="https://www.neweconomy.jp/posts/636655"/>
-        <updated>2026-12-23T11:14:23.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アセマネOne、日本のETFトークン化を検討　米オンドと覚書]]></title>
-        <id>https://coinpost.jp/?p=753369</id>
-        <link href="https://coinpost.jp/?p=753369"/>
-        <updated>2026-12-23T08:13:35.000Z</updated>
-        <summary type="html"><![CDATA[アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行]]></title>
-        <id>https://www.neweconomy.jp/?p=636638</id>
-        <link href="https://www.neweconomy.jp/posts/636638"/>
-        <updated>2026-12-23T08:03:47.000Z</updated>
-        <summary type="html"><![CDATA[個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットマイン、コインベースやBNYらとイーサリアムの耐量子対応へ連携組織を結成]]></title>
-        <id>https://www.neweconomy.jp/?p=636633</id>
-        <link href="https://www.neweconomy.jp/posts/636633"/>
-        <updated>2026-12-23T07:57:02.000Z</updated>
-        <summary type="html"><![CDATA[機関投資家向けカストディ基盤の移行準備を支援 米ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、イーサリアム（Ethereum）の耐量子対 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
         </author>
     </entry>
     <entry>
