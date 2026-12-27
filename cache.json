@@ -635,6 +635,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753682",
+          "author": "CoinPost編集部",
+          "description": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
+          "link": "https://coinpost.jp/?p=753682",
+          "publishedOn": "2026-12-27T00:25:10.000Z",
+          "wordCount": 3023,
+          "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753923",
           "author": "菊谷ルイス",
           "description": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
@@ -2150,26 +2165,6 @@
           "wordCount": 644,
           "title": "【12/22話題】大和証券が来年度半ばに暗号資産交換業の登録か、バイナンスJP元代表が「JDAP」設立、ビットマインがETH総供給量5％保有達成など（音声ニュース）",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22180310/8442cad761146863edbe902268c1a1c8.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636375",
-          "author": "watanabeyousuke",
-          "description": "既存アカウントの署名方式を変更可能に レイヤー1ブロックチェーン「アプトス（Aptos）」のメインネットで、アカウント向けの耐量子署名方式が12月21日に有効化された。同チェーンのガバナンス提案第208号が可決され、実行 […]",
-          "link": "https://www.neweconomy.jp/posts/636375",
-          "publishedOn": "2026-12-22T10:43:10.000Z",
-          "wordCount": 653,
-          "title": "アプトス、メインネットで耐量子署名に対応",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22194250/013e70823ac2e89dc2ee80208a7b3633.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636365",
-          "author": "watanabeyousuke",
-          "description": "コミュニティからの意見を受け提案内容を変更 ビットコイン（Bitcoin）の暗号技術のアップグレードを巡り、開発者らが2つの改良案「ウェイストーン（Waystone）」と「ハッシュストーン（Hashstone）」を公開し […]",
-          "link": "https://www.neweconomy.jp/posts/636365",
-          "publishedOn": "2026-12-22T08:53:15.000Z",
-          "wordCount": 725,
-          "title": "ビットコインの暗号技術強化に向け2つの改良案「Waystone」と「Hashstone」公開",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22175259/afdfd95b227529997c47f1dcc19e10d0.jpg"
         }
       ]
     }

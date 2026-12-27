@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-26T20:49:46.455Z</updated>
+    <updated>2026-12-27T00:39:59.201Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ]]></title>
+        <id>https://coinpost.jp/?p=753682</id>
+        <link href="https://coinpost.jp/?p=753682"/>
+        <updated>2026-12-27T00:25:10.000Z</updated>
+        <summary type="html"><![CDATA[今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中]]></title>
         <id>https://coinpost.jp/?p=753923</id>
@@ -1134,26 +1144,6 @@
         <summary type="html"><![CDATA[クリプトクアントのアナリスト、ダークフォスト氏は22日、ステーブルコインの時価総額が約2,800億ドルから約2,500億ドルに縮小したと指摘した。5月以降の推移と、ディファイラマの集計で見たUSDT・USDCの増減を伝える。]]></summary>
         <author>
             <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アプトス、メインネットで耐量子署名に対応]]></title>
-        <id>https://www.neweconomy.jp/?p=636375</id>
-        <link href="https://www.neweconomy.jp/posts/636375"/>
-        <updated>2026-12-22T10:43:10.000Z</updated>
-        <summary type="html"><![CDATA[既存アカウントの署名方式を変更可能に レイヤー1ブロックチェーン「アプトス（Aptos）」のメインネットで、アカウント向けの耐量子署名方式が12月21日に有効化された。同チェーンのガバナンス提案第208号が可決され、実行 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの暗号技術強化に向け2つの改良案「Waystone」と「Hashstone」公開]]></title>
-        <id>https://www.neweconomy.jp/?p=636365</id>
-        <link href="https://www.neweconomy.jp/posts/636365"/>
-        <updated>2026-12-22T08:53:15.000Z</updated>
-        <summary type="html"><![CDATA[コミュニティからの意見を受け提案内容を変更 ビットコイン（Bitcoin）の暗号技術のアップグレードを巡り、開発者らが2つの改良案「ウェイストーン（Waystone）」と「ハッシュストーン（Hashstone）」を公開し […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
         </author>
     </entry>
     <entry>
