@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hashkeydx.github.io/jp-news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-28T17:42:44.202Z</updated>
+    <updated>2026-12-29T01:48:41.053Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://hashkeydx.github.io/jp-news/index.html"/>
     <link rel="self" href="https://hashkeydx.github.io/jp-news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン現物出来高、7月比74％増　需要回復とは限らず＝アナリスト]]></title>
+        <id>https://coinpost.jp/?p=754000</id>
+        <link href="https://coinpost.jp/?p=754000"/>
+        <updated>2026-12-29T01:30:27.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントのアナリストによると、12月のビットコイン現物出来高は主要5取引所で約1,933億ドルと、7月から74.1％増えた。バイナンスは約10カ月ぶりの高水準。売り圧力が続くなかでの増加で、需要の回復とは限らないという。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者]]></title>
+        <id>https://coinpost.jp/?p=753989</id>
+        <link href="https://coinpost.jp/?p=753989"/>
+        <updated>2026-12-29T01:00:45.000Z</updated>
+        <summary type="html"><![CDATA[ドラゴンフライのハシーブ・クレシ氏が2027年の仮想通貨市場予測を公表。2027年にビットコインは8万ドルに達すると予想し、耐量子移行やサトシのコインを巡る対立を論点に挙げた。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ストラテジー、ビットコイン購入を見送り　ストライブは94BTC追加]]></title>
+        <id>https://coinpost.jp/?p=753994</id>
+        <link href="https://coinpost.jp/?p=753994"/>
+        <updated>2026-12-29T00:26:26.000Z</updated>
+        <summary type="html"><![CDATA[米ストラテジーは12月21日から27日にビットコインを購入せず、8週連続の買い増しが途切れた。普通株の売却で得た3億ドルの約8割は優先株STRCの買い戻しに充当。94BTCを追加したストライブの財務状況とあわせて伝える。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[韓国金融委、耐量子移行計画を発表　仮想通貨業者は27年4Qから移行へ]]></title>
+        <id>https://coinpost.jp/?p=753984</id>
+        <link href="https://coinpost.jp/?p=753984"/>
+        <updated>2026-12-29T00:04:56.000Z</updated>
+        <summary type="html"><![CDATA[韓国の金融委員会は、金融業界が耐量子暗号へ移行するための計画を発表。別項目を設けて、仮想通貨を含むデジタル資産特有の対策についても説明した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[野村、仮想通貨子会社レーザー・デジタルを英社に売却へ＝日経]]></title>
         <id>https://coinpost.jp/?p=753978</id>
@@ -562,126 +602,6 @@
         <link href="https://coinpost.jp/?p=753602"/>
         <updated>2026-12-24T14:00:26.000Z</updated>
         <summary type="html"><![CDATA[ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限も伝える。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム供給が過去最多　2026年に約99万ETH増＝分析]]></title>
-        <id>https://coinpost.jp/?p=753593</id>
-        <link href="https://coinpost.jp/?p=753593"/>
-        <updated>2026-12-24T13:30:58.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムの供給量が過去最多となり、2026年は約99.4万ETH増えた。12月1日から22日の焼却などによる減少分は発行量の8.5％。保有者の持ち分への影響と、「ヘゴタ」候補から外れた発行量削減案の経緯をまとめた。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[トム・リー氏、報酬約1.9億ドルを説明　ビットマインはETH含み損]]></title>
-        <id>https://coinpost.jp/?p=753583</id>
-        <link href="https://coinpost.jp/?p=753583"/>
-        <updated>2026-12-24T13:00:42.000Z</updated>
-        <summary type="html"><![CDATA[ETHを大量保有する米ビットマインのトム・リー会長が、2026年度の報酬1億8,808万ドルを擁護した。現金3,300万ドルは業績目標の達成を条件とせず、株式は最大600万株のうち450万株がETH保有比率や株価などに連動する。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米通貨監督庁、ステーブルコイン運営資金要件の見直しを検討　個別調整も]]></title>
-        <id>https://coinpost.jp/?p=753524</id>
-        <link href="https://coinpost.jp/?p=753524"/>
-        <updated>2026-12-24T12:00:40.000Z</updated>
-        <summary type="html"><![CDATA[米通貨監督庁（OCC）は、ステーブルコイン発行者に総費用12カ月分の資産確保を求める運営資金要件の見直しを検討する。ジーニアス法の施行を前に、認可申請者からの個別の変更要請も受け付ける。]]></summary>
-        <author>
-            <name>幸田直子</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/24話題】暗号資産評価方法が確定申告書類で届出可能に、ウクライナで暗号資産法が成立、XRPレジャーの耐量子対応計画が前倒しなど（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=636867</id>
-        <link href="https://www.neweconomy.jp/posts/636867"/>
-        <updated>2026-12-24T10:23:59.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[日銀、中銀マネーのオンチェーン決済を検証　3メガ銀らと接続実験]]></title>
-        <id>https://coinpost.jp/?p=753571</id>
-        <link href="https://coinpost.jp/?p=753571"/>
-        <updated>2026-12-24T08:14:35.000Z</updated>
-        <summary type="html"><![CDATA[日本銀行は、中央銀行マネーをブロックチェーン上の取引決済に使うための論点整理を公表した。3メガバンクや野村證券などと接続実験を行い、トークン化と既存システム連携の2方式を整理。個人向けデジタル円の実験状況と米欧の動向も伝える。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XRPレジャー、耐量子対応計画を前倒し。2027年中の全面移行目指す]]></title>
-        <id>https://www.neweconomy.jp/?p=636871</id>
-        <link href="https://www.neweconomy.jp/posts/636871"/>
-        <updated>2026-12-24T07:35:37.000Z</updated>
-        <summary type="html"><![CDATA[2027年第1四半期末までに耐量子署名の導入を提案へ 米フィンテック企業のリップル（Ripple）とXRPレジャー財団（XRPL Foundation）が、暗号資産（仮想通貨）XRPの基盤となるブロックチェーン「XRPレ […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム財団、AIのプロトコル実装能力を評価する「EthBench」公開]]></title>
-        <id>https://www.neweconomy.jp/?p=636865</id>
-        <link href="https://www.neweconomy.jp/posts/636865"/>
-        <updated>2026-12-24T07:34:01.000Z</updated>
-        <summary type="html"><![CDATA[17種類のAIモデルを対象に評価 イーサリアム（Ethereum）の開発を支援するイーサリアム財団（Ethereum Foundation）が、AIシステムのイーサリアムに関する能力を評価する研究用ベンチマーク（性能評価 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ウクライナで暗号資産法と2027年予算法が成立。暗号資産の利益に23％課税へ]]></title>
-        <id>https://www.neweconomy.jp/?p=636854</id>
-        <link href="https://www.neweconomy.jp/posts/636854"/>
-        <updated>2026-12-24T07:22:03.000Z</updated>
-        <summary type="html"><![CDATA[ウクライナで暗号資産法が成立 ウクライナのウォロディミル・ゼレンスキー（Volodymyr Zelenskyy）大統領が、暗号資産（仮想通貨）市場の規制に関する法律（第5085-IX号）および2027年国家予算法（第51 […]]]></summary>
-        <author>
-            <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[証券規制の国際機関IOSCO、量子対策の加速を市場に要請]]></title>
-        <id>https://coinpost.jp/?p=753535</id>
-        <link href="https://coinpost.jp/?p=753535"/>
-        <updated>2026-12-24T07:00:24.000Z</updated>
-        <summary type="html"><![CDATA[証券監督者国際機構（IOSCO）は23日、耐量子暗号への移行を急ぐよう市場参加者に求めた。一部のブロックチェーン資産は移行で追加の課題に直面し得ると指摘。ビットコインとイーサリアムの量子対策の進み具合もあわせて伝える。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XRPL系エバーノード、不正流出で現行網終了へ　新トークンで再始動]]></title>
-        <id>https://coinpost.jp/?p=753532</id>
-        <link href="https://coinpost.jp/?p=753532"/>
-        <updated>2026-12-24T06:30:14.000Z</updated>
-        <summary type="html"><![CDATA[XRPレジャー関連の分散型インフラ「エバーノード」が、秘密鍵の窃取と不正な払い出しを受けて現行ネットワークの終了を発表した。攻撃前の残高をもとに新トークンで再始動する方針で、仮想通貨EVRを購入しないよう呼びかけている。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[暗号資産の評価方法、確定申告書類で届出可能に。国税庁がFAQ改訂]]></title>
-        <id>https://www.neweconomy.jp/?p=636846</id>
-        <link href="https://www.neweconomy.jp/posts/636846"/>
-        <updated>2026-12-24T06:01:47.000Z</updated>
-        <summary type="html"><![CDATA[専用の届出書が不要に 国税庁が、暗号資産（仮想通貨）などの税務上の取り扱いに関するFAQを12月23日に改訂した。 今回の改訂では、2026年分以降の所得税について、青色申告決算書や収支内訳書を提出する個人は、これらの書 […]]]></summary>
-        <author>
-            <name>gentosha_takahashi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ブロックチェーンの量子対策、署名移行だけでは終わらず　金融庁研究会で有識者]]></title>
-        <id>https://coinpost.jp/?p=753509</id>
-        <link href="https://coinpost.jp/?p=753509"/>
-        <updated>2026-12-24T06:00:48.000Z</updated>
-        <summary type="html"><![CDATA[ジョージタウン大学の松尾真一郎研究教授が金融庁の研究会で、ブロックチェーンの耐量子暗号（PQC）移行には6領域の対応が要ると説明した。マルチシグなど仮想通貨の保管手法との両立や休眠資産の扱い、2035年の移行目標を整理する。]]></summary>
         <author>
             <name>Enzo</name>
         </author>
