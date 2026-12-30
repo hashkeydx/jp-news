@@ -635,6 +635,51 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752432",
+          "author": "幸田直子",
+          "description": "米モルガン・スタンレーが2027年の市場見通しを公開した。世界経済は堅調な成長が続く一方、インフレとAI投資の収益化が焦点になると分析している。",
+          "link": "https://coinpost.jp/?p=752432",
+          "publishedOn": "2026-12-30T05:00:43.000Z",
+          "wordCount": 3200,
+          "title": "モルガン・スタンレーの2027年見通し、AI投資の収益化とインフレが焦点",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/08/morgan_stanley1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/08/morgan_stanley1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753103",
+          "author": "CoinPost編集部",
+          "description": "米上院でのクラリティー法案審議入り採決失敗、米中間選挙、AI・量子リスクへの懸念の高まりなどがあった2026年。本記事では同年の時価総額上位銘柄と国内発プロジェクトの仮想通貨の年間騰落率をまとめている。",
+          "link": "https://coinpost.jp/?p=753103",
+          "publishedOn": "2026-12-30T02:00:54.000Z",
+          "wordCount": 3194,
+          "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/bitcoinupdown0628211.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/bitcoinupdown0628211.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750466",
+          "author": "A.Yamada",
+          "description": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
+          "link": "https://coinpost.jp/?p=750466",
+          "publishedOn": "2026-12-30T00:00:07.000Z",
+          "wordCount": 3187,
+          "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=754034",
           "author": "Enzo",
           "description": "ビットコインの量子対策「BIP-360」に対応するウォレット規格の草案が28日に公開された。既存ソフトの検証で判明した読み取り拒否などを避けるため、署名前データの共通形式「PSBT」に専用の2項目を設ける。草案の内容と現在の段階を伝える。",
@@ -1113,66 +1158,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753877",
-          "author": "Enzo",
-          "description": "オンチェーンアナリストのアクセル・アドラーJr.氏は25日、ビットコイン市場全体の含み損を示すMVRV Zスコアのマイナスが21日続いたと分析した。24日終値は4万9,213ドルで、短期保有者の実現価格を19.9％下回る。",
-          "link": "https://coinpost.jp/?p=753877",
-          "publishedOn": "2026-12-25T13:30:17.000Z",
-          "wordCount": 3181,
-          "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753893",
-          "author": "菊谷ルイス",
-          "description": "米仮想通貨取引所大手コインベースが、不具合の悪用による自社資金の盗難を認めた。約8,000万ドルの引き出しでハッキング疑惑が浮上していたが、被害額は「少額」とし、顧客資産に影響はないと説明した。",
-          "link": "https://coinpost.jp/?p=753893",
-          "publishedOn": "2026-12-25T13:20:55.000Z",
-          "wordCount": 3171,
-          "title": "コインベース、130億円相当のハッキング疑惑で自社資金の盗難認める",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753808",
-          "author": "Enzo",
-          "description": "アーサー・ヘイズ氏は、ビットコインが2027年第1四半期に7万から8万ドル、場合によっては9万ドルまで反発する可能性があると述べた。FRBの短期国債購入を根拠に挙げる一方、AIバブル崩壊時は仮想通貨も急落すると警告した。",
-          "link": "https://coinpost.jp/?p=753808",
-          "publishedOn": "2026-12-25T13:00:36.000Z",
-          "wordCount": 3254,
-          "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も　仮想通貨の冬は続くと予想",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/0522_arthur_C.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/0522_arthur_C.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753656",
-          "author": "菊谷ルイス",
-          "description": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
-          "link": "https://coinpost.jp/?p=753656",
-          "publishedOn": "2026-12-25T11:30:52.000Z",
-          "wordCount": 3259,
-          "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/01/Prediction_0104.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/01/Prediction_0104.png"
         }
       ]
     },
@@ -1182,14 +1167,104 @@
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
         {
-          "id": "https://www.neweconomy.jp/?p=637170",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/637170",
-          "publishedOn": "2026-12-25T12:06:39.000Z",
+          "id": "https://www.neweconomy.jp/?p=637655",
+          "author": "watanabeyousuke",
+          "description": "調達資金を優先株式の買い戻しなどに充当 上場企業によるビットコイン（BTC）の保有数で世界第1位のストラテジー（Strategy）が、ビットコインの保有状況や株式の買い戻し状況などを12月28日に発表した。 同社は12月 […]",
+          "link": "https://www.neweconomy.jp/posts/637655",
+          "publishedOn": "2026-12-30T06:08:04.000Z",
+          "wordCount": 641,
+          "title": "ストラテジー、9週ぶりにビットコイン追加購入なし。優先株式の買い戻しは継続",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/06/22181600/158fcf5969928e1bb34a774cc6123245.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637650",
+          "author": "watanabeyousuke",
+          "description": "約2,700億円相当のビットコインが移転 2014年に経営破綻した暗号資産（仮想通貨）取引所マウントゴックス（Mt. Gox）に関連するウォレットから、約34,358ビットコイン（BTC）が12月28日に移転された。オン […]",
+          "link": "https://www.neweconomy.jp/posts/637650",
+          "publishedOn": "2026-12-30T06:01:27.000Z",
+          "wordCount": 608,
+          "title": "マウントゴックス関連ウォレットから約3.4万BTCが移転、約7カ月ぶり",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/05/15181532/abaf515284880b465b6c57507f1d85ec.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637645",
+          "author": "watanabeyousuke",
+          "description": "野村HDがレーザー・デジタルの全株式を売却へ 野村ホールディングスと英金融サービス企業マレックス・グループ（Marex Group）が、野村傘下のデジタル資産事業者レーザー・デジタル・ホールディングス（Laser Dig […]",
+          "link": "https://www.neweconomy.jp/posts/637645",
+          "publishedOn": "2026-12-30T05:53:12.000Z",
+          "wordCount": 646,
+          "title": "野村HD、デジタル資産子会社「レーザー・デジタル」を英マレックスに売却へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/08/27121631/c3e8c27d24d16296395a152df9201589.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637639",
+          "author": "watanabeyousuke",
+          "description": "ターボス・ファイナンスが事業終了へ レイヤー1ブロックチェーン「スイ（Sui）」基盤の分散型取引所（DEX）「ターボス・ファイナンス（Turbos Finance）」の運営チームが、事業の段階的な終了を開始したと12月2 […]",
+          "link": "https://www.neweconomy.jp/posts/637639",
+          "publishedOn": "2026-12-30T05:43:39.000Z",
           "wordCount": 650,
-          "title": "【12/25話題】SBIらのJPYSCが1/6から入出庫対応へ、バーチャルオフィスの1SBCが利用料のJPYC払い導入へ、経産省がサカナAIを最大220億円支援へなど（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/25160127/df2e6bf2b8fe5e36d2817c21ca259d75.jpg"
+          "title": "スイ基盤DEX「ターボス・ファイナンス」が事業終了へ、サイトでの資産引き出しは2/26まで",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/07/13165822/SBI-270713-PIXTA.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637633",
+          "author": "watanabeyousuke",
+          "description": "東電PGから独立、豊富温泉でマイニング実証 東京電力ホールディングス傘下で送配電事業を担う東京電力パワーグリッド（東電PG）が、ビットコイン（BTC）のマイニング事業を手がけるアジャイルエナジーX（Agile Energ […]",
+          "link": "https://www.neweconomy.jp/posts/637633",
+          "publishedOn": "2026-12-30T05:36:28.000Z",
+          "wordCount": 612,
+          "title": "東電PGがマイニング子会社を売却、北海道の温泉で天然ガス活用の実証＝報道",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/05/28142744/a8684cf88466d1913799ec0a615d2d7f.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637628",
+          "author": "watanabeyousuke",
+          "description": "中古建設機械の実取引で法人間決済を検証 SBIグループの昭和リース、同社の完全子会社であるトーザイ貿易、およびSBIソラナグローバル（SBI Solana Global）の3社が、円建てステーブルコイン「JPYSC」を活 […]",
+          "link": "https://www.neweconomy.jp/posts/637628",
+          "publishedOn": "2026-12-30T05:28:54.000Z",
+          "wordCount": 632,
+          "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/07/30125542/b61ac77379d918c16c265e04075d28bf.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637622",
+          "author": "watanabeyousuke",
+          "description": "11月の純流出額が過去最大に 米国のビットコイン（BTC）現物ETF（上場投資信託）が、2024年1月の取引開始以来、初めて年間で資金の純流出を記録する見通しだ。暗号資産（仮想通貨）データ分析プラットフォーム「ソーソーバ […]",
+          "link": "https://www.neweconomy.jp/posts/637622",
+          "publishedOn": "2026-12-30T05:21:35.000Z",
+          "wordCount": 611,
+          "title": "米ビットコイン現物ETF、初の年間純流出となる見通し。年初来約75.3億ドル純流出",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/04/23170948/aae9c8da8ef03cd71585621bace6d3f5.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637617",
+          "author": "watanabeyousuke",
+          "description": "リップルのエスクロー資産のバーンを提案 暗号資産（仮想通貨）XRPの基盤となるブロックチェーン「XRPレジャー（XRP Ledger：XRPL）」のプロトコル改正案「エスクローバーン（EscrowBurn）」が12月24 […]",
+          "link": "https://www.neweconomy.jp/posts/637617",
+          "publishedOn": "2026-12-30T05:09:32.000Z",
+          "wordCount": 1174,
+          "title": "リップルのエスクロー資産308億XRPの強制バーン案が公開、バリデーター運営者からは反対意見も",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/04/20174230/c6bcb825676ab5a2c54473e63ce85ffd.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637611",
+          "author": "watanabeyousuke",
+          "description": "インフラ侵害を受け予防的措置 イーサリアム（Ethereum）のノード運営事業者であるローンチノーズ（Launchnodes）の運用インフラで、セキュリティ侵害が発生した。これを受け、同社がリキッドステーキングプロトコル […]",
+          "link": "https://www.neweconomy.jp/posts/637611",
+          "publishedOn": "2026-12-30T04:57:43.000Z",
+          "wordCount": 1194,
+          "title": "Lidoのノード運営事業者にセキュリティ侵害、約26万ETHが退出処理の対象に",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/06/23160515/9a97ca44302c5589d7dc4672e5a0bce3.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=637606",
+          "author": "watanabeyousuke",
+          "description": "改善提案が最終意見募集段階に イーサリアム（Ethereum）の改善提案「EIP-8560」が、12月23日に最終意見募集段階（Last Call）に移行した。同提案は、バリデーターによる矛盾した投票に対するペナルティー […]",
+          "link": "https://www.neweconomy.jp/posts/637606",
+          "publishedOn": "2026-12-30T04:50:09.000Z",
+          "wordCount": 618,
+          "title": "イーサリアム、アテスター・スラッシングを1月7日に一時停止へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/09/29111153/451453843c20bad4118221e1ea58848d.jpg"
         }
       ]
     }
